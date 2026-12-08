@@ -1,0 +1,105 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+updated_at: "2026-12-08"
+assessment_status: preliminary_public_evidence_screen
+scoring_policy: "No numeric rubric scores assigned. All assessments are limited to public sources and verified public contact-route availability; participant, evidence, consent and event-boundary screening has not occurred."
+screening_scale:
+  supported: "Public evidence directly supports this dimension."
+  partial: "Some relevant evidence exists, but a material boundary or detail is unresolved."
+  not_evidenced: "Public evidence does not establish this dimension."
+  contradicted: "Public evidence appears inconsistent with this dimension."
+  not_assessed: "Cannot be assessed from public evidence."
+candidate_assessments:
+  - candidate_id: CAND-001
+    target_case_id: PCR-001
+    overall_disposition: conditional_candidate
+    dimensions:
+      scenario_materiality: partial
+      event_boundedness: partial
+      participant_independence: not_evidenced
+      evidence_accessibility: not_assessed
+      outcome_observability: partial
+      counter_evidence_potential: not_assessed
+      recency_and_relevance: not_assessed
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: publisher_route_verified
+    strongest_public_support: "UST describes integration problems among a cloud service broker, local telecom operators and independent service vendors, with invoice harmonisation work."
+    decisive_gaps: ["Client and local participants are unnamed.", "The event chronology and exact event boundary are not disclosed.", "Customer accountability and commercial recourse are not established.", "The reported billing improvement is vendor-reported and lacks public independent measurement."]
+    screening_questions: ["Can the client be approached with permission?", "Can the broker owner and at least one local operator or ISV provide independent accounts?", "Was there a bounded service or invoice incident with traceable decisions and outcomes?"]
+    next_decision_gate: "Retain for referral feasibility only; do not score or select until customer-side access and independent perspectives are plausible."
+  - candidate_id: CAND-002
+    target_case_id: PCR-001
+    overall_disposition: conditional_comparator
+    dimensions:
+      scenario_materiality: partial
+      event_boundedness: partial
+      participant_independence: not_evidenced
+      evidence_accessibility: not_assessed
+      outcome_observability: partial
+      counter_evidence_potential: not_assessed
+      recency_and_relevance: partial
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: provider_and_publisher_routes_verified
+    strongest_public_support: "The Google Cloud story describes Console Connect network provisioning, cloud interconnection and multi-system orchestration, including operational correlation across network devices and subsystems."
+    decisive_gaps: ["The documented workflow may be PCCW-controlled rather than a multi-provider contractual service.", "The customer is not represented as an identifiable participant in the account.", "The ClearX inter-carrier settlement proof of concept is distinct from the production connectivity workflow and must not be treated as a production settlement case.", "No cross-provider dispute or customer recourse event is established."]
+    screening_questions: ["Can PCCW identify a bounded customer event and customer-side participant with permission?", "Which entities held contractual responsibility versus technical control?", "Can the case be narrowed to a real multi-provider service rather than an internal platform workflow?"]
+    next_decision_gate: "Retain as an operating-model comparator; advance as PCR-001 only if customer-side accountability and independent provider boundaries are demonstrated."
+  - candidate_id: CAND-003
+    target_case_id: PCR-002
+    overall_disposition: priority_access_lead
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: partial
+      participant_independence: not_evidenced
+      evidence_accessibility: not_assessed
+      outcome_observability: partial
+      counter_evidence_potential: not_assessed
+      recency_and_relevance: not_assessed
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: publisher_route_verified
+    strongest_public_support: "TELUS Digital describes a service provider switching its mobile network operator and migrating its customer base, including number porting, data, integration and continuity considerations."
+    decisive_gaps: ["Customer and both MNOs remain anonymous.", "The reported zero-disruption result is vendor-authored.", "Contract exit, portability obligations, liability, commercial settlement and rollback are not described.", "The public contact route does not confirm a case-owner referral."]
+    screening_questions: ["Will TELUS seek permission from the client to refer the case owner?", "Can the outgoing and incoming MNO perspectives be reached independently?", "What records evidence number porting, cutover, exceptions, rollback and customer impact?"]
+    next_decision_gate: "First PCR-002 access enquiry candidate if outreach is authorised; simultaneously source an identifiable alternative."
+  - candidate_id: CAND-004
+    target_case_id: PCR-002
+    overall_disposition: conditional_candidate
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: partial
+      participant_independence: partial
+      evidence_accessibility: not_assessed
+      outcome_observability: partial
+      counter_evidence_potential: not_assessed
+      recency_and_relevance: supported
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: business_route_verified
+    strongest_public_support: "Virgin Media O2's account states that Virgin Media workforce mobile contracts were with a different provider and were migrated to the O2 network, involving an approximately 15,000-connection estate, audit, planning and porting."
+    decisive_gaps: ["The prior provider is unnamed.", "The merger creates an organisational integration context that may complicate interpretation of independent-provider exit.", "The public account does not establish contractual termination, portability obligations, bilateral responsibilities, disputes or rollback.", "The published route is a business sales/support channel, not a confirmed research route."]
+    screening_questions: ["Was the prior mobile provider an independent third party and what contractual exit occurred?", "Were numbers ported and what continuity/exception measures were recorded?", "Can the incumbent, O2 delivery owner and enterprise procurement/service owner provide separate perspectives?"]
+    next_decision_gate: "Promote from comparator to conditional PCR-002 candidate if the prior provider relationship and actual provider substitution are confirmed."
+  - candidate_id: CAND-005
+    target_case_id: PCR-003
+    overall_disposition: priority_access_lead
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: partial
+      participant_independence: not_evidenced
+      evidence_accessibility: not_assessed
+      outcome_observability: partial
+      counter_evidence_potential: not_assessed
+      recency_and_relevance: not_assessed
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: publisher_route_verified
+    strongest_public_support: "Sagacity describes an actual wholesale CDR reconciliation problem involving invoices from another phone company, missing charging information and evidence used for invoice assurance and disputes."
+    decisive_gaps: ["Buyer and counterparty are anonymous.", "The document does not describe a bounded disputed invoice period, chronology or adjudication outcome.", "Reported financial values are vendor-reported.", "The counterparty perspective and source record access are unknown."]
+    screening_questions: ["Can Sagacity seek permission for a buyer-side referral?", "Can the counterparty be identified and independently approached with permission?", "Can one billing period be traced from source CDR through rating, invoice, dispute and settlement?"]
+    next_decision_gate: "First PCR-003 access enquiry candidate if outreach is authorised; develop a bilateral alternative in parallel."
+follow_up_actions:
+  - {action_id: SCR-001, description: "If separately authorised, request a permission-based referral through Sagacity for CAND-005; do not request client identity without permission.", owner_role: Research lead, status: pending_authorisation}
+  - {action_id: SCR-002, description: "If separately authorised, request a permission-based referral through TELUS Digital for CAND-003; do not request client identity without permission.", owner_role: Research lead, status: pending_authorisation}
+  - {action_id: SCR-003, description: "If separately authorised, use UST's public corporate enquiry route to test referral feasibility for CAND-001.", owner_role: Research lead, status: pending_authorisation}
+  - {action_id: SCR-004, description: "If separately authorised, use PCCW Global's public general enquiry route to identify a Console Connect case owner and customer-side event.", owner_role: Research lead, status: pending_authorisation}
+  - {action_id: SCR-005, description: "If separately authorised, request clarification from Virgin Media O2 Business on the prior provider and transition boundary for CAND-004.", owner_role: Research lead, status: pending_authorisation}
+  - {action_id: SCR-006, description: "Identify at least one independently accessible enterprise accountability case and one bilateral wholesale dispute alternative.", owner_role: Research lead, status: open}
+  - {action_id: SCR-007, description: "Do not assign weighted rubric scores until direct screening evidence is available.", owner_role: Research lead, status: open}
