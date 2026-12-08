@@ -118,28 +118,29 @@ candidate_cases:
   - candidate_id: CAND-006
     target_case_id: PCR-001
     scenario_ref: NGBOSS-SCN-002
-    description: "SGN and Arqiva managed operational-technology connectivity combining cellular and satellite communications across a distributed gas-network estate."
+    description: "SGN and Arqiva managed operational-technology connectivity across 383 sites, coordinating multiple UK MNOs and satellite paths under a managed service."
     geography: "United Kingdom; England and Scotland"
-    event_period: "Initial five-year deployment announced 22 July 2024 across 230 sites; later Arqiva case material describes 383 sites. Scope and expansion chronology require confirmation."
-    participant_role_coverage: [enterprise_critical_infrastructure_owner, managed_connectivity_provider, underlying_cellular_provider, satellite_connectivity_provider, operational_technology_service_owner]
+    event_period: "SGN-Arqiva relationship began in 2011; VSAT satellite deployment expanded to LTE and BGAN; 2024 Managed Connectivity deployment described across 383 sites. Initial July 2024 announcement described 230 sites; scope chronology requires reconciliation."
+    participant_role_coverage: [enterprise_critical_infrastructure_owner, managed_connectivity_provider, underlying_mobile_network_operators, satellite_connectivity_provider, operational_technology_service_owner, service_assurance_and_governance]
     evidence_access_status: public_only
     consent_status: not_requested
     screening_status: not_contacted
     selection_scores: {}
     selection_decision: pending
-    selection_rationale: "Named enterprise customer and named managed-service provider, a bounded critical-infrastructure connectivity service and multiple access technologies provide a more identifiable alternative to anonymised broker cases. The underlying network providers and allocation of contractual accountability remain undisclosed."
+    selection_rationale: "Named enterprise customer and managed-service provider; detailed provider-authored evidence describes multi-MNO and satellite diversity, automatic rerouting, 24/7 operations, quarterly governance and contractual availability. This is a strong case for examining prime accountability over federated technical dependencies, subject to customer-side corroboration."
     public_source_refs:
       - "https://www.arqiva.com/news/arqiva-sgn"
       - "https://www.arqiva.com/resources/case-studies/utilities/building-resilience-in-an-era-of-compounding-threats"
       - "https://www.arqiva.com/solutions/detail/utilities/managed-connectivity"
-    public_evidence_summary: "Arqiva announced a five-year managed connectivity deployment for SGN across 230 sites in July 2024, using cellular and satellite communications in a closed end-to-end customer network. Later case material describes 383 sites, diverse primary and secondary paths, automatic rerouting and 24/7 managed support."
+    public_evidence_summary: "Arqiva's detailed account states SGN has worked with Arqiva since 2011, initially using VSAT and later LTE and BGAN. In 2024 Arqiva describes a 383-site Managed Connectivity service using multiple UK MNOs, UK-issued UK-only roaming SIMs, satellite and cellular diversity, automatic rerouting, 24/7 monitoring, quarterly reviews and a contractual 99.9% availability guarantee."
     screening_limitations:
-      - "Public sources are provider-authored and do not disclose underlying cellular or satellite network providers."
-      - "The 230-site initial announcement and later 383-site account have different scopes or dates; the expansion chronology must be verified."
-      - "A single prime managed-service contract may centralise accountability rather than expose a genuinely multi-provider customer contract."
-      - "Public availability and resilience claims are not independently measured in the published account."
-    risks_and_gaps: ["Need SGN service-owner and operational-control perspectives alongside Arqiva.", "Identify underlying network providers and responsibility boundaries without assuming that technology diversity equals provider plurality.", "Seek a bounded outage, rerouting, service change or assurance event and supporting evidence."]
-    next_action: "Screen whether SGN and Arqiva can provide permissioned access to a bounded operational event and establish the actual provider/contract boundary."
+      - "All detailed service and performance claims are provider-authored; SGN-side corroboration is absent."
+      - "The individual MNOs and satellite providers are not named."
+      - "The 230-site initial announcement and later 383-site account require scope/date reconciliation."
+      - "The 99.9% figure is a contractual guarantee described by Arqiva, not independently verified achieved availability."
+      - "The public account does not establish a specific outage, rerouting event or service-level dispute."
+    risks_and_gaps: ["Establish the contractual chain and distinguish Arqiva's prime accountability from underlying MNO and satellite responsibilities.", "Obtain SGN and Arqiva perspectives on one bounded resilience, service-change or incident event.", "Seek sanitised availability, incident, escalation and quarterly service-review evidence."]
+    next_action: "Prioritise a permissioned SGN-side account and identify a bounded event; test whether Arqiva can explain the multi-MNO/satellite operating and assurance model."
   - candidate_id: CAND-007
     target_case_id: PCR-002
     scenario_ref: NGBOSS-SCN-007
