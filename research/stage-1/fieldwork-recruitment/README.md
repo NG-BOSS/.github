@@ -5,12 +5,16 @@
 ## Assets
 
 - [Recruitment protocol](recruitment-protocol.md): recruitment sequence, safeguards, screening and access routes.
+- [Case access plan](recruitment-access-plan.md): staged access strategy, case-specific routes, evidence alternatives and selection exit criteria.
+- [Organisation and role longlist](organisation-role-longlist.yaml): purposive coverage across demand, supply, intermediary and assurance perspectives.
+- [Access register](access-register.yaml): candidate-linked organisation targets, access routes and contact/consent status.
+- [Recruitment outreach templates](recruitment-outreach-templates.md): initial referral request and non-substantive screening prompts.
 - [Sampling matrix](sampling-matrix.yaml): maximum-variation coverage across roles and operating contexts.
 - [Case selection rubric](case-selection-rubric.yaml): consistent screening of candidate real events.
 - [Primary case interview guides](primary-case-interview-guides.md): role-specific modules for PCR-001 to PCR-003.
 - [Candidate case discovery](candidate-case-discovery.md): preliminary public-source candidate leads, limitations and screening order.
-- [Fieldwork register](fieldwork-register.yaml): machine-readable tracking of recruitment and case readiness.
-- [Register schema](../../../schemas/research-fieldwork-register.schema.json): validation contract.
+- [Fieldwork register](fieldwork-register.yaml): machine-readable tracking of candidate recruitment and case readiness.
+- [Fieldwork register schema](../../../schemas/research-fieldwork-register.schema.json) and [access register schema](../../../schemas/research-case-access-register.schema.json): validation contracts.
 
 ## Three investigations
 
@@ -21,12 +25,13 @@
 ## Operating sequence
 
 1. Identify candidate organisations and role profiles without recording unnecessary personal data.
-2. Screen candidate events using the rubric. Keep candidate and selected cases distinct.
-3. Recruit materially different perspectives for each selected case where feasible.
-4. Agree consent, attribution, recording, sanitisation and retention before collecting information.
-5. Conduct interviews using the common opening and case-specific modules.
-6. Request corroborating artefacts or approved alternatives.
-7. Update PCR records only with attributable, provenance-tagged evidence.
-8. Review contradictions and counter-evidence before writing findings.
+2. Verify a legitimate access route and request a permission-based referral.
+3. Screen candidate events using the rubric. Keep candidate and selected cases distinct.
+4. Recruit materially different perspectives for each selected case where feasible.
+5. Agree consent, attribution, recording, sanitisation and retention before substantive collection.
+6. Conduct interviews using the common opening and case-specific modules.
+7. Request corroborating artefacts or approved alternatives.
+8. Update PCR records only with attributable, provenance-tagged evidence.
+9. Review contradictions and counter-evidence before writing findings.
 
-The register contains planned work items only. Do not promote a case to evidence collection merely because an interview is scheduled. See the [Stage 1 overview](../README.md), [stakeholder evidence protocol](../stakeholder-evidence-protocol.md) and [primary case workbench](../primary-case-reconstruction/README.md).
+The registers contain planning records only. Contact and consent statuses must reflect actual events. Do not place personal contact details or restricted artefacts in this public repository. An interview being scheduled does not mean a case is selected or evidence collection is authorised.
