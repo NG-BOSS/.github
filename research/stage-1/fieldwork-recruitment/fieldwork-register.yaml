@@ -115,6 +115,79 @@ candidate_cases:
       - "Public material does not reveal dispute timelines, contractual evidence rules or settlement decision authority."
     risks_and_gaps: ["Need buyer and counterparty billing/revenue assurance perspectives.", "Need a real dispute timeline, record lineage, agreement terms and resolution artefacts."]
     next_action: "Assess access to the anonymised client and seek an independently accessible wholesale dispute case as a fallback."
+  - candidate_id: CAND-006
+    target_case_id: PCR-001
+    scenario_ref: NGBOSS-SCN-002
+    description: "SGN and Arqiva managed operational-technology connectivity combining cellular and satellite communications across a distributed gas-network estate."
+    geography: "United Kingdom; England and Scotland"
+    event_period: "Initial five-year deployment announced 22 July 2024 across 230 sites; later Arqiva case material describes 383 sites. Scope and expansion chronology require confirmation."
+    participant_role_coverage: [enterprise_critical_infrastructure_owner, managed_connectivity_provider, underlying_cellular_provider, satellite_connectivity_provider, operational_technology_service_owner]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "Named enterprise customer and named managed-service provider, a bounded critical-infrastructure connectivity service and multiple access technologies provide a more identifiable alternative to anonymised broker cases. The underlying network providers and allocation of contractual accountability remain undisclosed."
+    public_source_refs:
+      - "https://www.arqiva.com/news/arqiva-sgn"
+      - "https://www.arqiva.com/resources/case-studies/utilities/building-resilience-in-an-era-of-compounding-threats"
+      - "https://www.arqiva.com/solutions/detail/utilities/managed-connectivity"
+    public_evidence_summary: "Arqiva announced a five-year managed connectivity deployment for SGN across 230 sites in July 2024, using cellular and satellite communications in a closed end-to-end customer network. Later case material describes 383 sites, diverse primary and secondary paths, automatic rerouting and 24/7 managed support."
+    screening_limitations:
+      - "Public sources are provider-authored and do not disclose underlying cellular or satellite network providers."
+      - "The 230-site initial announcement and later 383-site account have different scopes or dates; the expansion chronology must be verified."
+      - "A single prime managed-service contract may centralise accountability rather than expose a genuinely multi-provider customer contract."
+      - "Public availability and resilience claims are not independently measured in the published account."
+    risks_and_gaps: ["Need SGN service-owner and operational-control perspectives alongside Arqiva.", "Identify underlying network providers and responsibility boundaries without assuming that technology diversity equals provider plurality.", "Seek a bounded outage, rerouting, service change or assurance event and supporting evidence."]
+    next_action: "Screen whether SGN and Arqiva can provide permissioned access to a bounded operational event and establish the actual provider/contract boundary."
+  - candidate_id: CAND-007
+    target_case_id: PCR-002
+    scenario_ref: NGBOSS-SCN-007
+    description: "Virgin Mobile Telecoms' migration of mobile customers from EE's radio access network to Vodafone under a wholesale Telecommunications Supply Agreement, followed by a contractual dispute."
+    geography: "United Kingdom"
+    event_period: "Migration began around January 2021; Court of Appeal judgment 4 February 2025"
+    participant_role_coverage: [mobile_virtual_network_operator, outgoing_mobile_network_operator, incoming_mobile_network_operator, wholesale_contract_owner, migration_operations, commercial_dispute_owner]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "A named, independently documented MNO relationship, an actual migration to an alternative network, a published wholesale agreement dispute and a Court of Appeal judgment provide unusually strong public evidence of provider substitution and commercial accountability boundaries."
+    public_source_refs:
+      - "https://www.bailii.org/ew/cases/EWCA/Civ/2025/70.html"
+      - "https://www.bakermckenzie.com/en/newsroom/2025/02/virgin-mobile-telecoms-limited-at-the-court-of-appeal"
+    public_evidence_summary: "The Court of Appeal records that Virgin Mobile, an MVNO using EE's network under a Telecommunications Supply Agreement, entered an agreement with Vodafone for 5G and began migrating customers from EE to Vodafone around January 2021. The litigation concerned the contractual scope of permitted migration and claimed lost wholesale revenue."
+    screening_limitations:
+      - "The judgment is a legal record, not a complete operational reconstruction of migration, continuity or customer impact."
+      - "The court's account distinguishes pleaded allegations from established facts; do not present EE's alleged breach case as a judicial finding."
+      - "Public judgment does not expose migration runbooks, customer-level exceptions, service incidents, rollback or detailed usage records."
+      - "The dispute may be a strong wholesale provider-transition case but only partially represent an enterprise customer changing its end-to-end service provider."
+    risks_and_gaps: ["Need distinguish the agreed 5G alternative-supply mechanism from the alleged migration of non-5G customers.", "Need determine whether either party can discuss the actual operational migration separately from litigation positions.", "Need incoming Vodafone perspective and evidence of continuity, porting, service assurance and settlement."]
+    next_action: "Prioritise documentary reconstruction from the judgment and seek permissioned operational perspectives from EE, Virgin Mobile and, if feasible, Vodafone."
+  - candidate_id: CAND-008
+    target_case_id: PCR-003
+    scenario_ref: NGBOSS-SCN-008
+    description: "Historical BT Wholesale interconnect billing disputes involving incomplete call-detail evidence and delayed reconciliation with a counterparty identified in meeting minutes as Telecom2."
+    geography: "United Kingdom"
+    event_period: "Historical examples discussed in Standard Contracts Forum minutes dated 24 November 2014"
+    participant_role_coverage: [wholesale_network_operator, interconnect_customer, wholesale_billing_owner, counterparty_finance, interconnect_dispute_manager]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "Public industry-forum minutes describe actual disputed carrier invoices, CDR granularity and timing problems, providing a useful counterpoint to vendor success stories. The counterparty is not independently identifiable from the minutes and the event is old."
+    public_source_refs:
+      - "https://www.btwholesale.com/assets/documents/help-and-support/regulatory/standard-contract-forum/2014_Contracts_Review_First_Minutes_Meeting_241114.pdf"
+      - "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-D.170-201005-I%21Sup1%21PDF-E&lang=e&type=items"
+    public_evidence_summary: "BT forum minutes record concerns about historical invoice disputes where supporting CDR data did not provide sufficient detail to identify number ranges and customers, and where claims were raised many months after the relevant period. ITU-T D.170 Supplement 1 separately provides guidance on CDR comparison, dispute evidence and unresolved disputes."
+    screening_limitations:
+      - "The minutes are from 2014 and may not represent current wholesale billing systems or dispute practices."
+      - "The counterparty is referred to as Telecom2; its identity and access route are not established."
+      - "The minutes record discussion and participant statements, not a complete adjudicated dispute file."
+      - "The ITU recommendation is process guidance, not evidence that a specific bilateral case followed that process."
+    risks_and_gaps: ["Need identify a more recent and independently accessible bilateral dispute.", "Need both parties, one bounded invoice period, source usage records, rating/charging rules, invoice versions and resolution outcome.", "Retain this as historical counter-evidence and a question generator unless direct access becomes feasible."]
+    next_action: "Use as a historical comparator; seek a current bilateral wholesale dispute with both parties independently accessible."
 follow_up_actions:
   - {action_id: FW-001, description: "Build candidate organisation and role-profile longlist across sampling dimensions.", owner_role: Research lead, status: open}
   - {action_id: FW-002, description: "Screen the five public candidate leads and apply the case-selection rubric only after participant and evidence feasibility are established.", owner_role: Research lead, status: open}
