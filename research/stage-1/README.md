@@ -34,7 +34,7 @@ Each record distinguishes evidence, interpretation, hypothesis and implication. 
 | [Primary case reconstruction protocol](primary-case-reconstruction-protocol.md) | Method for reconstructing real operating events, decisions and evidence |
 | [Primary case workbench](primary-case-reconstruction/README.md) | Three planned case records for enterprise accountability, provider substitution and usage disputes |
 | [Primary case schema](../../schemas/primary-case-reconstruction.schema.json) | Machine validation of primary case records |
-| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Recruitment protocol, sampling matrix, case-selection rubric, interview guides and fieldwork register |
+| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Recruitment, case access, role coverage and fieldwork controls |
 | [Industry case schema](../../schemas/industry-case-register.schema.json) | Machine validation of the case register |
 | [Operating scenario schema](../../schemas/operating-scenario-catalog.schema.json) | Machine validation of scenario catalogue |
 
@@ -58,9 +58,9 @@ Public evidence does not yet establish a complete multi-provider enterprise outc
 
 For every case, seek disconfirming evidence and perspectives missing from public announcements. Do not infer prevalence from the case inventory.
 
-## Primary case reconstruction
+## Primary case reconstruction and access
 
-The next research tranche closes material gaps left by public case evidence. It prioritises actual enterprise multi-provider service journeys, provider substitution and multi-party usage disputes. The records are deliberately empty research plans. They must not be represented as completed interviews or validated findings. See the [primary case workbench](primary-case-reconstruction/README.md) and the [fieldwork recruitment workbench](fieldwork-recruitment/README.md).
+The primary-case workbench addresses material gaps left by public case evidence. The [reconstruction workbench](primary-case-reconstruction/README.md) holds three empty case plans. The [fieldwork recruitment workbench](fieldwork-recruitment/README.md) now includes a staged access plan, organisation/role longlist, candidate-linked access register and draft outreach instruments. These are preparation assets only: no participant or organisation has been contacted, access secured, or consent requested.
 
 ## Research sequence
 

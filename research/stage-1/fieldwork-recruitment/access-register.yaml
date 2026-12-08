@@ -1,0 +1,222 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+updated_at: "2026-12-08"
+register_status: preparation
+contact_data_policy: "No personal contact details or direct identifiers in this public register."
+organisation_targets:
+  - target_id: ORG-TGT-001
+    target_name_or_description: "UST case-study or delivery relationship owner"
+    target_type: delivery_partner_or_case_publisher
+    candidate_refs: [CAND-001]
+    role_profiles: [systems_integration_partner, cloud_service_broker_owner]
+    access_route: "Public corporate enquiry or published case-study contact route; request a referral only."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "UST authored the public case account; it cannot independently corroborate its own delivery claims."
+    next_action: "Verify an appropriate public enquiry route and whether a referral to the unnamed client or other parties is permissible."
+  - target_id: ORG-TGT-002
+    target_name_or_description: "Unnamed global telecommunications group in the UST case"
+    target_type: enterprise_or_service_customer
+    candidate_refs: [CAND-001]
+    role_profiles: [enterprise_service_owner, cloud_service_broker_owner, procurement_vendor_manager]
+    access_route: "Referral through the case publisher only if the client agrees to be identified or approached."
+    access_status: identity_and_route_unknown
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Client identity is not disclosed in the public case."
+    next_action: "Seek a permission-based referral; otherwise source an identifiable alternative."
+  - target_id: ORG-TGT-003
+    target_name_or_description: "PCCW Global / Console Connect"
+    target_type: connectivity_provider_or_aggregator
+    candidate_refs: [CAND-002]
+    role_profiles: [global_connectivity_provider, platform_orchestration_operations, enterprise_account_owner]
+    access_route: "Published business or partner enquiry route; request a bounded-event owner."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Provider-side account; does not establish enterprise customer perspective or multi-provider contractual accountability."
+    next_action: "Verify route and ask whether a specific enterprise provisioning or change event can be discussed."
+  - target_id: ORG-TGT-004
+    target_name_or_description: "Google Cloud customer or interconnect service owner"
+    target_type: cloud_or_edge_provider
+    candidate_refs: [CAND-002]
+    role_profiles: [cloud_networking_product_owner, interconnect_service_manager]
+    access_route: "Published customer research or business enquiry route; seek a referral to an appropriate service owner."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Google Cloud is the publisher of the customer story; seek direct participant evidence and avoid treating the story as independent validation."
+    next_action: "Determine whether a specific customer event and customer-side participant can be identified with permission."
+  - target_id: ORG-TGT-005
+    target_name_or_description: "Unnamed customer and mobile network operators in the TELUS Digital migration case"
+    target_type: anonymised_customer_and_provider_parties
+    candidate_refs: [CAND-003]
+    role_profiles: [migrating_service_provider, outgoing_mobile_network_operator, incoming_mobile_network_operator]
+    access_route: "Permission-based referral request through TELUS Digital's public case-study or corporate enquiry route."
+    access_status: identity_and_route_unknown
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Client and operators are anonymised; no identity or access is assumed."
+    next_action: "Ask whether any party can be approached with explicit permission; if not, prioritise an identifiable independent-provider migration."
+  - target_id: ORG-TGT-006
+    target_name_or_description: "TELUS Digital case-study or migration delivery owner"
+    target_type: delivery_partner_or_case_publisher
+    candidate_refs: [CAND-003]
+    role_profiles: [migration_delivery_partner, migration_architect, cutover_manager]
+    access_route: "Public corporate enquiry or published case-study contact route."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Delivery partner perspective can explain execution but cannot independently validate the client's or operators' account."
+    next_action: "Verify route and request referral feasibility without asking for confidential client identity."
+  - target_id: ORG-TGT-007
+    target_name_or_description: "Virgin Media O2 Business migration owner"
+    target_type: telecommunications_operator_and_enterprise_service_owner
+    candidate_refs: [CAND-004]
+    role_profiles: [enterprise_internal_service_owner, mobile_network_operator, workforce_migration_delivery_management]
+    access_route: "Published business enquiry or case-study route."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Public account describes an intra-group post-merger migration; comparator only unless independent-provider substitution is established."
+    next_action: "Clarify whether the event includes an external provider transition; otherwise retain only as a comparator."
+  - target_id: ORG-TGT-008
+    target_name_or_description: "Unnamed wholesale telecommunications provider in the Sagacity case"
+    target_type: wholesale_customer_or_provider
+    candidate_refs: [CAND-005]
+    role_profiles: [wholesale_billing_customer, revenue_assurance, wholesale_billing_owner]
+    access_route: "Permission-based referral request through Sagacity's public case-study or corporate enquiry route."
+    access_status: identity_and_route_unknown
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Client identity is not disclosed; vendor-authored outcomes are not independent validation."
+    next_action: "Ask whether the buyer can be approached with permission; otherwise source an identifiable wholesale dispute."
+  - target_id: ORG-TGT-009
+    target_name_or_description: "Counterparty telecommunications provider in the Sagacity case"
+    target_type: wholesale_counterparty
+    candidate_refs: [CAND-005]
+    role_profiles: [counterparty_telecommunications_provider, interconnect_finance_manager, commercial_dispute_owner]
+    access_route: "Only via an independently identified and permissioned referral from a case party."
+    access_status: identity_and_route_unknown
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Counterparty is unnamed and must not be inferred from the case material."
+    next_action: "Establish whether a counterparty perspective is feasible; do not proceed on a single-party account as if bilateral."
+  - target_id: ORG-TGT-010
+    target_name_or_description: "Wholesale billing assurance and reconciliation provider, Sagacity"
+    target_type: billing_assurance_or_mediation_provider
+    candidate_refs: [CAND-005]
+    role_profiles: [billing_assurance_partner, mediation_product_owner, dispute_case_manager]
+    access_route: "Published business enquiry or case-study route."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Specialist process perspective only; it is not a substitute for the disputing parties' evidence."
+    next_action: "Verify route and request a referral to appropriate buyer-side roles if permitted."
+  - target_id: ORG-TGT-011
+    target_name_or_description: "Independent enterprise customer with a multi-provider connectivity/cloud/security service"
+    target_type: alternative_enterprise_case_source
+    candidate_refs: [CAND-001, CAND-002]
+    role_profiles: [enterprise_service_owner, business_sponsor, procurement_category_lead]
+    access_route: "Enterprise technology sourcing forums, professional research networks and permission-based referrals."
+    access_status: route_to_identify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Fallback longlist category; no specific organisation or event is selected."
+    next_action: "Identify a bounded service journey and at least two provider relationships."
+  - target_id: ORG-TGT-012
+    target_name_or_description: "Independent organisation that has replaced a fixed, mobile, cloud or managed-service provider"
+    target_type: alternative_provider_substitution_case_source
+    candidate_refs: [CAND-003, CAND-004]
+    role_profiles: [enterprise_service_owner, procurement_vendor_manager, outgoing_provider, incoming_provider]
+    access_route: "Enterprise sourcing networks, practitioner referrals and published migration case-study routes."
+    access_status: route_to_identify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Fallback category; must involve independent provider parties and a real transition event."
+    next_action: "Identify a completed transition with evidence of continuity, exit and accountability."
+  - target_id: ORG-TGT-013
+    target_name_or_description: "Wholesale customer and counterparty with a documented usage or invoice dispute"
+    target_type: alternative_usage_dispute_case_source
+    candidate_refs: [CAND-005]
+    role_profiles: [wholesale_billing_owner, revenue_assurance_manager, commercial_dispute_owner]
+    access_route: "Wholesale/interconnect finance networks, revenue-assurance practitioner groups and permission-based referrals."
+    access_status: route_to_identify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Fallback category; seek both sides of one bounded dispute and a traceable usage-to-invoice chain."
+    next_action: "Identify one dispute period and establish bilateral participation feasibility."
+organisation_role_longlist:
+  - group_id: RLG-001
+    priority: critical
+    organisation_archetype: "Enterprise service customer or buying organisation"
+    role_profiles: [enterprise_service_owner, business_sponsor, service_delivery_manager, procurement_category_lead, vendor_manager]
+    case_refs: [PCR-001, PCR-002]
+    recruitment_routes: ["professional research networks", "enterprise technology and sourcing forums", "public research or business enquiry channels"]
+  - group_id: RLG-002
+    priority: critical
+    organisation_archetype: "Prime telecommunications or managed-service provider"
+    role_profiles: [enterprise_account_owner, service_integrator, service_assurance_lead, commercial_contract_owner, service_operations_lead]
+    case_refs: [PCR-001, PCR-002]
+    recruitment_routes: ["published enterprise enquiry channels", "industry research networks", "permitted case-study referrals"]
+  - group_id: RLG-003
+    priority: critical
+    organisation_archetype: "Underlying fixed or mobile network operator"
+    role_profiles: [wholesale_product_owner, network_service_owner, interconnect_manager, service_assurance_manager, enterprise_operations_lead]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    recruitment_routes: ["wholesale/business enquiry channels", "industry working groups", "permitted partner referrals"]
+  - group_id: RLG-004
+    priority: high
+    organisation_archetype: "Satellite or non-terrestrial network provider"
+    role_profiles: [ntn_service_owner, roaming_or_interworking_lead, partner_operations_manager, wholesale_commercial_lead]
+    case_refs: [PCR-001, PCR-002]
+    recruitment_routes: ["published partner/business channels", "industry and standards forums"]
+  - group_id: RLG-005
+    priority: high
+    organisation_archetype: "Cloud, edge or infrastructure provider"
+    role_profiles: [cloud_networking_product_owner, interconnect_service_manager, platform_operations_lead, enterprise_customer_success_lead]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    recruitment_routes: ["published customer research channels", "enterprise solution partner networks"]
+  - group_id: RLG-006
+    priority: high
+    organisation_archetype: "Neutral host, tower, data-centre or shared infrastructure operator"
+    role_profiles: [infrastructure_service_owner, tenant_relationship_manager, capacity_allocation_lead, field_operations_manager]
+    case_refs: [PCR-001, PCR-002]
+    recruitment_routes: ["published commercial channels", "infrastructure industry associations"]
+  - group_id: RLG-007
+    priority: high
+    organisation_archetype: "Connectivity, network API or service aggregator"
+    role_profiles: [aggregator_product_owner, partner_onboarding_lead, API_commercial_owner, ecosystem_operations_manager]
+    case_refs: [PCR-001, PCR-003]
+    recruitment_routes: ["public partner programmes", "developer and API ecosystem forums", "permitted case-study referrals"]
+  - group_id: RLG-008
+    priority: critical
+    organisation_archetype: "Wholesale billing, mediation or revenue-assurance provider"
+    role_profiles: [mediation_product_owner, billing_assurance_lead, rating_and_charging_specialist, dispute_case_manager]
+    case_refs: [PCR-003]
+    recruitment_routes: ["published business enquiry channels", "industry revenue-assurance networks"]
+  - group_id: RLG-009
+    priority: critical
+    organisation_archetype: "Wholesale customer or counterparty finance function"
+    role_profiles: [wholesale_billing_owner, interconnect_finance_manager, revenue_assurance_manager, commercial_dispute_owner]
+    case_refs: [PCR-003]
+    recruitment_routes: ["industry finance and interconnect forums", "professional referrals"]
+  - group_id: RLG-010
+    priority: high
+    organisation_archetype: "Systems integrator or migration delivery partner"
+    role_profiles: [programme_director, migration_architect, integration_lead, cutover_manager]
+    case_refs: [PCR-001, PCR-002]
+    recruitment_routes: ["public case-study channels", "professional delivery networks"]
+  - group_id: RLG-011
+    priority: medium
+    organisation_archetype: "Enterprise technology procurement, legal or risk adviser"
+    role_profiles: [technology_sourcing_adviser, telecoms_contract_lawyer, supplier_risk_lead, commercial_assurance_adviser]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    recruitment_routes: ["professional associations", "research and practitioner networks"]
+  - group_id: RLG-012
+    priority: medium
+    organisation_archetype: "Independent assurance, audit or dispute-resolution specialist"
+    role_profiles: [technology_assurance_partner, independent_auditor, dispute_resolution_specialist, regulatory_compliance_adviser]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    recruitment_routes: ["professional assurance networks", "public research channels"]

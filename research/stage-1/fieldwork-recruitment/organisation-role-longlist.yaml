@@ -1,0 +1,102 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+updated_at: "2026-12-08"
+status: planning
+coverage_claim: "role and organisation archetypes for purposive sampling; not a participant or organisation sample"
+groups:
+  - group_id: RLG-001
+    priority: critical
+    organisation_archetype: "Enterprise service customer or buying organisation"
+    role_profiles: [enterprise_service_owner, business_sponsor, service_delivery_manager, procurement_category_lead, vendor_manager]
+    case_refs: [PCR-001, PCR-002]
+    research_questions: ["Who owns the promised outcome?", "Who can change providers or accept service risk?", "What recourse exists when multiple providers are involved?"]
+    recruitment_routes: ["professional research networks", "enterprise technology and sourcing forums", "public research or business enquiry channels"]
+    coverage_rationale: "Demand-side evidence is essential to test provider claims about accountability, service outcomes and substitution."
+  - group_id: RLG-002
+    priority: critical
+    organisation_archetype: "Prime telecommunications or managed-service provider"
+    role_profiles: [enterprise_account_owner, service_integrator, service_assurance_lead, commercial_contract_owner, service_operations_lead]
+    case_refs: [PCR-001, PCR-002]
+    research_questions: ["Who accepts end-to-end responsibility?", "How are subcontracted or wholesale dependencies governed?", "How are provider changes and exceptions handled?"]
+    recruitment_routes: ["published enterprise enquiry channels", "industry research networks", "permitted case-study referrals"]
+    coverage_rationale: "Tests the prime-provider position and the difference between contractual accountability and operational control."
+  - group_id: RLG-003
+    priority: critical
+    organisation_archetype: "Underlying fixed or mobile network operator"
+    role_profiles: [wholesale_product_owner, network_service_owner, interconnect_manager, service_assurance_manager, enterprise_operations_lead]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    research_questions: ["What is controlled by the network provider?", "How are hand-offs, usage records and incidents evidenced?", "What happens during provider exit or dispute?"]
+    recruitment_routes: ["wholesale/business enquiry channels", "industry working groups", "permitted partner referrals"]
+    coverage_rationale: "Provides resource-owning and service-delivery perspectives, not only the prime provider's account."
+  - group_id: RLG-004
+    priority: high
+    organisation_archetype: "Satellite or non-terrestrial network provider"
+    role_profiles: [ntn_service_owner, roaming_or_interworking_lead, partner_operations_manager, wholesale_commercial_lead]
+    case_refs: [PCR-001, PCR-002]
+    research_questions: ["How are terrestrial/NTN service boundaries and responsibilities handled?", "Who owns customer support and continuity?"]
+    recruitment_routes: ["published partner/business channels", "industry and standards forums"]
+    coverage_rationale: "Adds non-terrestrial and hybrid-provider contexts to avoid a terrestrial-only evidence base."
+  - group_id: RLG-005
+    priority: high
+    organisation_archetype: "Cloud, edge or infrastructure provider"
+    role_profiles: [cloud_networking_product_owner, interconnect_service_manager, platform_operations_lead, enterprise_customer_success_lead]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    research_questions: ["How are connectivity and compute dependencies composed?", "How are usage and service boundaries measured?", "How does migration or exit work?"]
+    recruitment_routes: ["published customer research channels", "enterprise solution partner networks"]
+    coverage_rationale: "Tests convergence beyond telecommunications operators and includes compute/infrastructure control."
+  - group_id: RLG-006
+    priority: high
+    organisation_archetype: "Neutral host, tower, data-centre or shared infrastructure operator"
+    role_profiles: [infrastructure_service_owner, tenant_relationship_manager, capacity_allocation_lead, field_operations_manager]
+    case_refs: [PCR-001, PCR-002]
+    research_questions: ["How are shared resources allocated?", "How are responsibilities divided among tenants and infrastructure owners?"]
+    recruitment_routes: ["published commercial channels", "infrastructure industry associations"]
+    coverage_rationale: "Introduces shared-asset and multi-tenant operating models."
+  - group_id: RLG-007
+    priority: high
+    organisation_archetype: "Connectivity, network API or service aggregator"
+    role_profiles: [aggregator_product_owner, partner_onboarding_lead, API_commercial_owner, ecosystem_operations_manager]
+    case_refs: [PCR-001, PCR-003]
+    research_questions: ["Who is the contracting party?", "How are partner performance, usage and disputes reconciled?"]
+    recruitment_routes: ["public partner programmes", "developer and API ecosystem forums", "permitted case-study referrals"]
+    coverage_rationale: "Tests platform-mediated distribution and intermediary responsibility."
+  - group_id: RLG-008
+    priority: critical
+    organisation_archetype: "Wholesale billing, mediation or revenue-assurance provider"
+    role_profiles: [mediation_product_owner, billing_assurance_lead, rating_and_charging_specialist, dispute_case_manager]
+    case_refs: [PCR-003]
+    research_questions: ["What is the lineage from raw usage to invoice?", "How are disagreements evidenced and resolved?"]
+    recruitment_routes: ["published business enquiry channels", "industry revenue-assurance networks"]
+    coverage_rationale: "Provides specialist evidence about measurement, transformation, rating and reconciliation."
+  - group_id: RLG-009
+    priority: critical
+    organisation_archetype: "Wholesale customer or counterparty finance function"
+    role_profiles: [wholesale_billing_owner, interconnect_finance_manager, revenue_assurance_manager, commercial_dispute_owner]
+    case_refs: [PCR-003]
+    research_questions: ["Which records are accepted as authoritative?", "Who decides a dispute and how is settlement completed?"]
+    recruitment_routes: ["industry finance and interconnect forums", "professional referrals"]
+    coverage_rationale: "Both sides of a dispute are needed to avoid relying solely on a billing vendor or one party."
+  - group_id: RLG-010
+    priority: high
+    organisation_archetype: "Systems integrator or migration delivery partner"
+    role_profiles: [programme_director, migration_architect, integration_lead, cutover_manager]
+    case_refs: [PCR-001, PCR-002]
+    research_questions: ["What actually happened during integration or cutover?", "Which failures and workarounds were material?"]
+    recruitment_routes: ["public case-study channels", "professional delivery networks"]
+    coverage_rationale: "Can reconstruct execution detail, but must not be treated as independent corroboration of its own claims."
+  - group_id: RLG-011
+    priority: medium
+    organisation_archetype: "Enterprise technology procurement, legal or risk adviser"
+    role_profiles: [technology_sourcing_adviser, telecoms_contract_lawyer, supplier_risk_lead, commercial_assurance_adviser]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    research_questions: ["How are liability, exit, evidence and service credits structured?", "Where do contracts diverge from operating practice?"]
+    recruitment_routes: ["professional associations", "research and practitioner networks"]
+    coverage_rationale: "Adds independent contractual and governance interpretation while distinguishing advice from direct event evidence."
+  - group_id: RLG-012
+    priority: medium
+    organisation_archetype: "Independent assurance, audit or dispute-resolution specialist"
+    role_profiles: [technology_assurance_partner, independent_auditor, dispute_resolution_specialist, regulatory_compliance_adviser]
+    case_refs: [PCR-001, PCR-002, PCR-003]
+    research_questions: ["What evidence is independently tested?", "How are unresolved disputes and control failures handled?"]
+    recruitment_routes: ["professional assurance networks", "public research channels"]
+    coverage_rationale: "Can help identify corroboration and evidence quality limitations; should not substitute for direct party perspectives."
