@@ -8,6 +8,9 @@
 - [Case access plan](recruitment-access-plan.md): staged access strategy, case-specific routes, evidence alternatives and selection exit criteria.
 - [Organisation and role longlist](organisation-role-longlist.yaml): purposive coverage across demand, supply, intermediary and assurance perspectives.
 - [Access register](access-register.yaml): candidate-linked organisation targets, access routes and contact/consent status.
+- [Access-route verification](access-route-verification.yaml): official public contact routes verified from organisational sources; no outreach or access is implied.
+- [Candidate screening assessment](candidate-screening-assessment.yaml): qualitative public-evidence assessment against the existing selection criteria, with no unsupported numeric scores.
+- [Access-route screening method](access-route-screening-method.md): verification findings, case-specific assessment and next decision gates.
 - [Recruitment outreach templates](recruitment-outreach-templates.md): initial referral request and non-substantive screening prompts.
 - [Sampling matrix](sampling-matrix.yaml): maximum-variation coverage across roles and operating contexts.
 - [Case selection rubric](case-selection-rubric.yaml): consistent screening of candidate real events.
