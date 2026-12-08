@@ -1,0 +1,57 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+register_status: preparation
+updated_at: "2026-12-08"
+sampling_method: purposive_maximum_variation
+representativeness_claim: none
+participants: []
+candidate_cases:
+  - candidate_id: CAND-001
+    target_case_id: PCR-001
+    scenario_ref: NGBOSS-SCN-002
+    description: "Candidate enterprise multi-provider service event to be identified."
+    geography: to_be_established
+    event_period: to_be_established
+    participant_role_coverage: []
+    evidence_access_status: unknown
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: ""
+    risks_and_gaps: ["No candidate event or participant has been identified."]
+    next_action: "Identify potential enterprise service owner and provider-side counterpart roles."
+  - candidate_id: CAND-002
+    target_case_id: PCR-002
+    scenario_ref: NGBOSS-SCN-007
+    description: "Candidate provider substitution or migration event to be identified."
+    geography: to_be_established
+    event_period: to_be_established
+    participant_role_coverage: []
+    evidence_access_status: unknown
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: ""
+    risks_and_gaps: ["No migration event or incumbent/incoming provider access has been identified."]
+    next_action: "Identify customer-side service owner and incumbent/incoming provider role profiles."
+  - candidate_id: CAND-003
+    target_case_id: PCR-003
+    scenario_ref: NGBOSS-SCN-008
+    description: "Candidate multi-party usage or settlement dispute to be identified."
+    geography: to_be_established
+    event_period: to_be_established
+    participant_role_coverage: []
+    evidence_access_status: unknown
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: ""
+    risks_and_gaps: ["No dispute event or independent metering/billing perspectives have been identified."]
+    next_action: "Identify billed-party and provider-side billing or settlement role profiles."
+follow_up_actions:
+  - {action_id: FW-001, description: "Build candidate organisation and role-profile longlist across sampling dimensions.", owner_role: Research lead, status: open}
+  - {action_id: FW-002, description: "Identify bounded candidate events and apply the case-selection rubric.", owner_role: Research lead, status: open}
+  - {action_id: FW-003, description: "Agree consent, attribution, sanitisation and retention before substantive collection.", owner_role: Research lead, status: open}
