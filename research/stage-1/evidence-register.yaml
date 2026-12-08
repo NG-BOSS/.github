@@ -132,7 +132,7 @@ evidence:
   - id: EVD-009
     title: "AI risk management is framed as a lifecycle responsibility"
     source_refs: [SRC-009]
-    evidence_class: academic_research
+    evidence_class: standards_or_regulation
     epistemic_status: sourced
     observation: "NIST AI RMF's Generative AI Profile provides a cross-sector resource for incorporating trustworthiness considerations into the design, development, use and evaluation of generative AI systems."
     interpretation: "Trust cannot be reduced to model accuracy. It includes context of use, impacts, evaluation, monitoring, governance and the responsibilities of multiple AI actors."
