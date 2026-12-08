@@ -51,14 +51,16 @@ for example_name, schema_name in schema_examples.items():
             location = ".".join(str(part) for part in error.absolute_path) or "<root>"
             errors.append(f"{example_name}:{location}: {error.message}")
 
-for relative_path, schema_name in [
+validated_records = [
     ("research/stage-1/operating-scenarios.yaml", "operating-scenario-catalog.schema.json"),
     ("research/stage-1/industry-case-register.yaml", "industry-case-register.schema.json"),
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-001-enterprise-service-accountability.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-002-provider-substitution.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-003-usage-settlement-dispute.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/fieldwork-recruitment/fieldwork-register.yaml", "research-fieldwork-register.schema.json"),
-]:
+    ("research/stage-1/fieldwork-recruitment/access-register.yaml", "research-case-access-register.schema.json"),
+]
+for relative_path, schema_name in validated_records:
     data_path = ROOT / relative_path
     schema = schemas.get(schema_name)
     if not data_path.exists() or schema is None:
@@ -76,5 +78,6 @@ if errors:
 
 print(
     f"Validated {len(yaml_files)} YAML files, {len(schemas)} JSON Schemas, "
-    f"{len(schema_examples)} examples, Stage 1 scenarios, case registers and fieldwork register."
+    f"{len(schema_examples)} examples, Stage 1 scenarios, case registers, "
+    "fieldwork register and case access register."
 )
