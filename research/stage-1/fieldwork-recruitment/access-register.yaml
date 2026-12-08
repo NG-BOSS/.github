@@ -147,6 +147,72 @@ organisation_targets:
     consent_status: not_requested
     independence_note: "Fallback category; seek both sides of one bounded dispute and a traceable usage-to-invoice chain."
     next_action: "Identify one dispute period and establish bilateral participation feasibility."
+  - target_id: ORG-TGT-014
+    target_name_or_description: "SGN operational technology connectivity service owner"
+    target_type: enterprise_critical_infrastructure_customer
+    candidate_refs: [CAND-006]
+    role_profiles: [enterprise_service_owner, operational_technology_service_owner, service_assurance_lead, procurement_contract_owner]
+    access_route: "Official SGN corporate or supplier contact route to be verified; seek permissioned referral to the SGN service owner."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "SGN is the named customer; its account is essential to balance Arqiva's provider-authored case material."
+    next_action: "Verify an appropriate public route and whether SGN can discuss a bounded connectivity or resilience event."
+  - target_id: ORG-TGT-015
+    target_name_or_description: "Arqiva managed connectivity service owner"
+    target_type: managed_connectivity_provider
+    candidate_refs: [CAND-006]
+    role_profiles: [managed_service_owner, network_operations_lead, service_assurance_lead, commercial_contract_owner]
+    access_route: "Official Arqiva corporate or utilities business contact route to be verified."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Arqiva is the case publisher and managed-service provider; its account must be triangulated with SGN and any underlying providers."
+    next_action: "Verify route and identify the operational owner and underlying cellular/satellite provider boundaries."
+  - target_id: ORG-TGT-016
+    target_name_or_description: "EE wholesale network service and contract owner"
+    target_type: mobile_network_operator_and_wholesale_provider
+    candidate_refs: [CAND-007]
+    role_profiles: [wholesale_contract_owner, network_service_owner, commercial_dispute_owner, migration_operations]
+    access_route: "Official EE/BT corporate or business contact route to be verified; no legal or case-team contact assumed."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "EE is a named party to the public litigation; any operational account must be distinguished from its pleaded legal position."
+    next_action: "Verify an appropriate route and whether a former service/wholesale owner can discuss the migration at a non-confidential level."
+  - target_id: ORG-TGT-017
+    target_name_or_description: "Virgin Mobile Telecoms / Virgin Media O2 wholesale and migration owner"
+    target_type: mobile_virtual_network_operator_and_service_provider
+    candidate_refs: [CAND-007]
+    role_profiles: [mvno_service_owner, wholesale_contract_owner, migration_operations, commercial_dispute_owner]
+    access_route: "Official Virgin Media O2 corporate or business contact route to be verified."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Virgin Mobile is a named party to the litigation; distinguish its operational account from its legal submissions and corporate affiliation."
+    next_action: "Verify route and identify whether operational migration participants can be approached."
+  - target_id: ORG-TGT-018
+    target_name_or_description: "Vodafone incoming network service owner"
+    target_type: mobile_network_operator
+    candidate_refs: [CAND-007]
+    role_profiles: [wholesale_service_owner, network_operations_lead, migration_operations, service_assurance_lead]
+    access_route: "Official Vodafone business or wholesale contact route to be verified."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Vodafone is the incoming network provider described in the judgment; its perspective is needed to test the migration boundary independently."
+    next_action: "Verify route and whether an appropriate former or current wholesale operations role can discuss the event."
+  - target_id: ORG-TGT-019
+    target_name_or_description: "BT Wholesale interconnect billing and dispute process owner"
+    target_type: wholesale_network_operator_and_billing_provider
+    candidate_refs: [CAND-008]
+    role_profiles: [interconnect_billing_owner, wholesale_dispute_manager, revenue_assurance_lead]
+    access_route: "Official BT Wholesale business or regulatory enquiry route to be verified."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "BT is named in the historical forum minutes; the counterparty is not independently identified and the source is dated."
+    next_action: "Verify route and seek a current bilateral dispute alternative rather than assuming the historical case is accessible."
 organisation_role_longlist:
   - group_id: RLG-001
     priority: critical
