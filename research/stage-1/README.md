@@ -1,6 +1,6 @@
 # Stage 1: Outside-in landscape and ambition research
 
-**Status:** Initial evidence baseline  
+**Status:** Initial secondary evidence baseline plus proposed stakeholder and scenario research tranche  
 **Research cut-off:** 8 December 2026  
 **Maturity:** Preliminary. This is not a validated industry consensus, approved target architecture, or normative requirements baseline.
 
@@ -21,7 +21,7 @@ Each record distinguishes:
 
 Confidence is not importance. A high-impact issue may have low confidence. Conflicting evidence must be retained rather than averaged away. Vendor and industry-association research is useful but must be labelled with its provenance and potential perspective.
 
-## Initial work products
+## Research assets
 
 | Asset | Purpose |
 |---|---|
@@ -29,7 +29,15 @@ Confidence is not importance. A high-impact issue may have low confidence. Confl
 | [Evidence register](evidence-register.yaml) | Atomic evidence statements with interpretation and implications |
 | [Change-driver assessment](change-driver-assessment.yaml) | Cross-domain assessment of external forces and uncertainties |
 | [Stakeholder ambitions](stakeholder-ambitions.yaml) | Initial ambition and tension hypotheses by stakeholder group |
-| [Research questions](research-questions.yaml) | Questions to direct subsequent interviews, desk research and scenario work |
+| [Research questions](research-questions.yaml) | Questions to direct interviews, desk research and scenario work |
+| [Research agenda](research-agenda.yaml) | Six prioritised Stage 1 work packages |
+| [Source expansion](source-expansion.yaml) and [evidence expansion](evidence-expansion.yaml) | Additional research sources and evidence records |
+| [Cross-cutting tensions](cross-cutting-tensions.yaml) | Unresolved tensions to test, not design decisions |
+| [Stakeholder evidence protocol](stakeholder-evidence-protocol.md) | Evidence classes, claim maturity, sampling, collection and quality controls |
+| [Interview guides](interview-guides.md) | Semi-structured prompts for WP-1A to WP-1F |
+| [Sampling framework](sampling-framework.yaml) | Maximum-variation coverage across stakeholder and operating contexts |
+| [Operating scenario catalogue](operating-scenarios.yaml) | Eight proposed cross-ecosystem operating scenarios |
+| [Operating scenario schema](../../schemas/operating-scenario-catalog.schema.json) | Machine validation for the detailed scenario catalogue |
 
 ## Initial synthesis
 
@@ -44,16 +52,47 @@ The first evidence pass indicates several important shifts:
 
 These are preliminary interpretations of the cited evidence, not settled requirements.
 
+## Stakeholder research and scenario tranche
+
+The next tranche moves from secondary-source synthesis to primary stakeholder evidence and case-based operating research.
+
+### Evidence collection
+
+The protocol distinguishes direct observation, stakeholder account, documentary evidence, operational measurement, case study, secondary source, interpretation and hypothesis. It separately classifies the maturity of a claimed practice as aspiration, planned, piloted, deployed, measured or repeatable.
+
+Research should reconstruct specific recent events and journeys, not rely only on generic descriptions of desired futures. It should cover commercial and operational lifecycles, decision rights, contractual commitments, information access, provider hand-offs, exceptions, disputes and recovery. Sample selection should maximise variation across operator types, enterprise contexts, geographies, infrastructure ownership and operating models. It is not a statistical quota.
+
+### Initial operating scenarios
+
+The catalogue defines eight proposed scenarios:
+
+1. Enterprise service composition across independent providers.
+2. Service recomposition when capacity becomes constrained.
+3. Continuity across terrestrial and non-terrestrial access.
+4. An authorised agent discovering and invoking a network capability.
+5. Cross-provider degradation and incident coordination.
+6. Provider substitution while preserving service accountability.
+7. Disputed usage and multi-party settlement.
+8. Containment and recovery after a failed agentic operational action.
+
+Each scenario records context, trigger, actors, objectives, normal flow, exception paths, decision points, information needs, authority questions, outcome measures, evidence links and validation needs. The scenarios are research constructs, not claims of universal current practice or approved target-state designs.
+
+### Synthesis rules
+
+- Preserve the distinction between what is observed, reported, inferred and proposed.
+- Link stakeholder evidence to research questions, tensions and scenarios.
+- Seek disconfirming cases and retain contradictions.
+- Do not infer market-wide prevalence from a small sample.
+- Do not turn scenarios directly into software requirements or architecture.
+- Interpret shared findings separately for NG-BSS and NG-OSS only after the operating need and responsibility context are understood.
+
 ## Research sequence
 
-The next research iteration should:
-
-1. Expand and diversify the evidence base, especially primary operator, enterprise customer, developer, infrastructure-provider and regulator material.
-2. Test the ambition hypotheses with stakeholder interviews and structured desk research.
-3. Develop a small set of cross-ecosystem operating scenarios, including failure, degraded service and provider substitution.
-4. Identify contradictions and structural tensions, not only trends.
-5. Separate near-term realities (0–3 years), medium-term transitions (3–7 years) and longer-horizon possibilities (7–12+ years).
-6. Produce reviewed findings with explicit confidence and traceability before Stage 2 experience design.
+1. Complete the stakeholder evidence collection and scenario validation tranche.
+2. Expand and diversify evidence, especially primary operator, enterprise customer, developer, infrastructure-provider and regulator material.
+3. Identify contradictions and structural tensions, not only trends.
+4. Separate near-term realities (0–3 years), medium-term transitions (3–7 years) and longer-horizon possibilities (7–12+ years).
+5. Produce reviewed findings with explicit confidence and traceability before Stage 2 experience design.
 
 ## Interpretation guardrails
 
@@ -67,4 +106,4 @@ The next research iteration should:
 
 ## Review status
 
-This baseline is ready for research expansion and challenge. Stakeholder ambitions remain hypotheses until supported by direct evidence. No capability model, target architecture or normative requirement is approved by this research package.
+The secondary evidence baseline and proposed stakeholder/scenario research instruments are available for review. Stakeholder ambitions and operating scenarios remain hypotheses until supported by direct evidence. No capability model, target architecture or normative requirement is approved by this research package.
