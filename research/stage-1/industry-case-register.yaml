@@ -1,0 +1,112 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: preliminary_case_inventory
+research_cutoff: "2026-12-08"
+cases:
+  - id: CASE-001
+    title: "Commercial network API ecosystem and channel-mediated distribution"
+    organisations: ["GSMA Open Gateway participants", "mobile network operators", "hyperscalers", "aggregators", "CPaaS providers"]
+    geography: "Multi-market; source reports 65 markets"
+    scenario_refs: [NGBOSS-SCN-005, NGBOSS-SCN-002, NGBOSS-SCN-007]
+    source_refs: [CASE-SRC-001, CASE-SRC-002, CASE-SRC-007]
+    maturity: deployed
+    claims: ["GSMA reported 86 operator groups, more than 300 networks, over 60 channel partners and more than 300 commercial instances of 20 CAMARA APIs across 65 markets in March 2026.", "The GSMA case catalogue includes use cases in financial services, automotive, media and other sectors.", "IBM Consulting's August 2026 participation announcement describes enterprise discovery, solution design, integration and managed-services support."]
+    limitations: ["Counts are association-reported and do not quantify active consumption, revenue, retention or customer outcome.", "Portfolio and partnership announcements do not establish one uniform commercial or operational model."]
+    missing_perspectives: ["enterprise API buyers", "developers using APIs in production", "operator product and finance owners", "aggregator operations teams"]
+    research_questions: ["What proportion of launched APIs have recurring production demand?", "Who owns customer support, assurance, refunds and disputes across the channel?", "How are usage, consent, entitlement and revenue reconciled?"]
+    initial_assessment: partially_supports
+    confidence: medium
+  - id: CASE-002
+    title: "O2 Satellite direct-to-device service launch"
+    organisations: ["Virgin Media O2", "SpaceX Starlink"]
+    geography: "United Kingdom"
+    scenario_refs: [NGBOSS-SCN-004, NGBOSS-SCN-002]
+    source_refs: [CASE-SRC-003]
+    maturity: deployed
+    claims: ["Virgin Media O2 announced O2 Satellite launch on 26 February 2026, describing automatic connection when conventional cellular coverage is unavailable.", "The launch announcement described supported messaging and selected application data, a restricted initial device set and a £3 monthly bolt-on price.", "The operator stated a landmass coverage increase from 89% to 95%."]
+    limitations: ["Operator launch announcement; independent coverage and performance measurements are absent.", "Initial device and application restrictions mean this does not establish generic continuity across all devices, applications or service classes."]
+    missing_perspectives: ["subscribers", "enterprise customers", "retail and care teams", "network operations", "satellite partner operations"]
+    research_questions: ["How are eligibility, billing, support and incident ownership divided?", "What happens when satellite capacity or application support is unavailable?", "How are transitions measured and communicated?"]
+    initial_assessment: partially_supports
+    confidence: medium
+  - id: CASE-003
+    title: "Agent-assisted network operations at One NZ"
+    organisations: ["One NZ", "Google Cloud", "Future Connections"]
+    geography: "New Zealand"
+    scenario_refs: [NGBOSS-SCN-005, NGBOSS-SCN-008, NGBOSS-SCN-006]
+    source_refs: [CASE-SRC-004]
+    maturity: deployed
+    claims: ["Google Cloud's March 2026 account states that One NZ deployed an Autonomous Data Steward and a Core Network VoLTE Agent as part of its autonomous network operations framework."]
+    limitations: ["Vendor-authored source provides no detailed operational metrics, authority boundaries or independent evaluation.", "Production scope, permitted actions, approval model and recovery process need operator-side confirmation."]
+    missing_perspectives: ["One NZ network operations", "risk and security owners", "service assurance", "frontline engineers", "affected customers"]
+    research_questions: ["Which actions can agents execute without human approval?", "How are identity, delegated authority, change windows and rollback controlled?", "How are agent decisions audited?"]
+    initial_assessment: partially_supports
+    confidence: low
+  - id: CASE-004
+    title: "Multi-agent network operations for major-event traffic"
+    organisations: ["China Mobile", "ZTE"]
+    geography: "China"
+    scenario_refs: [NGBOSS-SCN-003, NGBOSS-SCN-006, NGBOSS-SCN-008]
+    source_refs: [CASE-SRC-005]
+    maturity: deployed
+    claims: ["The GSMA Foundry case study describes cross-domain agents coordinating network resource allocation for major events and reports use by China Mobile.", "The case identifies integration between network operations and business operations as an important challenge."]
+    limitations: ["Vendor-associated case study; reported benefits and deployment coverage require independent corroboration.", "Major-event optimisation is bounded and does not establish general allocation policy across customers or providers."]
+    missing_perspectives: ["event organisers", "enterprise customers", "operations staff", "commercial owners", "independent measurement"]
+    research_questions: ["How are competing service priorities represented and authorised?", "How are customer commitments considered in optimisation?", "What happens when automated optimisation worsens another service?"]
+    initial_assessment: partially_supports
+    confidence: low
+  - id: CASE-005
+    title: "Explainable incident diagnosis using fragmented network evidence"
+    organisations: ["Singtel", "TM Forum Catalyst participants"]
+    geography: "Singapore"
+    scenario_refs: [NGBOSS-SCN-006, NGBOSS-SCN-008]
+    source_refs: [CASE-SRC-006]
+    maturity: measured
+    claims: ["TM Forum reports Singtel Mobile Core professionals assessed incidents from November 2025 and March 2026 and calibrated the solution using live data.", "The report states diagnosis time fell from about 60 minutes to 5 minutes and recovery time from 2 to 3 hours to 60 minutes.", "The report describes controlled production since September 2026 with one authorised user and limited data; the operator retained the decision and execution of corrective action."]
+    limitations: ["Controlled-production scope is narrow and is not autonomous remediation at scale.", "Wider sample size, causal attribution and sustained performance require validation."]
+    missing_perspectives: ["additional operations teams", "customer service owners", "network vendors", "independent assurance"]
+    research_questions: ["How representative were incidents and what was the baseline?", "How is root-cause accuracy measured?", "What evidence is needed before remediation authority is delegated?"]
+    initial_assessment: supports
+    confidence: medium
+  - id: CASE-006
+    title: "Multi-provider NTN partnership and demonstration activity"
+    organisations: ["Orange", "AST SpaceMobile", "Satellite Connect Europe", "OQ Technology", "Telefónica Germany"]
+    geography: "Europe"
+    scenario_refs: [NGBOSS-SCN-004, NGBOSS-SCN-002]
+    source_refs: [CASE-SRC-008]
+    maturity: planned
+    claims: ["GSMA reported a planned Telefónica Germany and OQ Technology live demonstration of direct-to-device satellite communications using standard smartphones."]
+    limitations: ["The source describes a planned demonstration, not measured results or commercial deployment.", "This does not evidence end-to-end multi-provider orchestration or operational accountability."]
+    missing_perspectives: ["end users", "operator core network teams", "satellite service operations", "regulators", "device manufacturers"]
+    research_questions: ["How is terrestrial core integration achieved?", "Who controls service selection and customer policy?", "What service levels, charging and fault-management arrangements are agreed?"]
+    initial_assessment: not_tested
+    confidence: low
+scenario_assessments:
+  - scenario_ref: NGBOSS-SCN-002
+    judgement: partially_supports
+    rationale: "API channel ecosystems and NTN partnerships demonstrate multi-party capability and commercial relationships, but public evidence does not yet show a complete enterprise outcome contract, integrated fulfilment and end-to-end accountability."
+    key_gap: "A detailed enterprise service case with contract, provider responsibility matrix and live fulfilment evidence."
+  - scenario_ref: NGBOSS-SCN-003
+    judgement: partially_supports
+    rationale: "Major-event network optimisation demonstrates bounded capacity allocation and automated network adjustment, but not cross-provider allocation under conflicting commercial commitments."
+    key_gap: "An operational case showing priority policy, customer commitments, cost allocation and exception approval."
+  - scenario_ref: NGBOSS-SCN-004
+    judgement: partially_supports
+    rationale: "O2 Satellite provides a commercial terrestrial-satellite complement, while other partnerships remain at demonstration or development stage. Device, application, geography and service constraints are material."
+    key_gap: "Measured transition, service quality, support, charging and incident data across terrestrial and satellite providers."
+  - scenario_ref: NGBOSS-SCN-005
+    judgement: partially_supports
+    rationale: "Network API commercialisation and telecom agent deployments demonstrate machine-facing interfaces and operational agents, but do not evidence general agents autonomously consuming cross-provider capabilities under delegated commercial authority."
+    key_gap: "End-to-end evidence of agent identity, principal delegation, entitlement, usage charging, revocation and dispute handling."
+  - scenario_ref: NGBOSS-SCN-006
+    judgement: supports
+    rationale: "Singtel's controlled-production case demonstrates fragmented network evidence assembled for faster diagnosis, with human authority retained for corrective action. Broader cross-provider incident coordination remains unproven."
+    key_gap: "A multi-provider service incident with shared evidence, named incident command and verified customer outcome."
+  - scenario_ref: NGBOSS-SCN-007
+    judgement: not_tested
+    rationale: "The initial public cases do not provide sufficient evidence of provider substitution while preserving contractual service accountability."
+    key_gap: "A real enterprise provider migration or substitution case, including data portability, contract transfer, service continuity and liability."
+  - scenario_ref: NGBOSS-SCN-008
+    judgement: partially_supports
+    rationale: "Agentic and multi-agent network operations are documented, but detailed evidence of failed autonomous actions, containment, rollback, compensation and customer recourse is missing."
+    key_gap: "A documented automation failure or near miss with audit trail, containment, rollback and accountability evidence."
