@@ -10,19 +10,22 @@ research_objectives:
   - "Trace the dispute from detection through evidence exchange, adjustment and closure."
   - "Determine whether the cause was measurement, identity, event correlation, contract interpretation, timing or organisational hand-off."
 target_participant_profiles:
-  - "Enterprise or wholesale customer disputing a charge"
-  - "Provider billing, revenue assurance or finance representative"
+  - "T-Mobile USA wholesale billing, mediation or revenue-assurance owner"
+  - "Lycamobile USA wholesale finance, billing-data or revenue-assurance owner"
+  - "Third-party billing/mediation service provider involved in T-Mobile's Lycamobile usage processing, if identifiable and permissioned"
   - "Usage mediation, metering or API platform owner"
   - "Aggregator or intermediary where applicable"
   - "Contract/commercial owner responsible for settlement"
 event_scope:
   event_type: "A bounded usage, charging, invoicing, revenue-share or settlement dispute involving two or more parties."
-  geography: "To be established"
-  period: "To be established; prefer a recent event with retrievable records"
+  geography: "United States; King County, Washington commercial litigation"
+  period: "IMSI allocation issue from around July 2021; CDR concerns raised July 2022; invoice disputes September-November 2022; settlement notice 11 September 2024 and dismissal with prejudice 19 September 2024 (docket chronology to be officially corroborated)"
   in_scope:
     - "Relevant service and contract terms"
     - "Raw or mediated usage evidence through rated/charged amount"
     - "Dispute, adjustment, credit or settlement outcome"
+    - "The competing T-Mobile complaint and Lycamobile answer/counterclaim narratives, with allegations explicitly separated from findings"
+    - "The reported settlement and dismissal, without inferring settlement terms or admissions"
   out_of_scope:
     - "Generic billing transformation without an actual dispute"
     - "Unrelated consumer billing complaints unless they expose a multi-party usage chain"
@@ -42,6 +45,11 @@ consent_and_attribution:
 triangulation: []
 findings: []
 open_questions:
+  - "Can the sequence from IMSI allocation and subscriber provisioning through network usage, CDR generation, mediation, invoice aggregation and wholesale charging be corroborated?"
+  - "What did T-Mobile allege, what did Lycamobile allege in response, and which facts (if any) were judicially determined?"
+  - "Can official court records corroborate the September 2024 settlement notice and dismissal with prejudice?"
+  - "Can either party provide a sanitised evidence walkthrough covering IMSI allocation, CDRs, invoice reports, disputed invoices and reconciliation?"
+  - "What role did the unnamed third-party billing service provider play, and can it be identified without inferring or disclosing confidential information?"
   - "Which specific event can be reconstructed with more than one independent participant?"
   - "Which contemporaneous, sanitised artefacts can corroborate the account?"
   - "What counter-evidence would challenge the initial scenario assumption?"
