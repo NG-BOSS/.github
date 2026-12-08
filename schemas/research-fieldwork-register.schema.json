@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NG-BOSS/.github/schemas/research-fieldwork-register.schema.json",
+  "title": "NG-BOSS Stage 1 Research Fieldwork Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "programme_id", "register_status", "updated_at", "sampling_method", "representativeness_claim", "participants", "candidate_cases", "follow_up_actions"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "programme_id": {"const": "NGBOSS"},
+    "register_status": {"enum": ["preparation", "recruiting", "active", "paused", "closed"]},
+    "updated_at": {"type": "string", "format": "date"},
+    "sampling_method": {"const": "purposive_maximum_variation"},
+    "representativeness_claim": {"const": "none"},
+    "participants": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["participant_ref", "role_profile", "organisation_category", "contact_status", "consent_status"],
+      "properties": {
+        "participant_ref": {"type": "string"},
+        "role_profile": {"type": "string"},
+        "organisation_category": {"type": "string"},
+        "geography": {"type": "string"},
+        "case_refs": {"type": "array", "items": {"type": "string"}},
+        "contact_status": {"enum": ["not_contacted", "contacted", "screening", "confirmed", "declined", "deferred"]},
+        "consent_status": {"enum": ["not_requested", "pending", "granted", "declined", "withdrawn"]},
+        "attribution_basis": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    }},
+    "candidate_cases": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["candidate_id", "target_case_id", "scenario_ref", "description", "geography", "event_period", "participant_role_coverage", "evidence_access_status", "consent_status", "screening_status", "selection_scores", "selection_decision", "selection_rationale", "risks_and_gaps", "next_action"],
+      "properties": {
+        "candidate_id": {"type": "string", "pattern": "^CAND-[0-9]{3,}$"},
+        "target_case_id": {"enum": ["PCR-001", "PCR-002", "PCR-003"]},
+        "scenario_ref": {"type": "string"},
+        "description": {"type": "string"},
+        "geography": {"type": "string"},
+        "event_period": {"type": "string"},
+        "participant_role_coverage": {"type": "array", "items": {"type": "string"}},
+        "evidence_access_status": {"enum": ["unknown", "public_only", "walkthrough_possible", "sanitised_artefacts_possible", "restricted", "adequate"]},
+        "consent_status": {"enum": ["not_requested", "pending", "agreed", "declined"]},
+        "screening_status": {"enum": ["not_contacted", "contacted", "screening", "eligible", "ineligible", "deferred"]},
+        "selection_scores": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0, "maximum": 3}},
+        "selection_decision": {"enum": ["pending", "selected", "deferred", "rejected"]},
+        "selection_rationale": {"type": "string"},
+        "risks_and_gaps": {"type": "array", "items": {"type": "string"}},
+        "next_action": {"type": "string"}
+      }
+    }},
+    "follow_up_actions": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["action_id", "description", "owner_role", "status"],
+      "properties": {
+        "action_id": {"type": "string"},
+        "description": {"type": "string"},
+        "owner_role": {"type": "string"},
+        "status": {"enum": ["open", "in_progress", "blocked", "complete"]}
+      }
+    }}
+  }
+}
