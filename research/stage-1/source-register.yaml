@@ -1,0 +1,124 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+sources:
+  - id: SRC-001
+    title: "IMT towards 2030 and beyond (IMT-2030)"
+    publisher: "International Telecommunication Union (ITU-R)"
+    url: "https://www.itu.int/en/itu-r/study-groups/rsg5/rwp5d/imt-2030/pages/default.aspx"
+    publication_date: "2026-11"
+    accessed_date: "2026-12-08"
+    source_type: standards_body_primary
+    perspective: "Global intergovernmental radio-communications framework and work programme"
+    supports: [EVD-001]
+    limitations:
+      - "Framework scenarios and technical requirements are not evidence of commercial deployment or customer demand."
+      - "Some work programme milestones are in progress and must be rechecked as approvals occur."
+  - id: SRC-002
+    title: "The Mobile Economy 2026"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: industry_association_research
+    perspective: "Mobile industry economic, market and operator perspective"
+    supports: [EVD-002]
+    limitations:
+      - "Industry association analysis; forecasts and survey findings require examination of methodology and assumptions."
+      - "Aggregate economic impact does not establish the business case for any individual operator or service."
+  - id: SRC-003
+    title: "Satellite direct-to-device (D2D)"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/mobile-policy-handbook/spectrum-management-and-licensing/satellite-direct-to-device-d2d/"
+    publication_date: "2025-10-15"
+    accessed_date: "2026-12-08"
+    source_type: industry_association_policy_analysis
+    perspective: "Mobile industry policy and spectrum perspective"
+    supports: [EVD-003]
+    limitations:
+      - "Describes technology and policy context; commercial availability and service performance vary by market and provider."
+      - "Regulatory, spectrum and handset constraints are jurisdiction- and implementation-specific."
+  - id: SRC-004
+    title: "Open Gateway: State-of-the-Market Report, H1 2026"
+    publisher: "GSMA Intelligence"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsmai-publish-the-latest-open-gateway-state-of-the-market-read-it-to-find-out-valuable-insights/"
+    publication_date: "2026-07-13"
+    accessed_date: "2026-12-08"
+    source_type: industry_association_market_research
+    perspective: "Network API market development, commercial execution and ecosystem readiness"
+    supports: [EVD-004]
+    limitations:
+      - "Market tracking and demand indices are not equivalent to recurring revenue, profitability or broad end-customer adoption."
+      - "Aggregator prominence may differ by region, use case and operator strategy."
+  - id: SRC-005
+    title: "Data Act explained"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+    publication_date: "2025"
+    accessed_date: "2026-12-08"
+    source_type: regulation_and_official_guidance
+    perspective: "European Union regulatory perspective on data access, processing services and switching"
+    supports: [EVD-005]
+    limitations:
+      - "Applicability depends on the regulated service, actor, data and jurisdiction."
+      - "Legal interpretation requires the regulation text and current authoritative guidance."
+  - id: SRC-006
+    title: "Timeline for the Implementation of the EU AI Act"
+    publisher: "European Commission AI Act Service Desk"
+    url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: regulation_and_official_guidance
+    perspective: "EU AI regulatory implementation timeline"
+    supports: [EVD-006]
+    limitations:
+      - "The AI Act is risk- and role-based; not every AI use case has the same obligations."
+      - "The timeline reflects amendments and should be revalidated before legal or compliance decisions."
+  - id: SRC-007
+    title: "GS MEC 003 V4.1.1: Multi-access Edge Computing; Framework and Reference Architecture"
+    publisher: "European Telecommunications Standards Institute (ETSI)"
+    url: "https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/04.01.01_60/gs_MEC003v040101p.pdf"
+    publication_date: "2025-05"
+    accessed_date: "2026-12-08"
+    source_type: technical_specification
+    perspective: "Multi-access edge computing framework and functional entities"
+    supports: [EVD-007]
+    limitations:
+      - "A reference architecture describes technical framework concepts, not the complete commercial or operational ecosystem."
+      - "Implementation and deployment patterns may vary."
+  - id: SRC-008
+    title: "Establishing Higher Levels of Automation and Trust: AIOps Network Operator Survey"
+    publisher: "Heavy Reading / Omdia, published by RADCOM"
+    url: "https://radcom.com/wp-content/uploads/2025/10/HR-AIOps-Network-Operator-Survey.pdf"
+    publication_date: "2025-10"
+    accessed_date: "2026-12-08"
+    source_type: vendor_sponsored_industry_survey
+    perspective: "Operator AIOps adoption and network automation survey"
+    supports: [EVD-008]
+    limitations:
+      - "Vendor-sponsored survey; sponsorship and sample composition may influence framing."
+      - "Reported evaluation activity does not establish production deployment, autonomy level or realised outcomes."
+  - id: SRC-009
+    title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    publisher: "National Institute of Standards and Technology (NIST)"
+    url: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    publication_date: "2024-07-26"
+    accessed_date: "2026-12-08"
+    source_type: government_framework
+    perspective: "Cross-sector AI risk management and trustworthy AI lifecycle"
+    supports: [EVD-009]
+    limitations:
+      - "Voluntary framework; not telecom-specific and not a substitute for applicable law."
+      - "Generative AI profile does not by itself resolve agent-specific delegation and operational control requirements."
+  - id: SRC-010
+    title: "The State of Mobile Internet Connectivity 2025: Network Coverage and Infrastructure"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/somic/wp-content/uploads/2025/09/The-State-of-Mobile-Internet-Connectivity-2025-Network-Coverage-and-Infrastructure.pdf"
+    publication_date: "2025-09"
+    accessed_date: "2026-12-08"
+    source_type: industry_association_research
+    perspective: "Global mobile coverage, infrastructure and connectivity inclusion"
+    supports: [EVD-010]
+    limitations:
+      - "Global aggregates can conceal regional, demographic and service-quality differences."
+      - "Coverage availability is distinct from affordability, adoption, usage and service continuity."
