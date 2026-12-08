@@ -1,0 +1,86 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: research_synthesis_hypotheses
+research_cutoff: "2026-12-08"
+purpose: "Capture tensions that cut across change drivers and stakeholder groups. These are questions to investigate, not design decisions."
+tensions:
+  - id: TEN-001
+    title: "Customer outcome accountability versus distributed control"
+    evidence_refs: [EVD-003, EVD-004, EVD-005, EVD-011]
+    proposition: "Customers may expect one accountable service experience even when delivery and control are distributed across multiple independent providers."
+    investigate:
+      - "Who owns the end-to-end promise, and what authority and evidence do they need?"
+      - "How are provider dependencies, exclusions, fault attribution and remedies represented?"
+      - "Can accountability be accepted without direct control of all contributing resources?"
+  - id: TEN-002
+    title: "Connectivity scale economics versus adjacent-service complexity"
+    evidence_refs: [EVD-002, EVD-012, EVD-016]
+    proposition: "Growth beyond connectivity may be strategically attractive but difficult to scale profitably when operators lack differentiation or system-integration economics."
+    investigate:
+      - "Which assets or capabilities create defensible operator value?"
+      - "Which roles should be owned, partnered, brokered or left to specialist providers?"
+      - "What evidence demonstrates sustainable customer demand and positive unit economics?"
+  - id: TEN-003
+    title: "Open capability exposure versus policy and commercial control"
+    evidence_refs: [EVD-004, EVD-017]
+    proposition: "Broad capability access may increase reach, but providers still need control over eligibility, context, quality, price, privacy, risk and permitted use."
+    investigate:
+      - "How are capability policies expressed and enforced at discovery and runtime?"
+      - "What happens when provider capability, price or policy changes during a live service?"
+      - "How are consumption and outcomes attributed across intermediaries?"
+  - id: TEN-004
+    title: "Dynamic optimisation versus predictable commitments"
+    evidence_refs: [EVD-001, EVD-007, EVD-015]
+    proposition: "Dynamic placement and network adaptation can improve efficiency, but may make performance, location, cost and assurance harder to predict."
+    investigate:
+      - "Which service attributes can vary dynamically and which must remain invariant?"
+      - "How are constraints, tolerances and degradation modes agreed and measured?"
+      - "What evidence is needed to explain optimisation decisions?"
+  - id: TEN-005
+    title: "Agent autonomy versus attributable authority"
+    evidence_refs: [EVD-008, EVD-009, EVD-014, EVD-017]
+    proposition: "Agents may need to execute across business and operational systems, but each action must remain within an attributable and revocable authority chain."
+    investigate:
+      - "How are principal, agent, model, tool and execution identity distinguished?"
+      - "How are approval, delegation, limits, escalation, expiry and revocation enforced?"
+      - "How are action outcomes, uncertainty and reversibility recorded?"
+  - id: TEN-006
+    title: "Energy efficiency versus capacity, resilience and AI-driven demand"
+    evidence_refs: [EVD-013]
+    proposition: "Energy optimisation can conflict with capacity headroom, resilience, latency and future demand assumptions."
+    investigate:
+      - "How are energy and carbon constraints incorporated into resource and investment decisions?"
+      - "How are absolute consumption, intensity and embodied or Scope 3 impacts measured?"
+      - "Who determines acceptable trade-offs and under what service commitments?"
+  - id: TEN-007
+    title: "Portability versus specialised optimisation"
+    evidence_refs: [EVD-005, EVD-007, EVD-015, EVD-016]
+    proposition: "Customers and providers may value portability and provider choice while relying on specialised platforms, hardware acceleration, local integrations or proprietary capabilities."
+    investigate:
+      - "What must be portable: data, workloads, policies, identity, service state, operational evidence or commercial agreements?"
+      - "What is the cost and time to substitute a provider in practice?"
+      - "Which dependencies should be disclosed and tested before contract commitment?"
+  - id: TEN-008
+    title: "Standardised interfaces versus differentiated service behaviour"
+    evidence_refs: [EVD-001, EVD-004, EVD-015, EVD-017]
+    proposition: "Common interfaces can reduce integration friction but do not guarantee equivalent capabilities, semantics, performance or policy across providers."
+    investigate:
+      - "What semantic and behavioural conformance is needed beyond API syntax?"
+      - "How are capability differences, service levels and limitations discovered?"
+      - "How should the software environment handle partial interoperability?"
+  - id: TEN-009
+    title: "Unified experience versus transparent provider boundaries"
+    evidence_refs: [EVD-003, EVD-011, EVD-018]
+    proposition: "Customers want coherent experiences, but transparency about data use, provider participation, limitations and accountability remains necessary."
+    investigate:
+      - "Which provider details must be visible at purchase, during use and during incident resolution?"
+      - "How should a user understand degraded service and responsibility without being burdened by implementation detail?"
+      - "What information and recourse must be available to enterprise administrators?"
+  - id: TEN-010
+    title: "Automation scale versus operational competence and recovery"
+    evidence_refs: [EVD-008, EVD-009, EVD-014, EVD-015]
+    proposition: "Automation can reduce manual effort but may increase dependency on data quality, integration, workforce capability and reliable recovery mechanisms."
+    investigate:
+      - "How is operational understanding maintained when work is automated?"
+      - "How are failed, partial, conflicting or unsafe agent actions detected and contained?"
+      - "What human skills, roles and escalation paths remain essential?"

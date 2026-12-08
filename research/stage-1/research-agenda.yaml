@@ -1,0 +1,60 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: proposed_research_plan
+research_cutoff: "2026-12-08"
+work_packages:
+  - id: WP-1A
+    title: "Operator economics and strategic role"
+    objective: "Test which adjacent service roles operators can perform competitively and profitably, and which require partners or specialist providers."
+    priority: critical
+    methods: [operator_annual_report_analysis, executive_interviews, segment_economics, case_study_comparison]
+    target_stakeholders: [mobile_operators, fixed_operators, wholesale_providers, operator_cloud_businesses]
+    key_questions: [NGBOSS-RQ-002, NGBOSS-RQ-007]
+    outputs: [operator_role_hypotheses, value_capture_patterns, economics_evidence]
+  - id: WP-1B
+    title: "Enterprise outcome and service experience"
+    objective: "Validate enterprise expectations, buying friction, service accountability and demand for integrated multi-provider outcomes."
+    priority: critical
+    methods: [enterprise_interviews, procurement_case_analysis, journey_reconstruction, survey_method_review]
+    target_stakeholders: [enterprise_cios, network_architects, procurement_leaders, security_leaders, operations_leaders]
+    key_questions: [NGBOSS-RQ-002, NGBOSS-RQ-005, NGBOSS-RQ-009]
+    outputs: [validated_enterprise_jobs, experience_gaps, outcome_commitment_patterns]
+  - id: WP-1C
+    title: "Network capability and API economy"
+    objective: "Understand the actual lifecycle, unit economics and operating responsibilities of network capability exposure and consumption."
+    priority: critical
+    methods: [developer_interviews, aggregator_interviews, API_product_case_studies, usage_and_pricing_analysis]
+    target_stakeholders: [developers, aggregators, operators, enterprise_consumers, platform_providers]
+    key_questions: [NGBOSS-RQ-003, NGBOSS-RQ-007]
+    outputs: [capability_commerce_lifecycle, channel_and_value_flows, adoption_constraints]
+  - id: WP-1D
+    title: "Agentic work and operational authority"
+    objective: "Establish where agents are being used, what they can actually do, and how authority, identity, oversight and recovery are controlled."
+    priority: critical
+    methods: [operator_case_studies, agent_security_review, workflow_observation, incident_and_control_analysis]
+    target_stakeholders: [network_operations, service_operations, customer_operations, security_architects, risk_owners]
+    key_questions: [NGBOSS-RQ-004, NGBOSS-RQ-008, NGBOSS-RQ-011]
+    outputs: [agent_participation_patterns, authority_and_control_requirements, autonomy_evidence]
+  - id: WP-1E
+    title: "Federated service responsibility and assurance"
+    objective: "Trace responsibility and evidence through services delivered by multiple infrastructure, cloud, connectivity and application providers."
+    priority: high
+    methods: [contract_analysis, incident_case_analysis, partner_interviews, service_dependency_mapping]
+    target_stakeholders: [service_integrators, operators, cloud_providers, satellite_providers, neutral_hosts, enterprise_service_owners]
+    key_questions: [NGBOSS-RQ-001, NGBOSS-RQ-005, NGBOSS-RQ-009]
+    outputs: [responsibility_patterns, cross_provider_incident_flows, assurance_evidence_needs]
+  - id: WP-1F
+    title: "Energy, resilience and resource trade-offs"
+    objective: "Understand how energy, emissions, resilience, capacity, cost and service quality are measured and traded off in real operational decisions."
+    priority: high
+    methods: [operator_sustainability_report_analysis, network_energy_case_studies, resilience_incident_review, resource_optimisation_research]
+    target_stakeholders: [network_planning, operations, sustainability, finance, infrastructure_owners]
+    key_questions: [NGBOSS-RQ-006, NGBOSS-RQ-010]
+    outputs: [resource_tradeoff_model_inputs, measurement_inventory, decision_contexts]
+research_design_rules:
+  - "Use primary stakeholder evidence where possible; secondary research generates and triangulates hypotheses."
+  - "Sample different operator types, geographies, market structures and infrastructure ownership models."
+  - "Separate stated ambition, funded initiative, deployed capability, measured outcome and repeatable commercial practice."
+  - "Record contradictory stakeholder incentives and evidence rather than forcing consensus."
+  - "For every proposed capability, identify the user, decision, context, authority, information, outcome and failure condition."
+  - "Do not move into normative requirements until a scenario and stakeholder need are sufficiently evidenced."
