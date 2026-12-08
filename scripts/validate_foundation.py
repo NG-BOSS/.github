@@ -22,10 +22,12 @@ yaml_files = sorted(
 for path in yaml_files:
     load_yaml(path)
 
+schemas = {}
 for path in sorted((ROOT / "schemas").glob("*.schema.json")):
     try:
         schema = json.loads(path.read_text(encoding="utf-8"))
         Draft202012Validator.check_schema(schema)
+        schemas[path.name] = schema
     except Exception as exc:
         errors.append(f"{path.relative_to(ROOT)}: invalid JSON Schema: {exc}")
 
@@ -39,18 +41,32 @@ schema_examples = {
 }
 for example_name, schema_name in schema_examples.items():
     example_path = ROOT / "examples" / example_name
-    schema_path = ROOT / "schemas" / schema_name
-    if not example_path.exists() or not schema_path.exists():
+    schema = schemas.get(schema_name)
+    if not example_path.exists() or schema is None:
         errors.append(f"Missing example or schema: {example_name} / {schema_name}")
         continue
     instance = load_yaml(example_path)
-    schema = json.loads(schema_path.read_text(encoding="utf-8"))
-    for error in Draft202012Validator(schema).iter_errors(instance):
-        location = ".".join(str(part) for part in error.absolute_path) or "<root>"
-        errors.append(f"{example_name}:{location}: {error.message}")
+    if instance is not None:
+        for error in Draft202012Validator(schema).iter_errors(instance):
+            location = ".".join(str(part) for part in error.absolute_path) or "<root>"
+            errors.append(f"{example_name}:{location}: {error.message}")
+
+catalog_path = ROOT / "research" / "stage-1" / "operating-scenarios.yaml"
+catalog_schema = schemas.get("operating-scenario-catalog.schema.json")
+if not catalog_path.exists() or catalog_schema is None:
+    errors.append("Missing operating scenario catalogue or its schema.")
+else:
+    catalog = load_yaml(catalog_path)
+    if catalog is not None:
+        for error in Draft202012Validator(catalog_schema).iter_errors(catalog):
+            location = ".".join(str(part) for part in error.absolute_path) or "<root>"
+            errors.append(f"{catalog_path.relative_to(ROOT)}:{location}: {error.message}")
 
 if errors:
     print("\n".join(errors))
     sys.exit(1)
 
-print(f"Validated {len(yaml_files)} YAML files, {len(list((ROOT / 'schemas').glob('*.schema.json')))} JSON Schemas and {len(schema_examples)} examples.")
+print(
+    f"Validated {len(yaml_files)} YAML files, {len(schemas)} JSON Schemas, "
+    f"{len(schema_examples)} examples and the Stage 1 operating scenario catalogue."
+)
