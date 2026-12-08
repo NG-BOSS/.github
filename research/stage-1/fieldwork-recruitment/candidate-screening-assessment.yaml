@@ -95,6 +95,57 @@ candidate_assessments:
     decisive_gaps: ["Buyer and counterparty are anonymous.", "The document does not describe a bounded disputed invoice period, chronology or adjudication outcome.", "Reported financial values are vendor-reported.", "The counterparty perspective and source record access are unknown."]
     screening_questions: ["Can Sagacity seek permission for a buyer-side referral?", "Can the counterparty be identified and independently approached with permission?", "Can one billing period be traced from source CDR through rating, invoice, dispute and settlement?"]
     next_decision_gate: "First PCR-003 access enquiry candidate if outreach is authorised; develop a bilateral alternative in parallel."
+  - candidate_id: CAND-006
+    target_case_id: PCR-001
+    overall_disposition: conditional_candidate
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: partial
+      participant_independence: partial
+      evidence_accessibility: partial
+      outcome_observability: partial
+      counter_evidence_potential: partial
+      recency_and_relevance: supported
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: not_verified
+    strongest_public_support: "Arqiva identifies SGN as its customer and describes a five-year managed connectivity deployment using cellular and satellite paths for critical operational telemetry, with later material describing 383 sites and automatic rerouting."
+    decisive_gaps: ["Underlying network providers are not named.", "The 230-site initial announcement and later 383-site case description require scope/date reconciliation.", "A prime-provider managed service may centralise contractual accountability and fail to expose multi-provider customer coordination.", "No bounded incident or independent performance evidence is public."]
+    screening_questions: ["Can SGN and Arqiva identify a bounded outage, rerouting, service change or assurance event?", "Which cellular and satellite providers were involved, and what contractual/operational responsibilities did each hold?", "Can the customer and managed-service provider provide separate accounts and sanitised evidence?"]
+    next_decision_gate: "Retain as a conditional PCR-001 case; advance only if a real event and provider plurality or meaningful multi-party responsibility are demonstrated."
+  - candidate_id: CAND-007
+    target_case_id: PCR-002
+    overall_disposition: priority_access_lead
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: supported
+      participant_independence: supported
+      evidence_accessibility: partial
+      outcome_observability: partial
+      counter_evidence_potential: supported
+      recency_and_relevance: supported
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: not_verified
+    strongest_public_support: "The Court of Appeal judgment identifies EE, Virgin Mobile Telecoms and Vodafone, the wholesale agreement, the alternative 5G supply mechanism and migration of customers from EE to Vodafone beginning around January 2021."
+    decisive_gaps: ["The judgment is not a complete operational record and does not establish customer-level continuity or service impact.", "EE's alleged contractual breach must not be presented as a court finding.", "No public migration runbook, incident log, porting evidence or settlement ledger is available.", "Access to operational participants and Vodafone's perspective is unconfirmed."]
+    screening_questions: ["Can the migration be bounded by customer cohort, service type and relevant contract clauses?", "Which migrations were permitted under the 5G alternative-supply clause and which were disputed?", "Can both parties and Vodafone provide operational evidence independent of litigation submissions?"]
+    next_decision_gate: "Prioritise as a documentary PCR-002 lead; select only if the operational migration can be separated from legal pleadings and at least two independent operational perspectives are feasible."
+  - candidate_id: CAND-008
+    target_case_id: PCR-003
+    overall_disposition: conditional_comparator
+    dimensions:
+      scenario_materiality: supported
+      event_boundedness: partial
+      participant_independence: partial
+      evidence_accessibility: partial
+      outcome_observability: partial
+      counter_evidence_potential: supported
+      recency_and_relevance: not_evidenced
+      consent_and_handling_feasibility: not_assessed
+    public_access_route_status: not_verified
+    strongest_public_support: "BT Wholesale forum minutes record actual concerns about carrier invoice disputes, insufficient CDR detail and late claims; ITU-T D.170 Supplement 1 supplies independent dispute-management guidance."
+    decisive_gaps: ["The minutes date from 2014.", "The counterparty identified as Telecom2 is not independently identifiable.", "The source is a meeting record rather than a complete bilateral dispute file.", "No current access route or dispute outcome is established."]
+    screening_questions: ["Can BT Wholesale identify a current, permissionable dispute with both parties available?", "Can one invoice period be traced through source records, rating, invoice, dispute and settlement?", "What has changed in CDR exchange and dispute procedures since 2014?"]
+    next_decision_gate: "Use as a historical comparator and discovery prompt only; do not select for primary reconstruction unless a current bilateral event and both-party access are established."
 follow_up_actions:
   - {action_id: SCR-001, description: "If separately authorised, request a permission-based referral through Sagacity for CAND-005; do not request client identity without permission.", owner_role: Research lead, status: pending_authorisation}
   - {action_id: SCR-002, description: "If separately authorised, request a permission-based referral through TELUS Digital for CAND-003; do not request client identity without permission.", owner_role: Research lead, status: pending_authorisation}
@@ -103,3 +154,6 @@ follow_up_actions:
   - {action_id: SCR-005, description: "If separately authorised, request clarification from Virgin Media O2 Business on the prior provider and transition boundary for CAND-004.", owner_role: Research lead, status: pending_authorisation}
   - {action_id: SCR-006, description: "Identify at least one independently accessible enterprise accountability case and one bilateral wholesale dispute alternative.", owner_role: Research lead, status: open}
   - {action_id: SCR-007, description: "Do not assign weighted rubric scores until direct screening evidence is available.", owner_role: Research lead, status: open}
+  - {action_id: SCR-008, description: "Screen SGN and Arqiva for a bounded managed-connectivity event, provider plurality and independent perspectives.", owner_role: Research lead, status: open}
+  - {action_id: SCR-009, description: "Reconstruct the EE, Virgin Mobile and Vodafone migration/contract boundary from the Court of Appeal judgment before any participant approach.", owner_role: Research lead, status: open}
+  - {action_id: SCR-010, description: "Use the BT Wholesale historical dispute minutes to identify current bilateral CDR/invoice dispute alternatives; do not infer Telecom2 identity.", owner_role: Research lead, status: open}
