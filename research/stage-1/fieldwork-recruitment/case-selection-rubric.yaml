@@ -1,0 +1,25 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+rubric_version: "0.1.0"
+scoring:
+  scale: {0: no_evidence_or_infeasible, 1: weak_or_uncertain, 2: adequate_with_limitations, 3: strong_and_demonstrable}
+  criteria:
+    - {id: scenario_materiality, weight: 3, description: "Directly tests a priority scenario or unresolved research question."}
+    - {id: event_boundedness, weight: 2, description: "A specific event, transaction, migration or dispute can be delimited."}
+    - {id: participant_independence, weight: 3, description: "Materially different roles or organisations can provide independent perspectives."}
+    - {id: evidence_accessibility, weight: 3, description: "Records, approved walkthroughs or credible corroboration are feasible."}
+    - {id: outcome_observability, weight: 2, description: "Consequences, service outcomes, costs, time, disputes or recovery can be examined."}
+    - {id: counter_evidence_potential, weight: 2, description: "The case can expose failure, disagreement, exceptions or disconfirming evidence."}
+    - {id: recency_and_relevance, weight: 1, description: "The event is recent or consequential enough to inform future operating conditions."}
+    - {id: consent_and_handling_feasibility, weight: 3, description: "Participation and evidence handling can proceed under acceptable safeguards."}
+maximum_weighted_score: 57
+decision_rules:
+  - "Select for research value and evidence quality, not brand recognition or positive outcome."
+  - "A high score never compensates for absent consent or unsafe information handling."
+  - "A zero for participant independence or evidence accessibility requires deferral or explicit exception review."
+  - "Single-source cases must be labelled and conclusions limited."
+  - "Record rationale, risks and rejected alternatives."
+suggested_bands:
+  - {range: "43-57", disposition: strong_candidate}
+  - {range: "29-42", disposition: candidate_with_gaps}
+  - {range: "0-28", disposition: defer_or_reject}
