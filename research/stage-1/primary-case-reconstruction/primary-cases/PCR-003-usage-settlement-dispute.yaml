@@ -1,0 +1,56 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+case_id: PCR-003
+title: "Multi-party usage, charging and settlement dispute"
+status: planned
+scenario_refs: [NGBOSS-SCN-008]
+research_objectives:
+  - "Reconstruct a real disagreement about measured consumption, rating, entitlement, invoice or settlement."
+  - "Identify authoritative records, measurement definitions and reconciliation responsibilities."
+  - "Trace the dispute from detection through evidence exchange, adjustment and closure."
+  - "Determine whether the cause was measurement, identity, event correlation, contract interpretation, timing or organisational hand-off."
+target_participant_profiles:
+  - "Enterprise or wholesale customer disputing a charge"
+  - "Provider billing, revenue assurance or finance representative"
+  - "Usage mediation, metering or API platform owner"
+  - "Aggregator or intermediary where applicable"
+  - "Contract/commercial owner responsible for settlement"
+event_scope:
+  event_type: "A bounded usage, charging, invoicing, revenue-share or settlement dispute involving two or more parties."
+  geography: "To be established"
+  period: "To be established; prefer a recent event with retrievable records"
+  in_scope:
+    - "Relevant service and contract terms"
+    - "Raw or mediated usage evidence through rated/charged amount"
+    - "Dispute, adjustment, credit or settlement outcome"
+  out_of_scope:
+    - "Generic billing transformation without an actual dispute"
+    - "Unrelated consumer billing complaints unless they expose a multi-party usage chain"
+actors: []
+timeline: []
+decisions: []
+handoffs: []
+evidence_artifacts: []
+outcome_measures: []
+exceptions_and_failures: []
+contradictions: []
+consent_and_attribution:
+  consent_status: not_requested
+  permitted_use: "To be agreed before collection"
+  attribution_basis: "To be agreed before collection"
+  retention_or_handling_constraints: []
+triangulation: []
+findings: []
+open_questions:
+  - "Which specific event can be reconstructed with more than one independent participant?"
+  - "Which contemporaneous, sanitised artefacts can corroborate the account?"
+  - "What counter-evidence would challenge the initial scenario assumption?"
+follow_ups:
+  - action: "Identify and recruit a case owner and independent counterpart participants"
+    owner_role: "Research lead"
+    due_or_trigger: "Before evidence collection"
+    status: open
+  - action: "Agree consent, attribution and artefact-handling conditions"
+    owner_role: "Research lead"
+    due_or_trigger: "Before interview or document receipt"
+    status: open

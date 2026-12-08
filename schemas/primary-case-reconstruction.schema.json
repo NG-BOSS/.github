@@ -1,0 +1,626 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NG-BOSS/.github/schemas/primary-case-reconstruction.schema.json",
+  "title": "NG-BOSS Stage 1 Primary Case Reconstruction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "programme_id",
+    "case_id",
+    "title",
+    "status",
+    "scenario_refs",
+    "research_objectives",
+    "target_participant_profiles",
+    "event_scope",
+    "actors",
+    "timeline",
+    "decisions",
+    "handoffs",
+    "evidence_artifacts",
+    "outcome_measures",
+    "exceptions_and_failures",
+    "contradictions",
+    "consent_and_attribution",
+    "triangulation",
+    "findings",
+    "open_questions",
+    "follow_ups"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme_id": {
+      "const": "NGBOSS"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^PCR-[0-9]{3,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "recruiting",
+        "evidence_collection",
+        "reconstruction_in_progress",
+        "under_review",
+        "reviewed",
+        "not_obtainable"
+      ]
+    },
+    "scenario_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "research_objectives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_participant_profiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "event_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_type",
+        "geography",
+        "period",
+        "in_scope",
+        "out_of_scope"
+      ],
+      "properties": {
+        "event_type": {
+          "type": "string"
+        },
+        "geography": {
+          "type": "string"
+        },
+        "period": {
+          "type": "string"
+        },
+        "in_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "out_of_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "actor_id",
+          "organisation_category",
+          "role",
+          "decision_authority",
+          "accountability",
+          "information_visibility"
+        ],
+        "properties": {
+          "actor_id": {
+            "type": "string"
+          },
+          "organisation_category": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "decision_authority": {
+            "type": "string"
+          },
+          "accountability": {
+            "type": "string"
+          },
+          "information_visibility": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_id",
+          "sequence",
+          "event",
+          "actor_id",
+          "decision_or_action",
+          "evidence_refs",
+          "result",
+          "verification_status"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "timestamp_or_relative_time": {
+            "type": "string"
+          },
+          "event": {
+            "type": "string"
+          },
+          "actor_id": {
+            "type": "string"
+          },
+          "decision_or_action": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "handoff_ref": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "verification_status": {
+            "enum": [
+              "corroborated",
+              "single_source",
+              "disputed",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "decision_id",
+          "decision",
+          "decision_owner",
+          "authority_basis",
+          "options_considered",
+          "criteria",
+          "evidence_refs",
+          "outcome"
+        ],
+        "properties": {
+          "decision_id": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string"
+          },
+          "decision_owner": {
+            "type": "string"
+          },
+          "authority_basis": {
+            "type": "string"
+          },
+          "options_considered": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "outcome": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "handoffs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handoff_id",
+          "from_actor",
+          "to_actor",
+          "information_transferred",
+          "mechanism",
+          "delay_or_friction",
+          "evidence_refs"
+        ],
+        "properties": {
+          "handoff_id": {
+            "type": "string"
+          },
+          "from_actor": {
+            "type": "string"
+          },
+          "to_actor": {
+            "type": "string"
+          },
+          "information_transferred": {
+            "type": "string"
+          },
+          "mechanism": {
+            "type": "string"
+          },
+          "delay_or_friction": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "evidence_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "artifact_id",
+          "artifact_type",
+          "description",
+          "source_role",
+          "date_or_period",
+          "access_classification",
+          "supports_or_challenges",
+          "limitations"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string"
+          },
+          "artifact_type": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "source_role": {
+            "type": "string"
+          },
+          "date_or_period": {
+            "type": "string"
+          },
+          "access_classification": {
+            "enum": [
+              "public",
+              "sanitised",
+              "confidential_restricted",
+              "interview_only",
+              "not_obtained"
+            ]
+          },
+          "supports_or_challenges": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "outcome_measures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "measure",
+          "value_or_status",
+          "baseline",
+          "period",
+          "population_or_denominator",
+          "attribution",
+          "source_refs"
+        ],
+        "properties": {
+          "measure": {
+            "type": "string"
+          },
+          "value_or_status": {
+            "type": "string"
+          },
+          "baseline": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "population_or_denominator": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "exceptions_and_failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "condition",
+          "impact",
+          "detection",
+          "response",
+          "recovery_or_recourse",
+          "evidence_refs"
+        ],
+        "properties": {
+          "condition": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "detection": {
+            "type": "string"
+          },
+          "response": {
+            "type": "string"
+          },
+          "recovery_or_recourse": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_a",
+          "claim_b",
+          "source_refs",
+          "resolution_status"
+        ],
+        "properties": {
+          "claim_a": {
+            "type": "string"
+          },
+          "claim_b": {
+            "type": "string"
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "resolution_status": {
+            "enum": [
+              "unresolved",
+              "partially_resolved",
+              "resolved",
+              "not_comparable"
+            ]
+          }
+        }
+      }
+    },
+    "consent_and_attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "consent_status",
+        "permitted_use",
+        "attribution_basis",
+        "retention_or_handling_constraints"
+      ],
+      "properties": {
+        "consent_status": {
+          "enum": [
+            "not_requested",
+            "pending",
+            "granted",
+            "declined",
+            "withdrawn"
+          ]
+        },
+        "permitted_use": {
+          "type": "string"
+        },
+        "attribution_basis": {
+          "type": "string"
+        },
+        "retention_or_handling_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "triangulation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_or_event",
+          "independent_perspectives_sought",
+          "corroborating_evidence",
+          "counter_evidence",
+          "assessment"
+        ],
+        "properties": {
+          "claim_or_event": {
+            "type": "string"
+          },
+          "independent_perspectives_sought": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "corroborating_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "counter_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "assessment": {
+            "enum": [
+              "not_started",
+              "insufficient",
+              "partial",
+              "strong",
+              "conflicted"
+            ]
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "finding_id",
+          "observation",
+          "interpretation",
+          "confidence",
+          "evidence_refs",
+          "scenario_implication"
+        ],
+        "properties": {
+          "finding_id": {
+            "type": "string"
+          },
+          "observation": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "scenario_implication": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "follow_ups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "owner_role",
+          "due_or_trigger",
+          "status"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "owner_role": {
+            "type": "string"
+          },
+          "due_or_trigger": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "in_progress",
+              "complete",
+              "blocked"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

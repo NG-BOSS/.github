@@ -54,6 +54,9 @@ for example_name, schema_name in schema_examples.items():
 for relative_path, schema_name in [
     ("research/stage-1/operating-scenarios.yaml", "operating-scenario-catalog.schema.json"),
     ("research/stage-1/industry-case-register.yaml", "industry-case-register.schema.json"),
+    ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-001-enterprise-service-accountability.yaml", "primary-case-reconstruction.schema.json"),
+    ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-002-provider-substitution.yaml", "primary-case-reconstruction.schema.json"),
+    ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-003-usage-settlement-dispute.yaml", "primary-case-reconstruction.schema.json"),
 ]:
     data_path = ROOT / relative_path
     schema = schemas.get(schema_name)
@@ -67,7 +70,7 @@ for relative_path, schema_name in [
             errors.append(f"{relative_path}:{location}: {error.message}")
 
 if errors:
-    print("\\n".join(errors))
+    print("\n".join(errors))
     sys.exit(1)
 
 print(

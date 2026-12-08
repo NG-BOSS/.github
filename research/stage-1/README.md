@@ -31,6 +31,9 @@ Each record distinguishes evidence, interpretation, hypothesis and implication. 
 | [Case study source register](case-study-sources.yaml) | Public case source provenance and limitations |
 | [Industry case register](industry-case-register.yaml) | Initial case inventory and scenario-level assessments |
 | [Scenario validation agenda](scenario-validation-agenda.yaml) | Prioritised evidence gaps and counter-evidence to seek |
+| [Primary case reconstruction protocol](primary-case-reconstruction-protocol.md) | Method for reconstructing real operating events, decisions and evidence |
+| [Primary case workbench](primary-case-reconstruction/README.md) | Three planned case records for enterprise accountability, provider substitution and usage disputes |
+| [Primary case schema](../../schemas/primary-case-reconstruction.schema.json) | Machine validation of primary case records |
 | [Industry case schema](../../schemas/industry-case-register.schema.json) | Machine validation of the case register |
 | [Operating scenario schema](../../schemas/operating-scenario-catalog.schema.json) | Machine validation of scenario catalogue |
 
@@ -53,6 +56,10 @@ Public evidence does not yet establish a complete multi-provider enterprise outc
 6. Agentic authority and recovery: obtain operator-side evidence on identity, delegation, execution scope, approvals, rollback, audit and recourse.
 
 For every case, seek disconfirming evidence and perspectives missing from public announcements. Do not infer prevalence from the case inventory.
+
+## Primary case reconstruction
+
+The next research tranche closes material gaps left by public case evidence. It prioritises actual enterprise multi-provider service journeys, provider substitution and multi-party usage disputes. The records are deliberately empty research plans. They must not be represented as completed interviews or validated findings. See the [primary case workbench](primary-case-reconstruction/README.md).
 
 ## Research sequence
 
