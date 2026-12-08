@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NG-BOSS/.github/schemas/operating-scenario-catalog.schema.json",
+  "title": "NG-BOSS Stage 1 Operating Scenario Catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "programme_id", "status", "scenarios"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "programme_id": {"const": "NGBOSS"},
+    "status": {"enum": ["proposed_scenario_catalogue", "under_research", "reviewed"]},
+    "research_cutoff": {"type": "string", "format": "date"},
+    "scenario_design_note": {"type": "string"},
+    "scenarios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "status", "context", "trigger", "actors", "objectives", "main_flow", "exception_paths", "decision_points", "information_needs", "control_and_authority_questions", "outcome_measures", "participating_domains", "research_questions", "evidence_refs", "assumptions", "validation_needs"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^NGBOSS-SCN-[0-9]{3,}$"},
+          "title": {"type": "string", "minLength": 1},
+          "status": {"enum": ["proposed", "under_research", "reviewed", "accepted", "superseded"]},
+          "time_horizon": {"type": "string"},
+          "context": {"type": "string", "minLength": 1},
+          "trigger": {"type": "string", "minLength": 1},
+          "actors": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "objectives": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "preconditions": {"type": "array", "items": {"type": "string"}},
+          "main_flow": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "exception_paths": {"type": "array", "items": {"type": "string"}},
+          "decision_points": {"type": "array", "items": {"type": "string"}},
+          "information_needs": {"type": "array", "items": {"type": "string"}},
+          "control_and_authority_questions": {"type": "array", "items": {"type": "string"}},
+          "outcome_measures": {"type": "array", "items": {"type": "string"}},
+          "participating_domains": {"type": "array", "items": {"enum": ["NG-BSS", "NG-OSS"]}},
+          "research_questions": {"type": "array", "items": {"type": "string"}},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}},
+          "assumptions": {"type": "array", "items": {"type": "string"}},
+          "validation_needs": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}
