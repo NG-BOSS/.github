@@ -1,0 +1,10 @@
+id: NGBOSS-CD-001
+title: Terrestrial and non-terrestrial network convergence
+description: Investigate implications of service delivery across terrestrial and satellite connectivity domains.
+status: proposed
+taxonomy_id: CD-NET
+evidence_refs: []
+confidence: to_be_assessed
+domains: [NG-BSS, NG-OSS, cross_domain]
+assumptions: [Service continuity and commercial commitments may span multiple network providers.]
+research_questions: [NGBOSS-RQ-001]

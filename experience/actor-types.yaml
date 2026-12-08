@@ -1,0 +1,27 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+actor_types:
+  - id: ACT-PERSON
+    name: Person
+    description: An individual participating in a business or operational context.
+  - id: ACT-ORGANISATION
+    name: Organisation
+    description: An organisational participant with goals, obligations and resources.
+  - id: ACT-ROLE
+    name: Role
+    description: A defined responsibility or participation context assumed by a person or agent.
+  - id: ACT-AGENT
+    name: AI agent
+    description: A software-based actor operating with defined identity, capabilities and bounded authority.
+  - id: ACT-SYSTEM
+    name: External system
+    description: A software or infrastructure system participating through defined interactions.
+  - id: ACT-PROVIDER
+    name: Service or infrastructure provider
+    description: An organisation providing a service, network or infrastructure capability.
+  - id: ACT-CUSTOMER
+    name: Customer
+    description: An individual or organisation consuming or sponsoring services.
+actor_record_fields:
+  required: [id, type, name]
+  recommended: [organisation_ref, roles, goals, capabilities, authority, context, relationships]

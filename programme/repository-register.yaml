@@ -1,0 +1,23 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+repositories:
+  - id: NGBOSS-FOUNDATION
+    name: .github
+    url: https://github.com/NG-BOSS/.github
+    role: Shared programme direction, research method, schemas, semantics and governance
+    ownership: programme
+  - id: NG-BSS
+    name: NG-BSS
+    url: https://github.com/NG-BOSS/NG-BSS
+    role: Research and design of future business, commercial and ecosystem-facing software
+    ownership: domain
+  - id: NG-OSS
+    name: NG-OSS
+    url: https://github.com/NG-BOSS/NG-OSS
+    role: Research and design of future service, network and infrastructure operations software
+    ownership: domain
+  - id: NGBOSS-SPEC
+    name: specification
+    url: https://github.com/NG-BOSS/specification
+    role: Integrated scenarios, requirements, architecture and behavioural validation
+    ownership: integrated_specification

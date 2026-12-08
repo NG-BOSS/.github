@@ -1,0 +1,11 @@
+id: NGBOSS-JOB-001
+actor_ref: NGBOSS-PER-001
+situation: When operating multiple sites across heterogeneous connectivity providers.
+motivation: Understand whether the delivered service is meeting agreed business outcomes.
+desired_outcome: Identify service degradation, responsibility and available corrective action.
+constraints:
+  - Information and control may be distributed across providers.
+success_measures:
+  - Timely visibility of service status and relevant commitments.
+evidence_refs: []
+related_scenarios: [NGBOSS-SCN-001]

@@ -1,0 +1,56 @@
+from pathlib import Path
+import json
+import sys
+
+import yaml
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parents[1]
+errors = []
+
+def load_yaml(path):
+    try:
+        return yaml.safe_load(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        errors.append(f"{path.relative_to(ROOT)}: YAML parse error: {exc}")
+        return None
+
+yaml_files = sorted(
+    path for folder in ("programme", "research", "experience", "model", "requirements", "examples")
+    for path in (ROOT / folder).rglob("*.yaml")
+)
+for path in yaml_files:
+    load_yaml(path)
+
+for path in sorted((ROOT / "schemas").glob("*.schema.json")):
+    try:
+        schema = json.loads(path.read_text(encoding="utf-8"))
+        Draft202012Validator.check_schema(schema)
+    except Exception as exc:
+        errors.append(f"{path.relative_to(ROOT)}: invalid JSON Schema: {exc}")
+
+schema_examples = {
+    "research-item.example.yaml": "research-item.schema.json",
+    "scenario.example.yaml": "scenario.schema.json",
+    "capability.example.yaml": "capability.schema.json",
+    "requirement.example.yaml": "requirement.schema.json",
+    "persona.example.yaml": "persona.schema.json",
+    "job-to-be-done.example.yaml": "job-to-be-done.schema.json",
+}
+for example_name, schema_name in schema_examples.items():
+    example_path = ROOT / "examples" / example_name
+    schema_path = ROOT / "schemas" / schema_name
+    if not example_path.exists() or not schema_path.exists():
+        errors.append(f"Missing example or schema: {example_name} / {schema_name}")
+        continue
+    instance = load_yaml(example_path)
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    for error in Draft202012Validator(schema).iter_errors(instance):
+        location = ".".join(str(part) for part in error.absolute_path) or "<root>"
+        errors.append(f"{example_name}:{location}: {error.message}")
+
+if errors:
+    print("\n".join(errors))
+    sys.exit(1)
+
+print(f"Validated {len(yaml_files)} YAML files, {len(list((ROOT / 'schemas').glob('*.schema.json')))} JSON Schemas and {len(schema_examples)} examples.")

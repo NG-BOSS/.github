@@ -1,0 +1,16 @@
+id: NGBOSS-SCN-001
+title: Enterprise service across heterogeneous networks
+context: An enterprise requires a managed service across locations with different terrestrial and non-terrestrial connectivity options.
+actors: [enterprise_customer, service_provider, network_operator, infrastructure_provider]
+trigger: The enterprise requests a service with defined coverage and continuity outcomes.
+desired_outcome: A qualified service offer is composed, commercially committed and operationally assured across participating providers.
+status: proposed
+preconditions: [Participating provider capabilities can be discovered.]
+main_flow:
+  - The service provider qualifies coverage and capability availability.
+  - Commercial and operational constraints are evaluated.
+  - A service composition and commitment are presented.
+  - The service is activated and monitored across participating domains.
+participating_domains: [NG-BSS, NG-OSS]
+evidence_refs: []
+assumptions: [Provider capability and assurance information can be exchanged under agreed controls.]

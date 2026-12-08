@@ -1,0 +1,5 @@
+schema_version: "0.1.0"
+job_to_be_done:
+  required_fields: [id, actor_ref, situation, motivation, desired_outcome]
+  recommended_fields: [trigger, constraints, current_workaround, success_measures, evidence_refs, related_scenarios]
+  statement_pattern: "When <situation>, I want to <motivation>, so I can <desired_outcome>."

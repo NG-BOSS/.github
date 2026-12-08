@@ -1,0 +1,10 @@
+schema_version: "0.1.0"
+requirement:
+  required_fields: [id, title, domain, type, status, statement, rationale]
+  recommended_fields: [derived_from, actors, scenario_refs, capability_refs, responsibility_refs, dependencies, quality_attributes, constraints, acceptance_criteria, verification, priority, confidence, owner]
+  domains: [NG-BSS, NG-OSS, cross_domain, integrated]
+  types: [functional, information, interface, security, privacy, trust, performance, resilience, usability, operational_quality, compliance]
+  lifecycle: [proposed, under_research, reviewed, accepted, rejected, superseded]
+  traceability:
+    recommended_upstream: [change_driver_refs, evidence_refs, research_question_refs, scenario_refs, outcome_refs]
+    recommended_downstream: [specification_refs, test_refs, decision_refs]

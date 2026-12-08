@@ -1,0 +1,10 @@
+id: NGBOSS-CAP-001
+name: Heterogeneous service continuity management
+definition: The potential to coordinate and assure service continuity across participating network domains in a defined operating context.
+status: proposed
+domain: NG-OSS
+enabling_actors: [service_provider, network_operator, orchestration_agent]
+outcomes: [service_continuity]
+responsibilities: []
+evidence_refs: []
+requirement_refs: []

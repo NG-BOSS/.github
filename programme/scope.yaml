@@ -1,0 +1,20 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+in_scope:
+  - Future business and commercial operating needs
+  - Future service, network and infrastructure operating needs
+  - Human and AI participation in business and operational work
+  - Multi-provider and federated ecosystem interactions
+  - Capabilities, responsibilities, information, interactions and controls
+  - Functional and non-functional software requirements
+  - Integrated specification, validation and architectural implications
+out_of_scope_as_primary_design_targets:
+  - Detailed design of radio technologies and network protocols
+  - Detailed design of satellite, cloud or infrastructure products
+  - Prescribing a single vendor, platform or deployment topology
+  - Adopting an existing industry reference architecture as the initial conceptual foundation
+boundary_conditions:
+  - External technologies and standards are evidence and constraints, not assumed programme architecture.
+  - BSS and OSS are research workstreams; their future boundaries must be justified by evidence and scenarios.
+  - Responsibilities may be distributed across organisations, systems and agents.
+  - Existing specification assets are hypotheses and baselines subject to research and validation.

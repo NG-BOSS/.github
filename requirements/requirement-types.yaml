@@ -1,0 +1,8 @@
+schema_version: "0.1.0"
+requirement_types:
+  - {id: REQ-FUNC, name: functional, description: Required behaviour or processing capability.}
+  - {id: REQ-INFO, name: information, description: Required information semantics, quality, provenance or access.}
+  - {id: REQ-INT, name: interface, description: Required interaction, contract or interoperability behaviour.}
+  - {id: REQ-SEC, name: security, description: Required protection against threats and unauthorised activity.}
+  - {id: REQ-TRUST, name: trust, description: Required identity, authority, accountability, provenance or assurance properties.}
+  - {id: REQ-QUAL, name: quality, description: Required performance, resilience, usability, scalability or operational quality.}

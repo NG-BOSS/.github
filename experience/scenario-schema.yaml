@@ -1,0 +1,6 @@
+schema_version: "0.1.0"
+scenario:
+  required_fields: [id, title, context, actors, trigger, desired_outcome, status]
+  recommended_fields: [preconditions, main_flow, alternative_flows, exceptions, participating_domains, capabilities, requirements, evidence_refs, assumptions, acceptance_observations]
+  lifecycle: [proposed, under_research, reviewed, accepted, superseded]
+  status_values: [proposed, under_research, reviewed, accepted, superseded]

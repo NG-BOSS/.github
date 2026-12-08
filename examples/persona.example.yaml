@@ -1,0 +1,19 @@
+id: NGBOSS-PER-001
+name: Multi-site enterprise service owner
+actor_type: organisation
+context: Responsible for business outcomes dependent on connectivity across geographically distributed sites and multiple providers.
+goals:
+  - Maintain service availability across sites.
+  - Understand service performance against business commitments.
+responsibilities:
+  - Define service outcomes and constraints.
+  - Review service commitments and exceptions.
+jobs_to_be_done: [NGBOSS-JOB-001]
+pain_points:
+  - Fragmented visibility across providers.
+desired_outcomes:
+  - Consistent service experience and accountable service delivery.
+evidence_refs: []
+assumptions:
+  - Provider and service information may be fragmented.
+status: proposed

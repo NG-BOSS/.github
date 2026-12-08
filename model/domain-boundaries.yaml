@@ -1,0 +1,16 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+boundary_status: research_hypothesis
+domains:
+  - id: NG-BSS
+    concern: Business, commercial and ecosystem-facing outcomes and responsibilities.
+    investigates: [customer_and_partner_experience, propositions_and_offers, commercial_commitments, agreements, monetisation, charging_and_settlement, partner_commerce]
+  - id: NG-OSS
+    concern: Service, network and infrastructure delivery, operation and assurance.
+    investigates: [service_intent_and_design, service_composition, orchestration, resource_and_network_management, activation, assurance, optimisation, field_operations]
+shared_concerns: [service_qualification, commitment_to_delivery_alignment, multi_provider_coordination, service_experience_and_assurance, human_agent_authority, information_and_event_exchange]
+boundary_rules:
+  - BSS and OSS labels organise research; they do not predetermine final software components.
+  - Do not assume the order handoff is the sole or definitive domain boundary.
+  - Allocate responsibilities using scenario evidence, outcome ownership and accountability.
+  - Record unresolved boundary questions rather than forcing premature allocation.

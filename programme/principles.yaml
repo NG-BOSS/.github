@@ -1,0 +1,33 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+principles:
+  - id: P-01
+    name: Outside-in
+    statement: Begin with environmental change, stakeholder ambitions, user needs and operating contexts.
+  - id: P-02
+    name: Evidence-led
+    statement: Distinguish sourced evidence, observation, hypothesis, interpretation and decision.
+  - id: P-03
+    name: First-principles
+    statement: Derive concepts and structures from needs and responsibilities rather than inherited application taxonomies.
+  - id: P-04
+    name: Outcome-oriented
+    statement: Express the outcomes actors need to achieve before prescribing software functions.
+  - id: P-05
+    name: Ecosystem-aware
+    statement: Support multiple organisations, providers, owners and accountable participants.
+  - id: P-06
+    name: Composable and interoperable
+    statement: Investigate discovery, composition, coordination and exchange across boundaries.
+  - id: P-07
+    name: Human and AI inclusive
+    statement: Model people and AI agents as participants with context, roles, capabilities and bounded authority.
+  - id: P-08
+    name: Trustworthy by design
+    statement: Address identity, authority, security, privacy, policy, resilience and accountability throughout.
+  - id: P-09
+    name: Technology-aware, not technology-bound
+    statement: Account for technology evolution without making the conceptual model dependent on one implementation.
+  - id: P-10
+    name: Evolvable
+    statement: Preserve traceability and allow concepts, requirements and decisions to change as evidence develops.
