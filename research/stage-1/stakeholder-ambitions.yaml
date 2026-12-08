@@ -1,0 +1,106 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: hypotheses_for_validation
+ambitions:
+  - id: AMB-001
+    stakeholder_group: "Consumers and end users"
+    ambitions:
+      - "Experience dependable service across locations and access technologies without needing to understand provider boundaries."
+      - "Receive clear information about service availability, performance limitations, usage and charges."
+      - "Have timely resolution, explanation and recourse when automated decisions or service failures affect them."
+    tensions:
+      - "Seamless experience versus transparent disclosure of limitations and provider changes"
+      - "Personalisation versus privacy and control"
+    evidence_needed: [customer_research, complaints, service_usage_data, accessibility_research]
+  - id: AMB-002
+    stakeholder_group: "Enterprise customers and public-sector organisations"
+    ambitions:
+      - "Acquire services against business outcomes, risk tolerances and operational contexts rather than disconnected technology components."
+      - "Compose connectivity, cloud, edge, security, sensing and application capabilities across providers."
+      - "Monitor commitments and dependencies, and change providers or service composition without disproportionate disruption."
+    tensions:
+      - "Outcome commitments versus dependencies outside a single provider's control"
+      - "Flexibility versus procurement, assurance and compliance complexity"
+    evidence_needed: [enterprise_interviews, procurement_documents, service_level_agreements, customer_case_studies]
+  - id: AMB-003
+    stakeholder_group: "Telecommunications service providers and operators"
+    ambitions:
+      - "Improve capital and operating efficiency while increasing service differentiation and revenue."
+      - "Commercialise network, data, edge and operational capabilities through direct and partner channels."
+      - "Operate heterogeneous infrastructure with higher resilience, energy efficiency and automation."
+      - "Retain control over risk, customer promises and operational accountability while collaborating with partners."
+    tensions:
+      - "Platform openness versus control of assets, data and customer relationships"
+      - "Autonomy versus assurance and workforce confidence"
+      - "Differentiation versus standardised ecosystem access"
+    evidence_needed: [operator_strategy, annual_reports, executive_interviews, operational_metrics]
+  - id: AMB-004
+    stakeholder_group: "Infrastructure owners and neutral hosts"
+    ambitions:
+      - "Expose capacity and capabilities to multiple service providers under controlled commercial and operational terms."
+      - "Optimise utilisation, energy, maintenance and investment across shared assets."
+      - "Provide verifiable service and resource evidence without surrendering legitimate autonomy or sensitive information."
+    tensions:
+      - "Asset utilisation versus competing tenant priorities"
+      - "Shared assurance versus data confidentiality"
+    evidence_needed: [infrastructure_owner_interviews, wholesale_contracts, neutral_host_operating_models]
+  - id: AMB-005
+    stakeholder_group: "Satellite and non-terrestrial network providers"
+    ambitions:
+      - "Integrate satellite access into terrestrial service propositions and wholesale ecosystems."
+      - "Coordinate spectrum, coverage, capacity, roaming, emergency and service continuity arrangements."
+      - "Make service limitations, geographic availability and commercial responsibility explicit."
+    tensions:
+      - "Global footprint versus national regulatory and spectrum regimes"
+      - "Coverage extension versus capacity and handset constraints"
+    evidence_needed: [provider_announcements, regulatory_filings, roaming_and_interconnect_agreements]
+  - id: AMB-006
+    stakeholder_group: "Cloud, edge and AI platform providers"
+    ambitions:
+      - "Make compute, data and AI capabilities consumable across distributed environments."
+      - "Integrate with operator networks and enterprise environments through repeatable interfaces and commercial models."
+      - "Support portability, security, observability and lifecycle management."
+    tensions:
+      - "Platform differentiation versus interoperability and exit"
+      - "Centralised platform economics versus distributed execution requirements"
+    evidence_needed: [provider_architecture_docs, customer_case_studies, cloud_contracts, interoperability_tests]
+  - id: AMB-007
+    stakeholder_group: "Developers, aggregators and digital service providers"
+    ambitions:
+      - "Discover and consume network and infrastructure capabilities through predictable interfaces and commercial terms."
+      - "Reach multiple providers without bespoke integration for every market."
+      - "Receive consistent documentation, sandboxing, identity, entitlement, support and usage evidence."
+    tensions:
+      - "Developer simplicity versus underlying provider complexity"
+      - "API standardisation versus capability and policy variation"
+    evidence_needed: [developer_interviews, API_marketplace_analysis, integration_experience, usage_metrics]
+  - id: AMB-008
+    stakeholder_group: "Regulators, policymakers and public authorities"
+    ambitions:
+      - "Protect consumers, competition, privacy, security, resilience and public interests."
+      - "Enable innovation and interoperability while ensuring obligations remain enforceable across complex ecosystems."
+      - "Maintain visibility into responsibility and evidence where services cross organisational and national boundaries."
+    tensions:
+      - "Innovation speed versus assurance and enforceability"
+      - "Cross-border service models versus national jurisdiction"
+    evidence_needed: [legislation, regulatory_guidance, consultations, enforcement_decisions]
+  - id: AMB-009
+    stakeholder_group: "Employees, operations teams and service partners"
+    ambitions:
+      - "Resolve complex situations with coherent context, trustworthy recommendations and effective tools."
+      - "Delegate repeatable work to automation while retaining meaningful control over consequential decisions."
+      - "Understand what changed, why it changed, who or what acted, and how to intervene or reverse actions."
+    tensions:
+      - "Productivity gains versus loss of situational awareness"
+      - "Automation versus skills, accountability and organisational change"
+    evidence_needed: [workforce_interviews, task_observation, incident_reviews, human_factors_research]
+  - id: AMB-010
+    stakeholder_group: "AI agents and automated software actors"
+    ambitions:
+      - "Discover authorised capabilities, context, policies and evidence needed to complete delegated work."
+      - "Act within explicit scopes, constraints, budgets and approval requirements."
+      - "Provide verifiable records of decisions, tool use, outcomes, uncertainty and hand-offs."
+    tensions:
+      - "Task autonomy versus bounded authority"
+      - "Agent interoperability versus identity, trust and policy fragmentation"
+    evidence_needed: [agent_protocol_research, security_architecture, operational_trials, governance_requirements]

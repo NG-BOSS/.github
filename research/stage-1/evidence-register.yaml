@@ -1,0 +1,159 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+evidence:
+  - id: EVD-001
+    title: "6G work is broadening beyond faster mobile broadband"
+    source_refs: [SRC-001]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "ITU's IMT-2030 framework identifies six usage scenarios, including ubiquitous connectivity, AI and communication, and integrated sensing and communication. ITU's November 2026 update reports approval of three reports supporting technical requirements, evaluation and submission processes."
+    interpretation: "The future network environment may combine communications, distributed intelligence, sensing and ubiquitous access. Business and operational systems may need to manage capabilities and outcomes that are not reducible to a conventional connectivity product."
+    potential_implications:
+      - "Service and capability descriptions may need to represent sensing, compute and intelligence alongside connectivity."
+      - "Operational assurance may need to reason about combined communication, sensing and compute outcomes."
+      - "Commercial commitments may need to express context-specific outcomes and constraints."
+    confidence: high
+    importance: high
+    limitations:
+      - "The framework is a direction-setting and standardisation input, not proof of commercial demand or deployment timing."
+      - "The eventual 6G implementation and market shape remain uncertain."
+  - id: EVD-002
+    title: "Operators are increasingly considering AI as a revenue and ecosystem issue"
+    source_refs: [SRC-002]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "GSMA's 2026 Mobile Economy overview reports that mobile technologies and services generated $7.6 trillion in global economic value in 2025 and that 45% of operators regard AI monetisation as a strategic priority. It describes partnerships with hyperscalers, AI platform providers and IT companies as routes to service delivery and market differentiation."
+    interpretation: "AI is relevant not only to internal productivity but also to service propositions, partner economics, data access and differentiated network or platform capabilities."
+    potential_implications:
+      - "Research must distinguish internal cost/productivity ambitions from external AI-related revenue ambitions."
+      - "Partner, platform and infrastructure relationships may be integral to offer design and delivery."
+      - "Commercial systems may need to account for shared value, usage, attribution and multi-party settlement."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The 45% figure is an industry survey finding; inspect the full methodology before treating it as representative."
+      - "Strategic priority does not demonstrate realised revenue."
+  - id: EVD-003
+    title: "Satellite direct-to-device is being positioned as a complementary mobile coverage and resilience layer"
+    source_refs: [SRC-003, SRC-010]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "GSMA describes D2D as connectivity between satellites and mobile handsets that can supplement terrestrial coverage and provide an additional resilience layer during terrestrial outages. Its connectivity research describes the integration of non-terrestrial networks into 3GPP as important to enabling standard mobile devices to connect with terrestrial and satellite systems."
+    interpretation: "A user-visible service may be delivered through changing access paths and potentially different providers, with differences in capacity, latency, availability, policy and regulatory conditions."
+    potential_implications:
+      - "Service continuity may require policy-aware access selection and transparent degradation handling."
+      - "Commercial entitlement and charging may need to span terrestrial and satellite providers."
+      - "Assurance and incident management may need cross-provider evidence and responsibility allocation."
+    confidence: medium
+    importance: high
+    limitations:
+      - "D2D service capabilities, spectrum arrangements, handset support and regulatory permissions vary."
+      - "Continuity should not be assumed to mean identical performance or service functionality."
+  - id: EVD-004
+    title: "Network API routes to market are becoming more ecosystem-mediated"
+    source_refs: [SRC-004]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "GSMA Intelligence's H1 2026 Open Gateway market update identifies aggregators as a common route to market, simplifying access to network APIs across multiple operators. The report tracks commercial execution, ecosystem readiness and vertical demand."
+    interpretation: "Network capability exposure is not simply an API publication problem. It involves discoverability, developer access, commercial packaging, identity, entitlement, policy, quality, usage measurement, support and revenue allocation across providers and intermediaries."
+    potential_implications:
+      - "BSS research should examine multi-party product, contract, pricing, billing and settlement journeys."
+      - "OSS research should examine capability availability, eligibility, reservation, fulfilment, assurance and lifecycle control."
+      - "Shared contracts may be needed between capability providers, aggregators and consuming applications."
+    confidence: medium
+    importance: high
+    limitations:
+      - "API deployment counts and demand indices are not proof of sustained usage or profitable unit economics."
+      - "Aggregator-led distribution is a current market pattern, not necessarily the only future model."
+  - id: EVD-005
+    title: "Cloud and edge service portability is becoming a regulatory and commercial concern"
+    source_refs: [SRC-005]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "The EU Data Act applies from 12 September 2025. Its cloud and edge switching provisions address barriers including switching charges, lengthy procedures and insufficient interoperability that can cause loss of data and applications."
+    interpretation: "Provider choice, portability and exit are becoming explicit service lifecycle concerns. A distributed telecom service may depend on infrastructure and data processing services whose provider relationships can change."
+    potential_implications:
+      - "Service design should account for portability, substitution and exit from the outset."
+      - "Operational systems may need to coordinate migration, data transfer, dependency mapping and continuity across providers."
+      - "Commercial systems may need to represent switching rights, obligations, costs and transition commitments."
+    confidence: high
+    importance: high
+    limitations:
+      - "The Data Act has defined scope and does not guarantee frictionless technical portability in every case."
+      - "Contractual, technical, security and regulatory constraints remain relevant."
+  - id: EVD-006
+    title: "AI governance obligations are now an active operating constraint in the EU"
+    source_refs: [SRC-006]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "The European Commission's current AI Act timeline states that governance and general-purpose AI model obligations began applying in August 2025, most rules and applicable enforcement began in August 2026, and specified high-risk system obligations have later application dates."
+    interpretation: "Telecommunications organisations deploying AI in customer, workforce, network and infrastructure contexts need to identify their roles, intended purposes, risk classifications and lifecycle responsibilities. The applicable obligations differ by use case and actor."
+    potential_implications:
+      - "AI-enabled workflows may need purpose, risk, provenance, transparency and oversight metadata."
+      - "Agentic execution requires explicit authority boundaries, escalation, evidence and accountability, beyond model governance alone."
+      - "BSS and OSS products may need to support governance evidence as part of normal work, not as a separate afterthought."
+    confidence: high
+    importance: high
+    limitations:
+      - "This is not a legal classification of any NG-BOSS use case."
+      - "The legal position and transition dates must be rechecked for the relevant jurisdiction and role."
+  - id: EVD-007
+    title: "Edge computing introduces software applications and infrastructure close to network access"
+    source_refs: [SRC-007]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "ETSI MEC 003 V4.1.1 describes a framework in which software-only MEC applications run on virtualisation infrastructure at or near the network edge, with system-, host- and network-level entities."
+    interpretation: "Service execution may be distributed across central cloud, operator networks and edge locations, with placement and lifecycle decisions influenced by latency, locality, capacity, policy and service context."
+    potential_implications:
+      - "Service fulfilment and assurance may need location-aware compute and network resource coordination."
+      - "Resource selection may be dynamic and multi-provider rather than tied to one fixed infrastructure estate."
+      - "BSS research should test how placement, locality and resource consumption affect offer terms and price."
+    confidence: high
+    importance: high
+    limitations:
+      - "The ETSI framework does not prescribe a single commercial or operational ownership model."
+  - id: EVD-008
+    title: "Operator AIOps activity includes evaluation and transformation, not only isolated pilots"
+    source_refs: [SRC-008]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "A Heavy Reading/Omdia operator survey published by RADCOM in October 2025 reports 68% evaluating AIOps solutions from traditional OSS/network vendors and 54% undertaking broad OSS transformation involving multiple systems."
+    interpretation: "AI and analytics adoption is interacting with legacy data, OSS transformation and multi-vendor environments. This points to integration, data quality, operating model and trust challenges as well as model capability."
+    potential_implications:
+      - "Research should investigate how operators validate recommendations, delegate actions and manage exceptions."
+      - "Operational intelligence must be examined across system boundaries and multi-vendor data sources."
+      - "Autonomy maturity should be assessed by decision scope, authority, reversibility and measured outcomes, not marketing labels."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Vendor-sponsored survey; sample and question methodology require review."
+      - "Evaluation activity does not establish production autonomy or realised benefits."
+  - id: EVD-009
+    title: "AI risk management is framed as a lifecycle responsibility"
+    source_refs: [SRC-009]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "NIST AI RMF's Generative AI Profile provides a cross-sector resource for incorporating trustworthiness considerations into the design, development, use and evaluation of generative AI systems."
+    interpretation: "Trust cannot be reduced to model accuracy. It includes context of use, impacts, evaluation, monitoring, governance and the responsibilities of multiple AI actors."
+    potential_implications:
+      - "NG-BOSS should investigate operational controls for AI-enabled work, including provenance, review, monitoring and recourse."
+      - "Agent identity, delegated authority and action accountability need separate research beyond generic model risk controls."
+    confidence: high
+    importance: high
+    limitations:
+      - "The profile is voluntary and cross-sectoral, and is not a complete agent governance specification."
+  - id: EVD-010
+    title: "Non-terrestrial access may extend coverage and resilience but does not eliminate service gaps"
+    source_refs: [SRC-010]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "GSMA's 2025 connectivity report describes D2D as a potential way to extend connectivity in areas outside terrestrial coverage and in remote or transport environments, while noting that D2D requires a compatible mobile device and does not address the usage gap."
+    interpretation: "Availability, affordability, device compatibility, capacity and service suitability remain distinct dimensions. A broader access footprint does not automatically provide a uniform service experience."
+    potential_implications:
+      - "Experience and service assurance need to distinguish coverage, access availability, performance and actual service usability."
+      - "Offer eligibility and service commitments may need to account for device, geography and access technology constraints."
+    confidence: medium
+    importance: medium
+    limitations:
+      - "Global aggregates and technology descriptions require regional and service-specific validation."

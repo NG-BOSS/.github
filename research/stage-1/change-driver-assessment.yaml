@@ -1,0 +1,148 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+assessments:
+  - id: CD-NET-01
+    taxonomy_id: CD-NET
+    title: "Terrestrial and non-terrestrial access convergence"
+    evidence_refs: [EVD-003, EVD-010]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Increasingly relevant, with uneven market and regulatory adoption"
+    confidence: medium
+    impact: high
+    affected_contexts: [consumer_connectivity, enterprise_connectivity, mobility, remote_operations, emergency_resilience]
+    tensions:
+      - "Broader coverage versus variable capacity and service characteristics"
+      - "Unified customer experience versus multiple provider and regulatory domains"
+      - "Resilience benefits versus complex responsibility and assurance boundaries"
+    bss_questions:
+      - "How should offers, entitlements, usage, pricing and compensation work when access changes across providers?"
+    oss_questions:
+      - "How are access selection, continuity, fault isolation and service assurance coordinated across terrestrial and satellite domains?"
+  - id: CD-NET-02
+    taxonomy_id: CD-NET
+    title: "6G capabilities beyond conventional connectivity"
+    evidence_refs: [EVD-001]
+    status: under_research
+    time_horizon: "3-12+ years"
+    direction: "Standards and research direction established; commercial outcomes uncertain"
+    confidence: medium
+    impact: high
+    affected_contexts: [immersive_services, industrial_control, sensing, ubiquitous_connectivity, intelligent_services]
+    tensions:
+      - "Technical capability versus proven customer willingness to pay"
+      - "Integrated sensing and communication versus privacy and data governance"
+      - "AI-native network behaviour versus explainability and operational control"
+    bss_questions:
+      - "Which outcomes and capabilities become commercially meaningful products or contractual commitments?"
+    oss_questions:
+      - "How are communication, sensing and compute capabilities jointly designed, allocated, assured and governed?"
+  - id: CD-INF-01
+    taxonomy_id: CD-INF
+    title: "Distributed cloud, edge and programmable infrastructure"
+    evidence_refs: [EVD-007, EVD-005]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Established technical direction with heterogeneous adoption"
+    confidence: high
+    impact: high
+    affected_contexts: [edge_services, enterprise_applications, low_latency_services, data_processing, multi_cloud]
+    tensions:
+      - "Local performance versus centralised efficiency"
+      - "Portability versus provider-specific optimisation"
+      - "Dynamic placement versus predictable cost and service assurance"
+    bss_questions:
+      - "How are location, resource consumption, portability and provider choice reflected in commercial commitments?"
+    oss_questions:
+      - "How are workloads and network functions placed, scaled, migrated and assured across distributed infrastructure?"
+  - id: CD-SVC-01
+    taxonomy_id: CD-SVC
+    title: "Composable services and exposed network capabilities"
+    evidence_refs: [EVD-004, EVD-001]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Growing ecosystem activity; value capture remains to be validated"
+    confidence: medium
+    impact: high
+    affected_contexts: [developer_services, enterprise_solutions, API_products, partner_marketplaces]
+    tensions:
+      - "Standardised interfaces versus differentiated capabilities"
+      - "Simple developer access versus complex multi-provider fulfilment"
+      - "Open capability exposure versus security, privacy and policy constraints"
+    bss_questions:
+      - "How are discovery, packaging, contracting, pricing, attribution and settlement handled across intermediaries?"
+    oss_questions:
+      - "How are capabilities described, qualified, reserved, invoked, monitored and withdrawn?"
+  - id: CD-COM-01
+    taxonomy_id: CD-COM
+    title: "Multi-party monetisation and ecosystem value exchange"
+    evidence_refs: [EVD-002, EVD-004]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Increasing strategic attention; economic models vary"
+    confidence: medium
+    impact: high
+    affected_contexts: [wholesale, network_apis, cloud_edge_partnerships, digital_services]
+    tensions:
+      - "Revenue growth versus intermediary and partner margin"
+      - "Usage-based charging versus outcome-based commitments"
+      - "Real-time consumption visibility versus cross-party reconciliation"
+    bss_questions:
+      - "What commercial records, agreements, rating, billing and settlement are required for multi-party value exchange?"
+    oss_questions:
+      - "What operational evidence is needed to prove delivered capability, service quality and consumption?"
+  - id: CD-ECO-01
+    taxonomy_id: CD-ECO
+    title: "Federated service delivery and distributed accountability"
+    evidence_refs: [EVD-003, EVD-004, EVD-005, EVD-007]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Already present in many partner and infrastructure models; likely to deepen"
+    confidence: medium
+    impact: high
+    affected_contexts: [multi_operator_services, neutral_host, satellite_partnerships, hyperscaler_services, wholesale]
+    tensions:
+      - "Unified service responsibility versus distributed control"
+      - "Partner autonomy versus end-to-end accountability"
+      - "Local optimisation versus global service objectives"
+    bss_questions:
+      - "Who owns the customer promise, partner contract, commercial risk and remedy when several providers contribute?"
+    oss_questions:
+      - "How are cross-provider incidents, changes, dependencies and service-level evidence coordinated?"
+  - id: CD-AI-01
+    taxonomy_id: CD-AI
+    title: "AI-assisted and increasingly autonomous business and network operations"
+    evidence_refs: [EVD-002, EVD-008, EVD-009]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Rapid investment and evaluation; autonomy outcomes remain uneven"
+    confidence: medium
+    impact: very_high
+    affected_contexts: [customer_operations, service_operations, network_operations, planning, assurance, commercial_decisions]
+    tensions:
+      - "Decision speed versus human oversight and recourse"
+      - "Cross-system action versus fragmented authority and accountability"
+      - "Automation scale versus evidence quality and reversibility"
+    bss_questions:
+      - "How do AI actors participate in customer, commercial and partner workflows under bounded authority?"
+    oss_questions:
+      - "How can agents diagnose, plan and execute changes safely across multi-vendor and multi-provider environments?"
+  - id: CD-TRU-01
+    taxonomy_id: CD-TRU
+    title: "Machine identity, delegated authority and AI governance"
+    evidence_refs: [EVD-006, EVD-009]
+    status: under_research
+    time_horizon: "0-7 years"
+    direction: "Regulatory and operational importance increasing"
+    confidence: high
+    impact: very_high
+    affected_contexts: [agent_execution, data_access, customer_interaction, network_change, partner_exchange]
+    tensions:
+      - "Delegation efficiency versus least privilege"
+      - "Autonomous execution versus accountable decision ownership"
+      - "Audit completeness versus operational overhead and privacy"
+    bss_questions:
+      - "How are AI actions authorised in commercial contexts, including negotiation, commitments, refunds and customer-impacting decisions?"
+    oss_questions:
+      - "How are agent identities, permissions, execution scopes, safety constraints, approvals and rollback enforced for operational actions?"
