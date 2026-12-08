@@ -1,0 +1,19 @@
+id: NGBOSS-REQ-001
+title: Coordinate service continuity across network domains
+domain: cross_domain
+type: functional
+status: proposed
+statement: The operating environment shall support coordination and assurance of service continuity across participating heterogeneous network domains.
+rationale: The scenario requires service delivery across multiple network domains with an agreed continuity outcome.
+derived_from:
+  change_drivers: [NGBOSS-CD-001]
+  evidence: []
+  research_questions: [NGBOSS-RQ-001]
+  scenarios: [NGBOSS-SCN-001]
+actors: [service_provider, network_operator, enterprise_customer]
+capability_refs: [NGBOSS-CAP-001]
+responsibility_refs: []
+dependencies: []
+acceptance_criteria: []
+priority: unassessed
+confidence: to_be_assessed
