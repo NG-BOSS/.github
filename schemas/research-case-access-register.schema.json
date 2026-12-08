@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ng-boss.github.io/schemas/research-case-access-register.schema.json",
+  "title": "NG-BOSS Stage 1 case access and recruitment register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "programme_id",
+    "updated_at",
+    "register_status",
+    "contact_data_policy",
+    "organisation_targets",
+    "organisation_role_longlist"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme_id": {
+      "const": "NGBOSS"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "register_status": {
+      "enum": [
+        "preparation",
+        "recruiting",
+        "active",
+        "paused",
+        "closed"
+      ]
+    },
+    "contact_data_policy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organisation_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target_id",
+          "target_name_or_description",
+          "target_type",
+          "candidate_refs",
+          "role_profiles",
+          "access_route",
+          "access_status",
+          "contact_status",
+          "consent_status",
+          "independence_note",
+          "next_action"
+        ],
+        "properties": {
+          "target_id": {
+            "type": "string",
+            "pattern": "^ORG-TGT-[0-9]{3,}$"
+          },
+          "target_name_or_description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "candidate_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^CAND-[0-9]{3,}$"
+            },
+            "minItems": 1
+          },
+          "role_profiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "access_route": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access_status": {
+            "enum": [
+              "route_to_verify",
+              "route_to_identify",
+              "identity_and_route_unknown",
+              "referral_possible",
+              "access_confirmed",
+              "unavailable"
+            ]
+          },
+          "contact_status": {
+            "enum": [
+              "not_contacted",
+              "contacted",
+              "response_received",
+              "screening",
+              "deferred",
+              "declined"
+            ]
+          },
+          "consent_status": {
+            "enum": [
+              "not_requested",
+              "pending",
+              "granted",
+              "declined",
+              "withdrawn"
+            ]
+          },
+          "independence_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "organisation_role_longlist": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "group_id",
+          "priority",
+          "organisation_archetype",
+          "role_profiles",
+          "case_refs",
+          "recruitment_routes"
+        ],
+        "properties": {
+          "group_id": {
+            "type": "string",
+            "pattern": "^RLG-[0-9]{3,}$"
+          },
+          "priority": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "organisation_archetype": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role_profiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "case_refs": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "PCR-001",
+                "PCR-002",
+                "PCR-003"
+              ]
+            },
+            "minItems": 1
+          },
+          "recruitment_routes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}
