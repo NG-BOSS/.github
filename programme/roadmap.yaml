@@ -1,0 +1,26 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+roadmap:
+  approach: iterative_stages
+  stages:
+    - id: STAGE-1
+      name: Outside-in landscape and ambition research
+      outputs: [evidence_register, change_driver_register, stakeholder_ambitions, research_questions, future_scenarios]
+    - id: STAGE-2
+      name: Future user experience and operating scenarios
+      outputs: [actor_model, personas, jobs_to_be_done, experience_principles, end_to_end_scenarios]
+    - id: STAGE-3
+      name: First-principles capability and responsibility model
+      outputs: [conceptual_model, capability_model, responsibility_model, domain_relationships]
+    - id: STAGE-4
+      name: Operating fabric and architectural model
+      outputs: [operating_fabric, interaction_model, information_flows, architectural_options]
+    - id: STAGE-5
+      name: Functional and software requirements
+      outputs: [traceable_requirements, quality_attributes, acceptance_criteria, validation_scenarios]
+    - id: STAGE-6
+      name: Industry comparison and BSS/OSS evolution
+      outputs: [comparative_assessment, transition_implications, implementation_direction]
+  governance:
+    waterfall: false
+    revisit_prior_stages_when_evidence_requires: true
