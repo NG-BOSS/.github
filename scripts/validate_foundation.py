@@ -57,6 +57,7 @@ for relative_path, schema_name in [
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-001-enterprise-service-accountability.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-002-provider-substitution.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-003-usage-settlement-dispute.yaml", "primary-case-reconstruction.schema.json"),
+    ("research/stage-1/fieldwork-recruitment/fieldwork-register.yaml", "research-fieldwork-register.schema.json"),
 ]:
     data_path = ROOT / relative_path
     schema = schemas.get(schema_name)
@@ -75,5 +76,5 @@ if errors:
 
 print(
     f"Validated {len(yaml_files)} YAML files, {len(schemas)} JSON Schemas, "
-    f"{len(schema_examples)} examples, the Stage 1 scenario catalogue and industry case register."
+    f"{len(schema_examples)} examples, Stage 1 scenarios, case registers and fieldwork register."
 )
