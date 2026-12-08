@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NG-BOSS/.github/schemas/job-to-be-done.schema.json",
+  "title": "NG-BOSS Job to Be Done",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "actor_ref",
+    "situation",
+    "motivation",
+    "desired_outcome"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^NGBOSS-JOB-[0-9]{3,}$"
+    },
+    "actor_ref": {
+      "type": "string"
+    },
+    "situation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "motivation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "desired_outcome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger": {
+      "type": "string"
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "current_workaround": {
+      "type": "string"
+    },
+    "success_measures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
