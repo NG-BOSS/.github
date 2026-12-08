@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ng-boss.github.io/schemas/research-candidate-screening.schema.json",
+  "title": "NG-BOSS Stage 1 candidate public evidence screening",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "programme_id",
+    "updated_at",
+    "assessment_status",
+    "scoring_policy",
+    "screening_scale",
+    "candidate_assessments",
+    "follow_up_actions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme_id": {
+      "const": "NGBOSS"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "assessment_status": {
+      "const": "preliminary_public_evidence_screen"
+    },
+    "scoring_policy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "screening_scale": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "candidate_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_id",
+          "target_case_id",
+          "overall_disposition",
+          "dimensions",
+          "public_access_route_status",
+          "strongest_public_support",
+          "decisive_gaps",
+          "screening_questions",
+          "next_decision_gate"
+        ],
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "pattern": "^CAND-[0-9]{3,}$"
+          },
+          "target_case_id": {
+            "enum": [
+              "PCR-001",
+              "PCR-002",
+              "PCR-003"
+            ]
+          },
+          "overall_disposition": {
+            "enum": [
+              "priority_access_lead",
+              "conditional_candidate",
+              "conditional_comparator",
+              "comparator",
+              "defer",
+              "reject"
+            ]
+          },
+          "dimensions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scenario_materiality",
+              "event_boundedness",
+              "participant_independence",
+              "evidence_accessibility",
+              "outcome_observability",
+              "counter_evidence_potential",
+              "recency_and_relevance",
+              "consent_and_handling_feasibility"
+            ],
+            "properties": {
+              "scenario_materiality": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "event_boundedness": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "participant_independence": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "evidence_accessibility": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "outcome_observability": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "counter_evidence_potential": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "recency_and_relevance": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              },
+              "consent_and_handling_feasibility": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "not_evidenced",
+                  "contradicted",
+                  "not_assessed"
+                ]
+              }
+            }
+          },
+          "public_access_route_status": {
+            "enum": [
+              "publisher_route_verified",
+              "provider_and_publisher_routes_verified",
+              "business_route_verified",
+              "no_direct_route_identified",
+              "not_verified"
+            ]
+          },
+          "strongest_public_support": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decisive_gaps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "screening_questions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "next_decision_gate": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action_id",
+          "description",
+          "owner_role",
+          "status"
+        ],
+        "properties": {
+          "action_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "owner_role": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "in_progress",
+              "blocked",
+              "complete",
+              "pending_authorisation"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
