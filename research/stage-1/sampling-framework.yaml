@@ -1,0 +1,83 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: proposed_sampling_framework
+purpose: "Guide purposive maximum-variation sampling for Stage 1 primary research. This is not a statistically representative quota."
+coverage_dimensions:
+  organisation_and_market:
+    - mobile_network_operator
+    - fixed_network_operator
+    - converged_operator
+    - wholesale_and_carrier
+    - satellite_and_ntn_provider
+    - neutral_host_and_infrastructure_owner
+    - cloud_and_edge_provider
+    - managed_service_provider_and_integrator
+    - network_api_aggregator
+    - digital_service_provider
+    - enterprise_customer
+  geography_and_market_structure:
+    - mature_competitive_market
+    - emerging_or_high_growth_market
+    - multi_jurisdiction_operation
+    - rural_or_remote_coverage_context
+    - regulated_or_sovereign_service_context
+  enterprise_context:
+    - small_and_medium_enterprise
+    - large_multinational
+    - public_sector
+    - regulated_industry
+    - digitally_native_business
+    - geographically_distributed_enterprise
+  role_and_decision_scope:
+    - executive_strategy_and_portfolio
+    - commercial_and_finance
+    - enterprise_buying_and_procurement
+    - service_ownership_and_architecture
+    - network_and_infrastructure_operations
+    - cloud_and_platform_operations
+    - security_risk_and_compliance
+    - developer_and_api_product
+    - customer_and_service_operations
+    - sustainability_and_resilience
+  operating_model:
+    - single_provider
+    - prime_contractor_with_subcontractors
+    - multi_provider_federation
+    - wholesale_or_platform_mediated
+    - customer_managed_multi_provider
+    - agent_assisted_or_agent_executed
+sampling_rules:
+  - "Seek variation across supply-side and demand-side participants."
+  - "Include organisations that have declined, exited or failed to scale a proposition, not only successful adopters."
+  - "Include both decision makers and people who execute or experience the work."
+  - "Where possible, obtain more than one perspective on the same operating event."
+  - "Record geography, market structure and regulatory context for every case."
+  - "Do not treat an organisation's public strategy as evidence of deployed operating practice."
+  - "Track coverage gaps and selection bias; do not claim statistical representativeness."
+  - "Prioritise cases with observable outcomes, artefacts or operational measures."
+minimum_case_dimensions:
+  - "Trigger and business context"
+  - "Actors, roles, organisations and decision rights"
+  - "Service or capability dependencies"
+  - "Commercial commitments and value flows"
+  - "Operational control and information access"
+  - "Normal flow, exceptions and failure handling"
+  - "Evidence and outcome measures"
+  - "Geography, jurisdiction and time horizon"
+  - "Observed maturity and unresolved questions"
+work_package_coverage:
+  WP-1A: [mobile_network_operator, fixed_network_operator, wholesale_and_carrier, cloud_and_edge_provider, managed_service_provider_and_integrator]
+  WP-1B: [enterprise_customer, public_sector, regulated_industry, geographically_distributed_enterprise]
+  WP-1C: [network_api_aggregator, digital_service_provider, developer_and_api_product, mobile_network_operator]
+  WP-1D: [network_and_infrastructure_operations, cloud_and_platform_operations, security_risk_and_compliance, agent_assisted_or_agent_executed]
+  WP-1E: [satellite_and_ntn_provider, neutral_host_and_infrastructure_owner, cloud_and_edge_provider, managed_service_provider_and_integrator]
+  WP-1F: [network_and_infrastructure_operations, sustainability_and_resilience, cloud_and_edge_provider, infrastructure_owner]
+coverage_reporting:
+  required:
+    - "Coverage achieved by dimension"
+    - "Missing or under-represented perspectives"
+    - "Reasons for participant selection"
+    - "Cases with corroborating evidence"
+    - "Cases with contradictory evidence"
+    - "Known selection and survivorship biases"
+    - "Limits on transferability across markets"
