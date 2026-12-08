@@ -12,17 +12,20 @@ research_objectives:
 target_participant_profiles:
   - "Enterprise service owner or migration sponsor"
   - "Customer procurement, legal or vendor-management lead"
-  - "Incumbent provider transition/exit owner"
-  - "Incoming provider or service integrator"
+  - "EE wholesale contract and network service owner"
+  - "Virgin Mobile Telecoms MVNO commercial and migration owner"
+  - "Vodafone incoming wholesale service owner"
+  - "Legal or contract-management roles able to distinguish contractual pleadings from operational execution"
   - "Operations team responsible for cutover and acceptance"
 event_scope:
   event_type: "A completed, ongoing, abandoned or materially delayed provider migration or substitution."
-  geography: "To be established"
-  period: "To be established; prefer a recent event with retrievable records"
+  geography: "United Kingdom"
+  period: "Telecommunications Supply Agreement dated 28 August 2013; 2016 5G amendment; EE 5G launch May 2019; Vodafone agreement and customer migration beginning around January 2021; Court of Appeal judgment 4 February 2025"
   in_scope:
     - "Decision to switch through transition, cutover and post-migration acceptance"
     - "Exit clauses, portability, dependencies, service continuity and liability"
     - "One failed, delayed or contested transition step if available"
+    - "The legal and commercial boundary between the permitted 5G alternative-supply route and the alleged migration of linked 2G-4G customers"
   out_of_scope:
     - "Hypothetical portability capability without an actual migration"
     - "Generic cloud portability claims without a bounded service context"
@@ -42,6 +45,10 @@ consent_and_attribution:
 triangulation: []
 findings: []
 open_questions:
+  - "Can the actual migration be separated into 5G customers covered by clause 5B.2 and any other customer cohorts alleged to have been migrated outside that permission?"
+  - "What operational records exist for migration waves, SIM/profile changes, porting, exceptions, service continuity, rollback and customer impact?"
+  - "Can EE, Virgin Mobile and Vodafone provide independent operational perspectives, separate from litigation submissions?"
+  - "Which claims in the public record are party allegations, which are judicial findings, and which operational facts remain untested?"
   - "Which specific event can be reconstructed with more than one independent participant?"
   - "Which contemporaneous, sanitised artefacts can corroborate the account?"
   - "What counter-evidence would challenge the initial scenario assumption?"
