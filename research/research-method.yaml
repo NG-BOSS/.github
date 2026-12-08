@@ -1,0 +1,36 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+method:
+  name: Outside-in evidence-led requirements derivation
+  sequence:
+    - environmental_change
+    - evidence_collection
+    - stakeholder_ambitions_and_constraints
+    - research_questions
+    - operating_contexts_and_scenarios
+    - actors_jobs_and_outcomes
+    - capabilities_and_responsibilities
+    - requirements_and_quality_attributes
+    - interactions_information_and_control_contracts
+    - specification_and_validation
+  evidence_classes:
+    - primary_observation
+    - stakeholder_statement
+    - empirical_data
+    - standards_or_regulation
+    - industry_report
+    - academic_research
+    - implementation_experience
+    - expert_interpretation
+  epistemic_status:
+    - observed
+    - sourced
+    - inferred
+    - hypothesised
+    - decided
+  rules:
+    - Every material claim should have provenance or be explicitly marked as a hypothesis.
+    - Record publication date and access date where applicable.
+    - Record confidence separately from importance.
+    - Preserve contradictory evidence and unresolved questions.
+    - Keep research findings separate from normative requirements.
