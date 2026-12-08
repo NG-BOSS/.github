@@ -1,0 +1,113 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+extends: research/stage-1/source-register.yaml
+sources:
+  - id: SRC-011
+    title: "The B2B pulse for telcos: Six strategic imperatives to win in connectivity and beyond"
+    publisher: "Capgemini Research Institute"
+    url: "https://www.capgemini.com/insights/research-library/b2b-in-telco-2026/"
+    publication_date: "2026-02"
+    accessed_date: "2026-12-08"
+    source_type: enterprise_customer_survey_and_interviews
+    perspective: "Enterprise customer expectations across 13 countries and sectors; 1,100 organisations and 15+ executive interviews"
+    supports: [EVD-011]
+    limitations:
+      - "Research commissioned and published by a services and technology consultancy; inspect detailed methodology and question wording."
+      - "Surveyed expectations are not equivalent to procurement behaviour or realised operator performance."
+  - id: SRC-012
+    title: "2026 Global Telecommunications Industry Outlook"
+    publisher: "Deloitte Center for Technology, Media & Telecommunications"
+    url: "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-telecom-outlooks/telecommunications-industry-outlook.html"
+    publication_date: "2026-02-18"
+    accessed_date: "2026-12-08"
+    source_type: "industry_outlook_and_analysis"
+    perspective: "Global telecommunications market and operator economics"
+    supports: [EVD-012]
+    limitations:
+      - "Analyst interpretation; conclusions depend on market definitions and selected datasets."
+      - "Global trends conceal substantial differences among markets and operator types."
+  - id: SRC-013
+    title: "Mobile Net Zero Report 2026"
+    publisher: "GSMA"
+    url: "https://view.gsma.com/mobile-net-zero-2026"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: "industry_association_environmental_research"
+    perspective: "Mobile operator energy consumption, emissions, renewables and supplier value chains"
+    supports: [EVD-013]
+    limitations:
+      - "Industry association data relies partly on operator disclosures, estimates and extrapolations."
+      - "Global averages and sector-level estimates should not be treated as forecasts for an individual operator."
+  - id: SRC-014
+    title: "New Concept Paper on Identity and Authority of Software Agents"
+    publisher: "National Institute of Standards and Technology (NIST), National Cybersecurity Center of Excellence"
+    url: "https://www.nist.gov/news-events/news/2026/02/new-concept-paper-identity-and-authority-software-agents"
+    publication_date: "2026-02-05"
+    accessed_date: "2026-12-08"
+    source_type: "government_cybersecurity_research"
+    perspective: "Identity, authorization and security controls for software and AI agents"
+    supports: [EVD-014]
+    limitations:
+      - "Concept paper describing a proposed project and research questions, not a completed standard or final control baseline."
+      - "Cross-sector guidance requires adaptation to telecom operational safety and commercial authority."
+  - id: SRC-015
+    title: "A Cloud Native Journey for Telecommunication Networks: Components, Applications and Open Challenges"
+    publisher: "ACM Computing Surveys"
+    url: "https://doi.org/10.1145/3801492"
+    publication_date: "2026-04-18"
+    accessed_date: "2026-12-08"
+    source_type: "peer_reviewed_academic_survey"
+    perspective: "Research synthesis on cloud-native telecom network architecture and operations"
+    supports: [EVD-015]
+    limitations:
+      - "A review of technical research does not quantify current adoption across operators."
+      - "Technical portability does not imply operational or commercial substitutability."
+  - id: SRC-016
+    title: "Telecoms operator cloud services for enterprise customers: operator survey"
+    publisher: "Analysys Mason"
+    url: "https://www.analysysmason.com/research/content/reports/cloud-services-survey/"
+    publication_date: "2026-11-25"
+    accessed_date: "2026-12-08"
+    source_type: "operator_survey"
+    perspective: "Survey of 13 telecom operators on enterprise cloud opportunities and customer demand"
+    supports: [EVD-016]
+    limitations:
+      - "Small operator sample; findings should be treated as directional."
+      - "Operator perceptions of customer demand should be tested with enterprise buyers."
+  - id: SRC-017
+    title: "Technology and telecom trends 2026"
+    publisher: "Ericsson Technology Review"
+    url: "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/technology-trends-2026"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: "vendor_technology_outlook"
+    perspective: "Network vendor perspective on programmable networks, agentic APIs and autonomous operations"
+    supports: [EVD-017]
+    limitations:
+      - "Vendor strategy and technology outlook; claims about future market outcomes are prospective."
+      - "Use as a source of hypotheses, not independent validation of commercial readiness."
+  - id: SRC-018
+    title: "Winning B2B customers in technology and telecommunications"
+    publisher: "McKinsey"
+    url: "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/winning-b2b-customers-in-technology-and-telecommunications"
+    publication_date: "2026-02-26"
+    accessed_date: "2026-12-08"
+    source_type: "enterprise_decision_maker_survey"
+    perspective: "Survey of more than 3,000 enterprise decision-makers across 11 industries and 18 countries"
+    supports: [EVD-018]
+    limitations:
+      - "Consultancy survey and interpretation; review detailed sample and question methodology."
+      - "Broad technology and telecom findings may not isolate telecom provider performance."
+  - id: SRC-019
+    title: "IMT-2030: Technical requirements for the 6G future"
+    publisher: "International Telecommunication Union (ITU)"
+    url: "https://www.itu.int/en/mediacentre/backgrounders/Pages/5G-fifth-generation-of-mobile-technologies.aspx"
+    publication_date: "2026-03-17; updated 2026"
+    accessed_date: "2026-12-08"
+    source_type: "intergovernmental_standards_body_update"
+    perspective: "IMT-2030 standardisation process, usage scenarios and technical requirements"
+    supports: [EVD-019]
+    limitations:
+      - "Technical requirements and standardisation schedules do not establish commercial deployment dates or customer demand."
+      - "Formal approval and subsequent RIT/SRIT evaluation stages remain distinct milestones."
