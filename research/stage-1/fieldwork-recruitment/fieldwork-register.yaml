@@ -188,8 +188,36 @@ candidate_cases:
       - "The ITU recommendation is process guidance, not evidence that a specific bilateral case followed that process."
     risks_and_gaps: ["Need identify a more recent and independently accessible bilateral dispute.", "Need both parties, one bounded invoice period, source usage records, rating/charging rules, invoice versions and resolution outcome.", "Retain this as historical counter-evidence and a question generator unless direct access becomes feasible."]
     next_action: "Use as a historical comparator; seek a current bilateral wholesale dispute with both parties independently accessible."
+  - candidate_id: CAND-009
+    target_case_id: PCR-003
+    scenario_ref: NGBOSS-SCN-008
+    description: "T-Mobile USA and Lycamobile USA wholesale mobile-services usage-data and invoice dispute involving misallocated IMSIs, missing usage records, CDR accuracy, disputed invoices and a negotiated settlement."
+    geography: "United States; Washington State court proceedings; parties headquartered in Washington and New Jersey"
+    event_period: "Underlying IMSI allocation issue began around 1 July 2021; dispute escalated in July-November 2022; settlement notice 11 September 2024; dismissal with prejudice 19 September 2024."
+    participant_role_coverage: [mobile_network_operator_wholesale_provider, mobile_virtual_network_operator, wholesale_billing_owner, usage_mediation_provider, finance_and_revenue_assurance, commercial_dispute_owner, legal_and_contract_management]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "Public court-filed complaint and answer/counterclaim provide opposing party accounts of a named wholesale relationship, granular CDR exchange, subscriber-identity allocation error, invoice calculation, dispute notices, payment withholding and settlement. The dispute is unusually well suited to documentary reconstruction, but pleadings are allegations and the settlement was not a merits judgment."
+    public_source_refs:
+      - "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt47a6555fe800fff8/6626a1f8aabe2603ae62f24e/13.pdf"
+      - "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt88bca82c7fe88dfa/6626a22625f1eb17ad377729/30.pdf"
+      - "https://www.govinfo.gov/content/pkg/GPO-FCC-Rcd-V39No5/pdf/GPO-FCC-Rcd-V39No5.pdf"
+      - "https://trellis.law/case/53033/22-2-20756-6-sea/t-mobile-usa-inc-vs-lycamobile-usa-inc"
+    public_evidence_summary: "T-Mobile's 16 December 2022 complaint alleges that an IMSI allocation error caused some Lycamobile subscribers' data usage not to be captured in T-Mobile's billing records, resulting in underreported wholesale charges. Lycamobile's answer and counterclaim alleges that it identified CDR inaccuracies in July 2022, that T-Mobile acknowledged missing data, and that inaccurate usage information affected its wholesale commercial arrangements. Both pleadings describe CDR reporting, invoice disputes, payment and contract mechanisms. A public docket aggregator records a settlement notice on 11 September 2024 and dismissal with prejudice on 19 September 2024."
+    screening_limitations:
+      - "The complaint and answer/counterclaim contain opposing party allegations, not judicial findings on the underlying billing facts."
+      - "The settlement notice and dismissal do not disclose settlement terms, admissions, adjustments or the final financial reconciliation."
+      - "The third-party billing service provider is not named in the pleadings reviewed."
+      - "Public pleadings describe records and positions but do not provide the underlying CDR extracts, mediation logs, invoice line items or reconciliation workpapers."
+      - "The docket chronology is currently sourced from a commercial docket aggregator and should be corroborated against official court records if those records can be accessed."
+    risks_and_gaps: ["Need distinguish T-Mobile's complaint allegations from Lycamobile's counterclaim allegations and from any court orders.", "Need determine whether the settlement and dismissal can be corroborated through official court records and whether any non-confidential settlement chronology is available.", "Need identify whether either party or the third-party billing provider can discuss the event with permission.", "Need obtain a bounded, sanitised evidence chain from IMSI allocation through CDR generation, mediation, invoice, dispute and settlement."]
+    next_action: "Prioritise documentary reconstruction from both pleadings and the settlement/dismissal docket entries; screen whether both parties or their former operational/finance owners can provide permissioned, non-confidential corroboration."
 follow_up_actions:
   - {action_id: FW-001, description: "Build candidate organisation and role-profile longlist across sampling dimensions.", owner_role: Research lead, status: open}
   - {action_id: FW-002, description: "Screen the five public candidate leads and apply the case-selection rubric only after participant and evidence feasibility are established.", owner_role: Research lead, status: open}
   - {action_id: FW-003, description: "Identify additional independently accessible cases, especially identifiable enterprise and multi-party provider events.", owner_role: Research lead, status: open}
   - {action_id: FW-004, description: "Agree consent, attribution, sanitisation and retention before substantive collection.", owner_role: Research lead, status: open}
+  - {action_id: FW-005, description: "Reconstruct CAND-009 from both parties' court pleadings and verify settlement/dismissal status against official records where possible.", owner_role: Research lead, status: open}
