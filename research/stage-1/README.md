@@ -60,7 +60,7 @@ For every case, seek disconfirming evidence and perspectives missing from public
 
 ## Primary case reconstruction and access
 
-The primary-case workbench addresses material gaps left by public case evidence. The [reconstruction workbench](primary-case-reconstruction/README.md) holds three empty case plans. The [fieldwork recruitment workbench](fieldwork-recruitment/README.md) now includes a staged access plan, organisation/role longlist, candidate-linked access register and draft outreach instruments. These are preparation assets only: no participant or organisation has been contacted, access secured, or consent requested.
+The primary-case workbench addresses material gaps left by public case evidence. The [reconstruction workbench](primary-case-reconstruction/README.md) holds three primary capture plans and a [documentary reconstruction dossier](primary-case-reconstruction/documentary-case-reconstruction.md) with source-qualified chronologies for PCR-001 to PCR-003. The [fieldwork recruitment workbench](fieldwork-recruitment/README.md) now includes a staged access plan, organisation/role longlist, candidate-linked access register and draft outreach instruments. These are preparation assets only: no participant or organisation has been contacted, access secured, or consent requested.
 
 ## Research sequence
 
