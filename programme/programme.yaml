@@ -1,0 +1,53 @@
+schema_version: "0.1.0"
+programme:
+  id: NGBOSS
+  name: New Generation Business and Operations Support
+  acronym: NG-BOSS
+  status: active
+  version: "0.1.0"
+  purpose: >-
+    Investigate and establish future requirements, capabilities,
+    responsibilities and software foundations for telecommunications
+    business and operations as networks, services and ecosystems evolve.
+  vision: >-
+    An intelligent, distributed and interoperable software environment
+    enabling telecommunications businesses and ecosystems to discover,
+    compose, commercialise, deliver, operate and optimise services across
+    heterogeneous networks, infrastructure and computing resources through
+    coordinated human and AI-driven interaction.
+  approach:
+    orientation: outside_in
+    method: evidence_led
+    conceptual_basis: first_principles
+    reference_architecture_dependency: none
+    architecture_status: open_to_research
+  workstreams:
+    - id: NG-BSS
+      name: Business and commercial operating software
+      responsibility: business_commercial_and_ecosystem
+      repository: https://github.com/NG-BOSS/NG-BSS
+    - id: NG-OSS
+      name: Service, network and infrastructure operating software
+      responsibility: service_network_and_infrastructure_operations
+      repository: https://github.com/NG-BOSS/NG-OSS
+    - id: NGBOSS-SPEC
+      name: Integrated specification
+      responsibility: integrated_scenarios_requirements_and_architecture
+      repository: https://github.com/NG-BOSS/specification
+    - id: NGBOSS-FOUNDATION
+      name: Shared programme foundation
+      responsibility: shared_direction_research_semantics_and_governance
+      repository: https://github.com/NG-BOSS/.github
+  research_stages:
+    - id: STAGE-1
+      name: Outside-in landscape and ambition research
+    - id: STAGE-2
+      name: Future user experience and operating scenarios
+    - id: STAGE-3
+      name: First-principles capability and responsibility model
+    - id: STAGE-4
+      name: Operating fabric and architectural model
+    - id: STAGE-5
+      name: Functional and software requirements
+    - id: STAGE-6
+      name: Industry comparison and BSS/OSS evolution
