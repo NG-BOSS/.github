@@ -59,6 +59,8 @@ validated_records = [
     ("research/stage-1/primary-case-reconstruction/primary-cases/PCR-003-usage-settlement-dispute.yaml", "primary-case-reconstruction.schema.json"),
     ("research/stage-1/fieldwork-recruitment/fieldwork-register.yaml", "research-fieldwork-register.schema.json"),
     ("research/stage-1/fieldwork-recruitment/access-register.yaml", "research-case-access-register.schema.json"),
+    ("research/stage-1/fieldwork-recruitment/access-route-verification.yaml", "research-access-route-verification.schema.json"),
+    ("research/stage-1/fieldwork-recruitment/candidate-screening-assessment.yaml", "research-candidate-screening.schema.json"),
 ]
 for relative_path, schema_name in validated_records:
     data_path = ROOT / relative_path
