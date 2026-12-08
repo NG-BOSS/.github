@@ -1,0 +1,27 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+taxonomy:
+  - id: CD-NET
+    name: Network evolution
+    topics: [5g_evolution, 5g_advanced, 6g, fixed_mobile_convergence, satellite, leo_meo_geo, direct_to_device, terrestrial_non_terrestrial_convergence, private_networks, wifi]
+  - id: CD-INF
+    name: Infrastructure and computing evolution
+    topics: [cloud_native, edge_computing, distributed_compute, disaggregation, programmable_infrastructure, sensing, automation]
+  - id: CD-SVC
+    name: Service evolution
+    topics: [service_composition, network_capabilities, computing_services, data_services, sensing_services, contextual_services]
+  - id: CD-COM
+    name: Commercial evolution
+    topics: [marketplaces, capability_commercialisation, wholesale, dynamic_pricing, outcome_based_commitments, multi_party_charging, settlement]
+  - id: CD-ECO
+    name: Ecosystem and operating-model evolution
+    topics: [infrastructure_sharing, neutral_hosts, federated_operations, multi_provider_delivery, distributed_accountability]
+  - id: CD-AI
+    name: Intelligence and automation
+    topics: [ai_assistance, agentic_systems, autonomous_operations, decision_intelligence, closed_loop_execution]
+  - id: CD-TRU
+    name: Trust and governance evolution
+    topics: [machine_identity, delegated_authority, policy_enforcement, privacy, cyber_resilience, auditability, accountability]
+record_fields:
+  required: [id, title, taxonomy_id, description, status]
+  recommended: [evidence_refs, time_horizon, confidence, stakeholder_implications, bss_implications, oss_implications, cross_domain_implications, research_questions]
