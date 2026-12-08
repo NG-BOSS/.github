@@ -1,0 +1,23 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+questions:
+  - id: NGBOSS-RQ-001
+    theme: service_composition
+    question: How will services be discovered, qualified, composed and assured across independently operated capabilities?
+    domains: [NG-BSS, NG-OSS]
+  - id: NGBOSS-RQ-002
+    theme: ecosystem_responsibility
+    question: How should responsibilities and accountability be allocated across service providers, network operators and infrastructure owners?
+    domains: [NG-BSS, NG-OSS]
+  - id: NGBOSS-RQ-003
+    theme: human_ai_participation
+    question: How should humans and AI agents collaborate, delegate authority and intervene across commercial and operational work?
+    domains: [NG-BSS, NG-OSS]
+  - id: NGBOSS-RQ-004
+    theme: commercial_operational_continuity
+    question: How should commercial commitments remain aligned with dynamic service composition and operational conditions?
+    domains: [NG-BSS, NG-OSS]
+  - id: NGBOSS-RQ-005
+    theme: experience_continuity
+    question: How should user experience and operational context persist across providers, networks and channels?
+    domains: [NG-BSS, NG-OSS]
