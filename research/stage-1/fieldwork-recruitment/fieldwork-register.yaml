@@ -9,49 +9,114 @@ candidate_cases:
   - candidate_id: CAND-001
     target_case_id: PCR-001
     scenario_ref: NGBOSS-SCN-002
-    description: "Candidate enterprise multi-provider service event to be identified."
-    geography: to_be_established
-    event_period: to_be_established
-    participant_role_coverage: []
-    evidence_access_status: unknown
+    description: "European-headquartered global telecommunications group integrating local telecom operators and independent service vendors into a cloud service broker, including service onboarding and invoice harmonisation."
+    geography: "Europe-based group; multi-market operations; precise event jurisdictions undisclosed"
+    event_period: "Not disclosed in public case study"
+    participant_role_coverage: [cloud_service_broker_owner, local_telecom_operator, independent_service_vendor, systems_integration_partner]
+    evidence_access_status: public_only
     consent_status: not_requested
     screening_status: not_contacted
     selection_scores: {}
     selection_decision: pending
-    selection_rationale: ""
-    risks_and_gaps: ["No candidate event or participant has been identified."]
-    next_action: "Identify potential enterprise service owner and provider-side counterpart roles."
+    selection_rationale: "Public case material describes multi-party onboarding and invoice integration friction, but does not establish end-to-end enterprise service accountability or access to independent parties."
+    public_source_refs:
+      - "https://www.ust.com/en/insights/ust-helped-global-telco-resolve-integration-issues-with-csb-improved-on-time-billing-by-thirty-percent"
+    public_evidence_summary: "UST reports integration issues between a global telco cloud service broker, local telecom operators and independent service vendors; custom APIs were used to support onboarding and invoice harmonisation."
+    screening_limitations:
+      - "Client identity and event dates are not disclosed."
+      - "Evidence is a delivery-partner case study and may emphasise successful outcomes."
+      - "The case concerns platform integration and invoice harmonisation; it may not evidence an enterprise customer's end-to-end accountability experience."
+    risks_and_gaps: ["Need direct customer, broker, local operator and ISV perspectives.", "Need chronology, decision rights, commercial responsibility and operational exception evidence."]
+    next_action: "Assess whether the client or participating operator/vendor roles can be approached through a legitimate public contact route."
   - candidate_id: CAND-002
+    target_case_id: PCR-001
+    scenario_ref: NGBOSS-SCN-002
+    description: "PCCW Global Console Connect service provisioning that coordinates enterprise connectivity to Google Cloud across network and cloud systems."
+    geography: "PCCW Global and Google Cloud; transaction example spans Hong Kong and San Jose, United States"
+    event_period: "Public case describes service operation during the 2020 demand period; publication date and exact event dates require confirmation"
+    participant_role_coverage: [global_connectivity_provider, cloud_provider, enterprise_service_consumer, platform_orchestration_operations]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "The case exposes API-driven cross-domain service composition and orchestration across provider/cloud boundaries, but public evidence does not show the enterprise customer's role or contractual accountability across parties."
+    public_source_refs:
+      - "https://cloud.google.com/customers/pccw-global"
+    public_evidence_summary: "Google Cloud describes PCCW Global's Console Connect workflow creating cloud interconnects and coordinating 10 to 20 devices and systems, with transaction correlation across subsystems."
+    screening_limitations:
+      - "The source is a cloud-provider customer story, not an independent end-customer reconstruction."
+      - "The described workflow may be a provider-controlled service rather than a multi-provider contractual service."
+      - "No evidence yet of dispute, service failure or accountability allocation."
+    risks_and_gaps: ["Need enterprise customer and PCCW operational/commercial roles.", "Need establish whether other network or infrastructure providers participate in the bounded event."]
+    next_action: "Determine whether a specific customer provisioning or service-change event can be reconstructed with customer and provider participants."
+  - candidate_id: CAND-003
     target_case_id: PCR-002
     scenario_ref: NGBOSS-SCN-007
-    description: "Candidate provider substitution or migration event to be identified."
-    geography: to_be_established
-    event_period: to_be_established
-    participant_role_coverage: []
-    evidence_access_status: unknown
+    description: "An anonymised pay-TV and retail wireless service provider switched its mobile network operator and migrated its full customer base."
+    geography: "Not disclosed"
+    event_period: "Not disclosed"
+    participant_role_coverage: [migrating_service_provider, outgoing_mobile_network_operator, incoming_mobile_network_operator, migration_delivery_partner, customer_migration_operations]
+    evidence_access_status: public_only
     consent_status: not_requested
     screening_status: not_contacted
     selection_scores: {}
     selection_decision: pending
-    selection_rationale: ""
-    risks_and_gaps: ["No migration event or incumbent/incoming provider access has been identified."]
-    next_action: "Identify customer-side service owner and incumbent/incoming provider role profiles."
-  - candidate_id: CAND-003
+    selection_rationale: "The public case directly describes an MNO change and large-scale customer migration, making it a strong event lead. Client and operators are anonymised and independent perspectives are not yet available."
+    public_source_refs:
+      - "https://www.telusdigital.com/insights/enterprise-it/resource/telecom-network-migration"
+    public_evidence_summary: "TELUS Digital reports supporting a service provider switching MNO and migrating its customer base, including compatibility, customer data, API integration, number porting and continuity considerations."
+    screening_limitations:
+      - "Client, incumbent and incoming MNO identities are not disclosed."
+      - "The source is a delivery-partner case study; reported zero disruption and other outcomes require independent validation."
+      - "No contractual exit, liability, commercial settlement or rollback detail is public."
+    risks_and_gaps: ["Need identify whether any parties can be identified or referred with permission.", "Need customer-side, incumbent and incoming provider perspectives and contemporaneous migration evidence."]
+    next_action: "Assess whether the anonymised case can be opened through TELUS Digital or whether a comparable identifiable MNO-switch event should be sourced."
+  - candidate_id: CAND-004
+    target_case_id: PCR-002
+    scenario_ref: NGBOSS-SCN-007
+    description: "Virgin Media O2's migration of approximately 15,000 workforce connections onto the O2 mobile network following the 2021 merger."
+    geography: "United Kingdom"
+    event_period: "Reported 6 March 2025; migration followed the 2021 merger"
+    participant_role_coverage: [enterprise_internal_service_owner, mobile_network_operator, workforce_migration_delivery_management, device_and_cost_centre_operations]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "A potentially identifiable UK migration event with operational scale and a public account. It is an internal workforce migration following merger, not clearly a substitution between independent providers; retain as a comparator unless screening establishes a stronger fit."
+    public_source_refs:
+      - "https://www.virginmediao2business.co.uk/insights/case-studies/workforce-migration/"
+    public_evidence_summary: "Virgin Media O2 Business describes migrating approximately 15,000 workforce connections to the O2 network, including questions around active connections, cost centres and device assignment."
+    screening_limitations:
+      - "The event is intra-group after merger and may not test provider exit or independent provider substitution."
+      - "Public source does not provide full chronology, continuity metrics or participant perspectives."
+    risks_and_gaps: ["Clarify scope and whether any external provider transition occurred.", "Do not treat as a direct PCR-002 case unless it tests the defined substitution boundary."]
+    next_action: "Use as a comparator or exclude from primary PCR-002 selection after scope screening."
+  - candidate_id: CAND-005
     target_case_id: PCR-003
     scenario_ref: NGBOSS-SCN-008
-    description: "Candidate multi-party usage or settlement dispute to be identified."
-    geography: to_be_established
-    event_period: to_be_established
-    participant_role_coverage: []
-    evidence_access_status: unknown
+    description: "An anonymised large telecommunications provider reconciled wholesale call-detail records and disputed invoices from another phone company."
+    geography: "Not disclosed"
+    event_period: "Not disclosed; case study version 1.2"
+    participant_role_coverage: [wholesale_billing_customer, counterparty_telecommunications_provider, billing_assurance_partner, revenue_assurance]
+    evidence_access_status: public_only
     consent_status: not_requested
     screening_status: not_contacted
     selection_scores: {}
     selection_decision: pending
-    selection_rationale: ""
-    risks_and_gaps: ["No dispute event or independent metering/billing perspectives have been identified."]
-    next_action: "Identify billed-party and provider-side billing or settlement role profiles."
+    selection_rationale: "The public case directly describes inability to validate incoming and outgoing wholesale invoices, insufficient charging data and subsequent CDR reconciliation. Client and counterparty are anonymous and the delivery partner's reported outcomes require corroboration."
+    public_source_refs:
+      - "https://25663279.fs1.hubspotusercontent-eu1.net/hubfs/25663279/Case%20Studies/Assurance%20and%20Reporting%20for%20Wholesale%20Billing%20and%20Charging%20V1-2.pdf"
+    public_evidence_summary: "Sagacity describes processing billions of CDRs, applying rating and charging rules, reconciling wholesale invoices and supplying evidence for disputes and claims."
+    screening_limitations:
+      - "Client and counterparty identities are not disclosed."
+      - "The case is a vendor-authored success story; monetary results and dispute outcomes are not independently verified."
+      - "Public material does not reveal dispute timelines, contractual evidence rules or settlement decision authority."
+    risks_and_gaps: ["Need buyer and counterparty billing/revenue assurance perspectives.", "Need a real dispute timeline, record lineage, agreement terms and resolution artefacts."]
+    next_action: "Assess access to the anonymised client and seek an independently accessible wholesale dispute case as a fallback."
 follow_up_actions:
   - {action_id: FW-001, description: "Build candidate organisation and role-profile longlist across sampling dimensions.", owner_role: Research lead, status: open}
-  - {action_id: FW-002, description: "Identify bounded candidate events and apply the case-selection rubric.", owner_role: Research lead, status: open}
-  - {action_id: FW-003, description: "Agree consent, attribution, sanitisation and retention before substantive collection.", owner_role: Research lead, status: open}
+  - {action_id: FW-002, description: "Screen the five public candidate leads and apply the case-selection rubric only after participant and evidence feasibility are established.", owner_role: Research lead, status: open}
+  - {action_id: FW-003, description: "Identify additional independently accessible cases, especially identifiable enterprise and multi-party provider events.", owner_role: Research lead, status: open}
+  - {action_id: FW-004, description: "Agree consent, attribution, sanitisation and retention before substantive collection.", owner_role: Research lead, status: open}

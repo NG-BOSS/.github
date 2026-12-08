@@ -8,6 +8,7 @@
 - [Sampling matrix](sampling-matrix.yaml): maximum-variation coverage across roles and operating contexts.
 - [Case selection rubric](case-selection-rubric.yaml): consistent screening of candidate real events.
 - [Primary case interview guides](primary-case-interview-guides.md): role-specific modules for PCR-001 to PCR-003.
+- [Candidate case discovery](candidate-case-discovery.md): preliminary public-source candidate leads, limitations and screening order.
 - [Fieldwork register](fieldwork-register.yaml): machine-readable tracking of recruitment and case readiness.
 - [Register schema](../../../schemas/research-fieldwork-register.schema.json): validation contract.
 
