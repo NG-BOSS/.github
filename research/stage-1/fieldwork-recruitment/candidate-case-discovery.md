@@ -70,7 +70,7 @@ Sagacity describes a large, anonymised telecommunications provider that could no
 | CAND-001 UST cloud service broker | PCR-001 | Moderate | Low | Screen access and enterprise accountability fit |
 | CAND-002 PCCW Console Connect | PCR-001 | Moderate | Low | Screen customer and multi-provider boundary |
 | CAND-003 TELUS MNO switch | PCR-002 | Strong event fit | Low | Priority access enquiry; anonymised |
-| CAND-004 Virgin Media O2 migration | PCR-002 | Partial / comparator | Moderate public identifiability | Comparator unless independent-provider substitution is established |
+| CAND-004 Virgin Media O2 migration | PCR-002 | Potentially strong event fit | Moderate public identifiability | Conditional candidate; confirm incumbent independence and contract exit |
 | CAND-005 Sagacity wholesale CDR reconciliation | PCR-003 | Strong event fit | Low | Priority access enquiry; anonymised |
 
 These are qualitative discovery judgements, not completed rubric scores. Do not assign selection scores until direct screening establishes participant independence, evidence access, consent feasibility and event boundaries. Public identifiability does not equal participant availability.
