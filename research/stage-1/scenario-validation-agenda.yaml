@@ -1,0 +1,40 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+status: proposed_validation_agenda
+priority_order:
+  - scenario_ref: NGBOSS-SCN-002
+    priority: critical
+    research_focus: "Enterprise outcome accountability across a prime provider and independent network, cloud, edge or security suppliers."
+    target_evidence: ["enterprise service contract and schedules", "provider responsibility matrix", "service onboarding and fulfilment journey", "customer and provider interviews"]
+    counter_evidence_to_seek: ["enterprise directly coordinates providers", "prime provider declines end-to-end accountability", "integration cost outweighs outcome value"]
+  - scenario_ref: NGBOSS-SCN-006
+    priority: critical
+    research_focus: "Incident command, evidence sharing, diagnosis and recovery across provider boundaries."
+    target_evidence: ["major incident timeline", "cross-provider escalation records", "service impact measures", "root-cause and recovery review"]
+    counter_evidence_to_seek: ["provider boundaries are not the main cause of delay", "customer lacks a single service view by choice", "shared telemetry is restricted or ineffective"]
+  - scenario_ref: NGBOSS-SCN-007
+    priority: critical
+    research_focus: "Provider substitution, portability and preservation or renegotiation of accountability."
+    target_evidence: ["migration or exit case", "contractual exit and transition clauses", "service continuity measurements", "data and configuration portability evidence"]
+    counter_evidence_to_seek: ["substitution is technically possible but commercially blocked", "switching costs are dominated by customer integration", "substitution changes service quality or liability materially"]
+  - scenario_ref: NGBOSS-SCN-003
+    priority: high
+    research_focus: "Scarce resource allocation where capacity, energy, cost and contractual priorities conflict."
+    target_evidence: ["capacity incident", "allocation policy", "priority override and approval records", "cost and customer impact"]
+    counter_evidence_to_seek: ["capacity is rarely shared across providers", "allocation remains manual for valid safety or commercial reasons", "optimisation creates unacceptable fairness or assurance effects"]
+  - scenario_ref: NGBOSS-SCN-004
+    priority: high
+    research_focus: "Terrestrial and satellite service eligibility, transition, charging, assurance and customer support."
+    target_evidence: ["commercial service terms", "device and geographic eligibility", "transition measurements", "incident and customer-care cases"]
+    counter_evidence_to_seek: ["service is a separate fallback rather than continuity", "coverage uplift does not produce meaningful application continuity", "regulatory or device constraints dominate"]
+  - scenario_ref: NGBOSS-SCN-005
+    priority: high
+    research_focus: "Delegated agent authority for capability discovery, invocation, usage and commercial accountability."
+    target_evidence: ["agent identity and delegation design", "API entitlement and usage records", "security review", "approval and revocation tests"]
+    counter_evidence_to_seek: ["agents remain recommendation-only", "human approval remains necessary for every invocation", "commercial controls cannot be expressed at runtime"]
+  - scenario_ref: NGBOSS-SCN-008
+    priority: high
+    research_focus: "Failure, containment, rollback, audit and recourse for agentic operational actions."
+    target_evidence: ["incident or near-miss report", "action and approval logs", "rollback and recovery evidence", "post-incident review"]
+    counter_evidence_to_seek: ["failure modes are contained by deterministic controls", "agents do not hold execution authority", "automation failure is not the principal operational risk"]

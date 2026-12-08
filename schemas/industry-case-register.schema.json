@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NG-BOSS/.github/schemas/industry-case-register.schema.json",
+  "title": "NG-BOSS Stage 1 Industry Case Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "programme_id",
+    "status",
+    "cases",
+    "scenario_assessments"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme_id": {
+      "const": "NGBOSS"
+    },
+    "status": {
+      "enum": [
+        "preliminary_case_inventory",
+        "under_research",
+        "reviewed"
+      ]
+    },
+    "research_cutoff": {
+      "type": "string",
+      "format": "date"
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "organisations",
+          "geography",
+          "scenario_refs",
+          "source_refs",
+          "maturity",
+          "claims",
+          "limitations",
+          "missing_perspectives",
+          "research_questions",
+          "initial_assessment",
+          "confidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^CASE-[0-9]{3,}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "organisations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "geography": {
+            "type": "string"
+          },
+          "scenario_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "maturity": {
+            "enum": [
+              "aspiration",
+              "planned",
+              "piloted",
+              "deployed",
+              "measured",
+              "repeatable"
+            ]
+          },
+          "claims": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "missing_perspectives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "research_questions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "initial_assessment": {
+            "enum": [
+              "supports",
+              "partially_supports",
+              "qualifies",
+              "challenges",
+              "not_tested"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      }
+    },
+    "scenario_assessments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scenario_ref",
+          "judgement",
+          "rationale",
+          "key_gap"
+        ],
+        "properties": {
+          "scenario_ref": {
+            "type": "string"
+          },
+          "judgement": {
+            "enum": [
+              "supports",
+              "partially_supports",
+              "qualifies",
+              "challenges",
+              "not_tested"
+            ]
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "key_gap": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

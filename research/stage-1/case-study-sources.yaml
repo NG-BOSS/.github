@@ -1,0 +1,68 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+sources:
+  - id: CASE-SRC-001
+    title: "From Ambition to Execution: How Open Gateway Is Scaling the Global API Economy"
+    publisher: "GSMA"
+    publication_date: "2026-03-04"
+    url: "https://www.gsma.com/newsroom/article/from-ambition-to-execution-how-open-gateway-is-scaling-the-global-api-economy/"
+    source_perspective: "Industry association account of network API framework adoption and commercial activity"
+    source_type: "industry_association_case_synthesis"
+    limitations: ["GSMA is the initiative convener; deployment counts require independent corroboration.", "API launches do not establish sustained usage, revenue or uniform operational integration."]
+  - id: CASE-SRC-002
+    title: "GSMA Open Gateway Case Studies"
+    publisher: "GSMA"
+    publication_date: "accessed 2026-12-08"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-open-gateway-case-studies/"
+    source_perspective: "Curated portfolio of network API use cases across sectors"
+    source_type: "industry_association_case_catalogue"
+    limitations: ["Curated case portfolio; selection bias is likely.", "Individual case pages require examination for customer, usage and outcome evidence."]
+  - id: CASE-SRC-003
+    title: "Virgin Media O2 switches on direct-to-device satellite connectivity with O2 Satellite"
+    publisher: "Virgin Media O2"
+    publication_date: "2026-02-26"
+    url: "https://news.virginmediao2.co.uk/virgin-media-o2-becomes-the-first-uk-mobile-network-to-switch-on-direct-to-device-satellite-connectivity-with-the-launch-of-o2-satellite/"
+    source_perspective: "Operator announcement of a commercial UK satellite-to-mobile offer"
+    source_type: "operator_deployment_announcement"
+    limitations: ["Operator announcement; independent coverage, quality and customer outcome measurements are not supplied.", "Initial device, application and service constraints preclude claims of universal continuity."]
+  - id: CASE-SRC-004
+    title: "New agents for the Autonomous Network Operations framework"
+    publisher: "Google Cloud"
+    publication_date: "2026-03-04"
+    url: "https://cloud.google.com/blog/topics/telecommunications/new-agents-for-the-autonomous-network-operations-framework"
+    source_perspective: "Technology provider account of agentic network operations and One NZ deployment"
+    source_type: "vendor_deployment_announcement"
+    limitations: ["Vendor-authored account; obtain operator-side evidence and metrics.", "Clarify automated actions, approval controls and fallback arrangements."]
+  - id: CASE-SRC-005
+    title: "End-to-End Automation of Networks Operations"
+    publisher: "GSMA Foundry"
+    publication_date: "2025-01"
+    url: "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2025/01/End-to-End-Automation-of-Networks-Operations.pdf"
+    source_perspective: "Industry association case study of ZTE and China Mobile multi-agent network operations"
+    source_type: "industry_association_case_study"
+    limitations: ["Vendor-associated case study; independently verify benefits and deployment scope.", "Major-event network optimisation does not establish commercial or multi-provider accountability."]
+  - id: CASE-SRC-006
+    title: "Turning fragmented network evidence into faster, explainable recovery"
+    publisher: "TM Forum"
+    publication_date: "2026-11"
+    url: "https://inform.tmforum.org/research-and-analysis/proofs-of-concepts/turning-fragmented-network-evidence-into-faster-explainable-recovery"
+    source_perspective: "Industry consortium proof-of-concept account involving Singtel Mobile Core"
+    source_type: "proof_of_concept_and_controlled_production_report"
+    limitations: ["Controlled-production scope is narrow, not broad autonomous operations.", "Wider sample size, causal attribution and sustained performance require validation."]
+  - id: CASE-SRC-007
+    title: "GSMA Open Gateway initiative expands to include IBM to accelerate enterprise adoption of network APIs"
+    publisher: "GSMA"
+    publication_date: "2026-08-18"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/ibm-consulting-gsma-open-gateway-enterprise-network-api-adoption/"
+    source_perspective: "Industry association announcement of enterprise integration and managed-services channel participation"
+    source_type: "ecosystem_partnership_announcement"
+    limitations: ["Announcement of intended support, not measured adoption or commercial outcomes.", "Requires customer evidence of procurement, integration and recurring usage."]
+  - id: CASE-SRC-008
+    title: "OQ Technology and Telefónica Germany launch direct-to-device satellite demonstration"
+    publisher: "GSMA"
+    publication_date: "2026-06-26"
+    url: "https://www.gsma.com/get-involved/gsma-membership/cn/gsma_resources/oq-technology-telefonica-germany-satellite-demonstration/"
+    source_perspective: "Industry association report of a planned live NTN demonstration"
+    source_type: "demonstration_announcement"
+    limitations: ["Planned demonstration is not evidence of commercial availability or repeatable continuity.", "Results, device support and operational integration require follow-up."]

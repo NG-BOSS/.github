@@ -51,22 +51,26 @@ for example_name, schema_name in schema_examples.items():
             location = ".".join(str(part) for part in error.absolute_path) or "<root>"
             errors.append(f"{example_name}:{location}: {error.message}")
 
-catalog_path = ROOT / "research" / "stage-1" / "operating-scenarios.yaml"
-catalog_schema = schemas.get("operating-scenario-catalog.schema.json")
-if not catalog_path.exists() or catalog_schema is None:
-    errors.append("Missing operating scenario catalogue or its schema.")
-else:
-    catalog = load_yaml(catalog_path)
-    if catalog is not None:
-        for error in Draft202012Validator(catalog_schema).iter_errors(catalog):
+for relative_path, schema_name in [
+    ("research/stage-1/operating-scenarios.yaml", "operating-scenario-catalog.schema.json"),
+    ("research/stage-1/industry-case-register.yaml", "industry-case-register.schema.json"),
+]:
+    data_path = ROOT / relative_path
+    schema = schemas.get(schema_name)
+    if not data_path.exists() or schema is None:
+        errors.append(f"Missing {relative_path} or schema {schema_name}.")
+        continue
+    instance = load_yaml(data_path)
+    if instance is not None:
+        for error in Draft202012Validator(schema).iter_errors(instance):
             location = ".".join(str(part) for part in error.absolute_path) or "<root>"
-            errors.append(f"{catalog_path.relative_to(ROOT)}:{location}: {error.message}")
+            errors.append(f"{relative_path}:{location}: {error.message}")
 
 if errors:
-    print("\n".join(errors))
+    print("\\n".join(errors))
     sys.exit(1)
 
 print(
     f"Validated {len(yaml_files)} YAML files, {len(schemas)} JSON Schemas, "
-    f"{len(schema_examples)} examples and the Stage 1 operating scenario catalogue."
+    f"{len(schema_examples)} examples, the Stage 1 scenario catalogue and industry case register."
 )
