@@ -1,0 +1,9 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+derivation_chain: [change_driver, evidence, stakeholder_ambition, research_question, scenario, actor_and_context, outcome, capability_and_responsibility, requirement, specification, verification]
+rules:
+  - Traceability may be many-to-many.
+  - Record unresolved links as open questions; do not fabricate upstream evidence.
+  - Requirements without sufficient evidence may remain proposed or under research.
+  - Cross-domain requirements must identify participating domains and shared responsibilities.
+  - Preserve superseded records and their replacement links.
