@@ -1,0 +1,26 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: initial_research_prompts
+note: These are investigation prompts, not validated stakeholder findings.
+stakeholder_groups:
+  - id: SH-CONSUMER
+    name: Consumers and individuals
+    ambitions_to_investigate: [simple_service_discovery, transparent_commitments, consistent_experience, control_and_privacy]
+  - id: SH-ENTERPRISE
+    name: Enterprise customers
+    ambitions_to_investigate: [business_outcome_alignment, multi_site_and_multi_network_services, service_visibility, adaptable_commitments]
+  - id: SH-OPERATOR
+    name: Telecommunications operators
+    ambitions_to_investigate: [service_innovation, operational_efficiency, ecosystem_participation, resilience, monetisation]
+  - id: SH-PROVIDER
+    name: Infrastructure and capability providers
+    ambitions_to_investigate: [capability_exposure, resource_utilisation, partner_interoperability, commercial_assurance]
+  - id: SH-PARTNER
+    name: Service partners and aggregators
+    ambitions_to_investigate: [partner_onboarding, service_composition, commercial_transparency, shared_assurance]
+  - id: SH-WORKFORCE
+    name: Business and operational workforce
+    ambitions_to_investigate: [contextual_workspaces, decision_support, safe_automation, clear_accountability]
+  - id: SH-AGENT
+    name: AI agents and agent operators
+    ambitions_to_investigate: [machine_readable_context, bounded_authority, reliable_interaction, traceable_execution]
