@@ -17,6 +17,7 @@
 - [Primary case interview guides](primary-case-interview-guides.md): role-specific modules for PCR-001 to PCR-003.
 - [Candidate case discovery](candidate-case-discovery.md): initial public-source candidate leads, limitations and screening order.
 - [Alternative case discovery](alternative-case-discovery.md): additional identifiable enterprise, provider-substitution and wholesale-dispute leads, including documentary source limitations.
+- [Documentary case reconstruction](../primary-case-reconstruction/documentary-case-reconstruction.md): source-qualified chronologies for SGN-Arqiva, EE-Virgin Mobile-Vodafone and T-Mobile-Lycamobile.
 - [Fieldwork register](fieldwork-register.yaml): machine-readable tracking of candidate recruitment and case readiness.
 - [Fieldwork register schema](../../../schemas/research-fieldwork-register.schema.json) and [access register schema](../../../schemas/research-case-access-register.schema.json): validation contracts.
 

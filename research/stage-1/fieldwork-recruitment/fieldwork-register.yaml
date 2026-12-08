@@ -118,28 +118,29 @@ candidate_cases:
   - candidate_id: CAND-006
     target_case_id: PCR-001
     scenario_ref: NGBOSS-SCN-002
-    description: "SGN and Arqiva managed operational-technology connectivity combining cellular and satellite communications across a distributed gas-network estate."
+    description: "SGN and Arqiva managed operational-technology connectivity across 383 sites, coordinating multiple UK MNOs and satellite paths under a managed service."
     geography: "United Kingdom; England and Scotland"
-    event_period: "Initial five-year deployment announced 22 July 2024 across 230 sites; later Arqiva case material describes 383 sites. Scope and expansion chronology require confirmation."
-    participant_role_coverage: [enterprise_critical_infrastructure_owner, managed_connectivity_provider, underlying_cellular_provider, satellite_connectivity_provider, operational_technology_service_owner]
+    event_period: "SGN-Arqiva relationship began in 2011; VSAT satellite deployment expanded to LTE and BGAN; 2024 Managed Connectivity deployment described across 383 sites. Initial July 2024 announcement described 230 sites; scope chronology requires reconciliation."
+    participant_role_coverage: [enterprise_critical_infrastructure_owner, managed_connectivity_provider, underlying_mobile_network_operators, satellite_connectivity_provider, operational_technology_service_owner, service_assurance_and_governance]
     evidence_access_status: public_only
     consent_status: not_requested
     screening_status: not_contacted
     selection_scores: {}
     selection_decision: pending
-    selection_rationale: "Named enterprise customer and named managed-service provider, a bounded critical-infrastructure connectivity service and multiple access technologies provide a more identifiable alternative to anonymised broker cases. The underlying network providers and allocation of contractual accountability remain undisclosed."
+    selection_rationale: "Named enterprise customer and managed-service provider; detailed provider-authored evidence describes multi-MNO and satellite diversity, automatic rerouting, 24/7 operations, quarterly governance and contractual availability. This is a strong case for examining prime accountability over federated technical dependencies, subject to customer-side corroboration."
     public_source_refs:
       - "https://www.arqiva.com/news/arqiva-sgn"
       - "https://www.arqiva.com/resources/case-studies/utilities/building-resilience-in-an-era-of-compounding-threats"
       - "https://www.arqiva.com/solutions/detail/utilities/managed-connectivity"
-    public_evidence_summary: "Arqiva announced a five-year managed connectivity deployment for SGN across 230 sites in July 2024, using cellular and satellite communications in a closed end-to-end customer network. Later case material describes 383 sites, diverse primary and secondary paths, automatic rerouting and 24/7 managed support."
+    public_evidence_summary: "Arqiva's detailed account states SGN has worked with Arqiva since 2011, initially using VSAT and later LTE and BGAN. In 2024 Arqiva describes a 383-site Managed Connectivity service using multiple UK MNOs, UK-issued UK-only roaming SIMs, satellite and cellular diversity, automatic rerouting, 24/7 monitoring, quarterly reviews and a contractual 99.9% availability guarantee."
     screening_limitations:
-      - "Public sources are provider-authored and do not disclose underlying cellular or satellite network providers."
-      - "The 230-site initial announcement and later 383-site account have different scopes or dates; the expansion chronology must be verified."
-      - "A single prime managed-service contract may centralise accountability rather than expose a genuinely multi-provider customer contract."
-      - "Public availability and resilience claims are not independently measured in the published account."
-    risks_and_gaps: ["Need SGN service-owner and operational-control perspectives alongside Arqiva.", "Identify underlying network providers and responsibility boundaries without assuming that technology diversity equals provider plurality.", "Seek a bounded outage, rerouting, service change or assurance event and supporting evidence."]
-    next_action: "Screen whether SGN and Arqiva can provide permissioned access to a bounded operational event and establish the actual provider/contract boundary."
+      - "All detailed service and performance claims are provider-authored; SGN-side corroboration is absent."
+      - "The individual MNOs and satellite providers are not named."
+      - "The 230-site initial announcement and later 383-site account require scope/date reconciliation."
+      - "The 99.9% figure is a contractual guarantee described by Arqiva, not independently verified achieved availability."
+      - "The public account does not establish a specific outage, rerouting event or service-level dispute."
+    risks_and_gaps: ["Establish the contractual chain and distinguish Arqiva's prime accountability from underlying MNO and satellite responsibilities.", "Obtain SGN and Arqiva perspectives on one bounded resilience, service-change or incident event.", "Seek sanitised availability, incident, escalation and quarterly service-review evidence."]
+    next_action: "Prioritise a permissioned SGN-side account and identify a bounded event; test whether Arqiva can explain the multi-MNO/satellite operating and assurance model."
   - candidate_id: CAND-007
     target_case_id: PCR-002
     scenario_ref: NGBOSS-SCN-007
@@ -188,8 +189,36 @@ candidate_cases:
       - "The ITU recommendation is process guidance, not evidence that a specific bilateral case followed that process."
     risks_and_gaps: ["Need identify a more recent and independently accessible bilateral dispute.", "Need both parties, one bounded invoice period, source usage records, rating/charging rules, invoice versions and resolution outcome.", "Retain this as historical counter-evidence and a question generator unless direct access becomes feasible."]
     next_action: "Use as a historical comparator; seek a current bilateral wholesale dispute with both parties independently accessible."
+  - candidate_id: CAND-009
+    target_case_id: PCR-003
+    scenario_ref: NGBOSS-SCN-008
+    description: "T-Mobile USA and Lycamobile USA wholesale mobile-services usage-data and invoice dispute involving misallocated IMSIs, missing usage records, CDR accuracy, disputed invoices and a negotiated settlement."
+    geography: "United States; Washington State court proceedings; parties headquartered in Washington and New Jersey"
+    event_period: "Underlying IMSI allocation issue began around 1 July 2021; dispute escalated in July-November 2022; settlement notice 11 September 2024; dismissal with prejudice 19 September 2024."
+    participant_role_coverage: [mobile_network_operator_wholesale_provider, mobile_virtual_network_operator, wholesale_billing_owner, usage_mediation_provider, finance_and_revenue_assurance, commercial_dispute_owner, legal_and_contract_management]
+    evidence_access_status: public_only
+    consent_status: not_requested
+    screening_status: not_contacted
+    selection_scores: {}
+    selection_decision: pending
+    selection_rationale: "Public court-filed complaint and answer/counterclaim provide opposing party accounts of a named wholesale relationship, granular CDR exchange, subscriber-identity allocation error, invoice calculation, dispute notices, payment withholding and settlement. The dispute is unusually well suited to documentary reconstruction, but pleadings are allegations and the settlement was not a merits judgment."
+    public_source_refs:
+      - "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt47a6555fe800fff8/6626a1f8aabe2603ae62f24e/13.pdf"
+      - "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt88bca82c7fe88dfa/6626a22625f1eb17ad377729/30.pdf"
+      - "https://www.govinfo.gov/content/pkg/GPO-FCC-Rcd-V39No5/pdf/GPO-FCC-Rcd-V39No5.pdf"
+      - "https://trellis.law/case/53033/22-2-20756-6-sea/t-mobile-usa-inc-vs-lycamobile-usa-inc"
+    public_evidence_summary: "T-Mobile's 16 December 2022 complaint alleges that an IMSI allocation error caused some Lycamobile subscribers' data usage not to be captured in T-Mobile's billing records, resulting in underreported wholesale charges. Lycamobile's answer and counterclaim alleges that it identified CDR inaccuracies in July 2022, that T-Mobile acknowledged missing data, and that inaccurate usage information affected its wholesale commercial arrangements. Both pleadings describe CDR reporting, invoice disputes, payment and contract mechanisms. A public docket aggregator records a settlement notice on 11 September 2024 and dismissal with prejudice on 19 September 2024."
+    screening_limitations:
+      - "The complaint and answer/counterclaim contain opposing party allegations, not judicial findings on the underlying billing facts."
+      - "The settlement notice and dismissal do not disclose settlement terms, admissions, adjustments or the final financial reconciliation."
+      - "The third-party billing service provider is not named in the pleadings reviewed."
+      - "Public pleadings describe records and positions but do not provide the underlying CDR extracts, mediation logs, invoice line items or reconciliation workpapers."
+      - "The docket chronology is currently sourced from a commercial docket aggregator and should be corroborated against official court records if those records can be accessed."
+    risks_and_gaps: ["Need distinguish T-Mobile's complaint allegations from Lycamobile's counterclaim allegations and from any court orders.", "Need determine whether the settlement and dismissal can be corroborated through official court records and whether any non-confidential settlement chronology is available.", "Need identify whether either party or the third-party billing provider can discuss the event with permission.", "Need obtain a bounded, sanitised evidence chain from IMSI allocation through CDR generation, mediation, invoice, dispute and settlement."]
+    next_action: "Prioritise documentary reconstruction from both pleadings and the settlement/dismissal docket entries; screen whether both parties or their former operational/finance owners can provide permissioned, non-confidential corroboration."
 follow_up_actions:
   - {action_id: FW-001, description: "Build candidate organisation and role-profile longlist across sampling dimensions.", owner_role: Research lead, status: open}
   - {action_id: FW-002, description: "Screen the five public candidate leads and apply the case-selection rubric only after participant and evidence feasibility are established.", owner_role: Research lead, status: open}
   - {action_id: FW-003, description: "Identify additional independently accessible cases, especially identifiable enterprise and multi-party provider events.", owner_role: Research lead, status: open}
   - {action_id: FW-004, description: "Agree consent, attribution, sanitisation and retention before substantive collection.", owner_role: Research lead, status: open}
+  - {action_id: FW-005, description: "Reconstruct CAND-009 from both parties' court pleadings and verify settlement/dismissal status against official records where possible.", owner_role: Research lead, status: open}

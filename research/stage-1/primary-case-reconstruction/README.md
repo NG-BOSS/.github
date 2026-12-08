@@ -8,6 +8,8 @@ These three records are **research plans and empty capture structures**, not evi
 | [PCR-002](primary-cases/PCR-002-provider-substitution.yaml) | SCN-007 | Provider migration, portability and continuity |
 | [PCR-003](primary-cases/PCR-003-usage-settlement-dispute.yaml) | SCN-008 | Usage measurement, charging and settlement dispute |
 
+See the [documentary case reconstruction](documentary-case-reconstruction.md) for public-source chronologies and evidence limitations. This desk research does not change the primary case records from planned status.
+
 Use the [reconstruction protocol](../primary-case-reconstruction-protocol.md) and [JSON Schema](../../../schemas/primary-case-reconstruction.schema.json) for all records.
 
 ## Research sequence

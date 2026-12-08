@@ -213,6 +213,28 @@ organisation_targets:
     consent_status: not_requested
     independence_note: "BT is named in the historical forum minutes; the counterparty is not independently identified and the source is dated."
     next_action: "Verify route and seek a current bilateral dispute alternative rather than assuming the historical case is accessible."
+  - target_id: ORG-TGT-020
+    target_name_or_description: "T-Mobile USA wholesale supply, billing assurance and dispute owners"
+    target_type: mobile_network_operator_and_wholesale_provider
+    candidate_refs: [CAND-009]
+    role_profiles: [wholesale_account_owner, billing_assurance_lead, mediation_service_owner, finance_dispute_owner, contract_manager]
+    access_route: "Official T-Mobile business or corporate contact route to be verified; seek a permissioned referral to former or current wholesale operations roles."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "T-Mobile is the plaintiff and author of the complaint; its account must be tested against Lycamobile's counterclaim and any independently available records."
+    next_action: "Verify a suitable corporate route and whether a non-confidential case-owner referral is possible."
+  - target_id: ORG-TGT-021
+    target_name_or_description: "Lycamobile USA wholesale, billing and finance owners"
+    target_type: mobile_virtual_network_operator_and_wholesale_customer
+    candidate_refs: [CAND-009]
+    role_profiles: [mvno_wholesale_owner, revenue_assurance_lead, billing_data_owner, finance_dispute_owner, contract_manager]
+    access_route: "Official Lycamobile USA corporate or business contact route to be verified; seek a permissioned referral to roles involved in the wholesale dispute."
+    access_status: route_to_verify
+    contact_status: not_contacted
+    consent_status: not_requested
+    independence_note: "Lycamobile is the defendant/counterclaimant and its public pleading contains its own allegations; its account must be distinguished from adjudicated facts and settlement terms."
+    next_action: "Verify a suitable corporate route and whether a non-confidential case-owner referral is possible."
 organisation_role_longlist:
   - group_id: RLG-001
     priority: critical
