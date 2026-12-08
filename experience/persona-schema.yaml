@@ -1,0 +1,5 @@
+schema_version: "0.1.0"
+persona:
+  required_fields: [id, name, actor_type, context, goals]
+  recommended_fields: [organisation_context, responsibilities, jobs_to_be_done, pain_points, desired_outcomes, constraints, evidence_refs, assumptions]
+  lifecycle: [proposed, under_research, reviewed, accepted, superseded]
