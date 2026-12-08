@@ -34,6 +34,8 @@ schema_examples = {
     "scenario.example.yaml": "scenario.schema.json",
     "capability.example.yaml": "capability.schema.json",
     "requirement.example.yaml": "requirement.schema.json",
+    "persona.example.yaml": "persona.schema.json",
+    "job-to-be-done.example.yaml": "job-to-be-done.schema.json",
 }
 for example_name, schema_name in schema_examples.items():
     example_path = ROOT / "examples" / example_name
