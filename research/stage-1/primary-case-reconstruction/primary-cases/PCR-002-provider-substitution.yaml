@@ -1,0 +1,56 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+case_id: PCR-002
+title: "Provider substitution, migration and service accountability"
+status: planned
+scenario_refs: [NGBOSS-SCN-007]
+research_objectives:
+  - "Reconstruct an actual provider migration, replacement, exit or failed substitution."
+  - "Identify technical, contractual, commercial and operational switching constraints."
+  - "Determine how continuity, data/configuration portability, service levels and liability were handled."
+  - "Identify stranded dependencies, transition workarounds and residual customer obligations."
+target_participant_profiles:
+  - "Enterprise service owner or migration sponsor"
+  - "Customer procurement, legal or vendor-management lead"
+  - "Incumbent provider transition/exit owner"
+  - "Incoming provider or service integrator"
+  - "Operations team responsible for cutover and acceptance"
+event_scope:
+  event_type: "A completed, ongoing, abandoned or materially delayed provider migration or substitution."
+  geography: "To be established"
+  period: "To be established; prefer a recent event with retrievable records"
+  in_scope:
+    - "Decision to switch through transition, cutover and post-migration acceptance"
+    - "Exit clauses, portability, dependencies, service continuity and liability"
+    - "One failed, delayed or contested transition step if available"
+  out_of_scope:
+    - "Hypothetical portability capability without an actual migration"
+    - "Generic cloud portability claims without a bounded service context"
+actors: []
+timeline: []
+decisions: []
+handoffs: []
+evidence_artifacts: []
+outcome_measures: []
+exceptions_and_failures: []
+contradictions: []
+consent_and_attribution:
+  consent_status: not_requested
+  permitted_use: "To be agreed before collection"
+  attribution_basis: "To be agreed before collection"
+  retention_or_handling_constraints: []
+triangulation: []
+findings: []
+open_questions:
+  - "Which specific event can be reconstructed with more than one independent participant?"
+  - "Which contemporaneous, sanitised artefacts can corroborate the account?"
+  - "What counter-evidence would challenge the initial scenario assumption?"
+follow_ups:
+  - action: "Identify and recruit a case owner and independent counterpart participants"
+    owner_role: "Research lead"
+    due_or_trigger: "Before evidence collection"
+    status: open
+  - action: "Agree consent, attribution and artefact-handling conditions"
+    owner_role: "Research lead"
+    due_or_trigger: "Before interview or document receipt"
+    status: open
