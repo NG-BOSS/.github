@@ -1,0 +1,37 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+sampling_method: purposive_maximum_variation
+representativeness_claim: none
+sampling_dimensions:
+  - dimension: market_position
+    coverage: [enterprise_customer, prime_service_provider, underlying_provider, infrastructure_owner, intermediary_or_aggregator, systems_integrator]
+  - dimension: provider_type
+    coverage: [fixed_network_operator, mobile_network_operator, satellite_operator, neutral_host_or_shared_infrastructure, cloud_or_edge_provider, security_or_digital_service_provider, api_platform_or_aggregator, metering_mediation_or_billing_provider]
+  - dimension: enterprise_context
+    coverage: [large_enterprise, mid_market, digitally_intensive_sector, operationally_critical_sector, multi_geography_operation]
+  - dimension: functional_role
+    coverage: [business_sponsor_or_service_owner, procurement_vendor_management_or_legal, commercial_product_or_account_owner, service_delivery_or_assurance, network_infrastructure_or_cloud_operations, customer_support_or_incident_management, finance_billing_revenue_assurance_or_settlement, architecture_integration_or_developer]
+  - dimension: operating_model
+    coverage: [vertically_integrated, multi_provider_prime_and_subcontractor, federated_or_marketplace, wholesale_or_capacity_exchange, platform_or_api_mediated]
+  - dimension: geography
+    coverage: [record_country_or_market_for_each_case, seek_multiple_jurisdictions_where_feasible, assess_regulatory_context_individually]
+case_coverage:
+  PCR-001:
+    scenario_ref: NGBOSS-SCN-002
+    priority_roles: [enterprise_service_owner, enterprise_procurement_or_vendor_management, prime_provider_commercial_or_service_owner, underlying_provider, service_operations_or_customer_support]
+    minimum_perspective_goal: two materially different roles, preferably from two organisations
+  PCR-002:
+    scenario_ref: NGBOSS-SCN-007
+    priority_roles: [enterprise_service_owner, incumbent_provider, incoming_provider_or_transition_integrator, procurement_or_legal, cutover_or_service_operations]
+    minimum_perspective_goal: customer plus incumbent and incoming provider perspectives where obtainable
+  PCR-003:
+    scenario_ref: NGBOSS-SCN-008
+    priority_roles: [billed_customer_or_wholesale_buyer, provider_billing_or_revenue_assurance, metering_mediation_or_api_platform, aggregator_or_intermediary, commercial_owner_or_dispute_resolver]
+    minimum_perspective_goal: at least two transaction parties and dispute-resolution role where obtainable
+sampling_controls:
+  - "Record dimensions covered and gaps."
+  - "Do not treat categories as quotas or evidence of representativeness."
+  - "Avoid dependence on one organisation, provider group, geography or executive perspective."
+  - "Prefer direct operational participants for chronology and decision reconstruction."
+  - "Record referral relationships and potential conflicts of interest."
+  - "Retain aggregate counts of declined or inaccessible cases without unnecessary personal data."
