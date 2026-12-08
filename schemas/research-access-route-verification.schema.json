@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ng-boss.github.io/schemas/research-access-route-verification.schema.json",
+  "title": "NG-BOSS Stage 1 public access route verification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "programme_id",
+    "updated_at",
+    "verification_scope",
+    "route_records"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme_id": {
+      "const": "NGBOSS"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "verification_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "route_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "route_id",
+          "target_id",
+          "organisation",
+          "route_type",
+          "route_url",
+          "route_status",
+          "route_purpose",
+          "research_suitability",
+          "case_evidence_url",
+          "evidence_observation",
+          "limitations",
+          "next_step"
+        ],
+        "properties": {
+          "route_id": {
+            "type": "string",
+            "pattern": "^ROUTE-[0-9]{3,}$"
+          },
+          "target_id": {
+            "type": "string",
+            "pattern": "^ORG-TGT-[0-9]{3,}$"
+          },
+          "organisation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route_url": {
+            "type": "string"
+          },
+          "route_status": {
+            "enum": [
+              "public_route_verified",
+              "no_direct_route_identified",
+              "route_not_found",
+              "route_unavailable"
+            ]
+          },
+          "route_purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "research_suitability": {
+            "enum": [
+              "untested",
+              "limited",
+              "moderate",
+              "not_assessable"
+            ]
+          },
+          "case_evidence_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "evidence_observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "next_step": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

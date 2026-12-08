@@ -34,7 +34,7 @@ Each record distinguishes evidence, interpretation, hypothesis and implication. 
 | [Primary case reconstruction protocol](primary-case-reconstruction-protocol.md) | Method for reconstructing real operating events, decisions and evidence |
 | [Primary case workbench](primary-case-reconstruction/README.md) | Three planned case records for enterprise accountability, provider substitution and usage disputes |
 | [Primary case schema](../../schemas/primary-case-reconstruction.schema.json) | Machine validation of primary case records |
-| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Recruitment, case access, role coverage and fieldwork controls |
+| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Recruitment, case access, role coverage, verified public routes and candidate screening |
 | [Industry case schema](../../schemas/industry-case-register.schema.json) | Machine validation of the case register |
 | [Operating scenario schema](../../schemas/operating-scenario-catalog.schema.json) | Machine validation of scenario catalogue |
 

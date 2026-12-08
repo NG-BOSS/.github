@@ -1,0 +1,125 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+updated_at: "2026-12-08"
+verification_scope: "Publicly accessible organisational contact routes and public case evidence only. No outreach, referral request, access permission or participant consent has occurred."
+route_records:
+  - route_id: ROUTE-001
+    target_id: ORG-TGT-001
+    organisation: "UST"
+    route_type: "Official corporate contact page"
+    route_url: "https://www.ust.com/en/contact-us."
+    route_status: public_route_verified
+    route_purpose: "General questions, partnerships and press enquiries"
+    research_suitability: untested
+    case_evidence_url: "https://www.ust.com/en/insights/ust-helped-global-telco-resolve-integration-issues-with-csb-improved-on-time-billing-by-thirty-percent"
+    evidence_observation: "UST publishes the case and provides a general corporate enquiry route. The route does not identify a case owner or promise research referrals."
+    limitations: ["Client and participating local operators/ISVs remain unnamed.", "A UST response would be a publisher/delivery-partner perspective, not independent corroboration."]
+    next_step: "If outreach is separately authorised, ask whether UST can forward a research enquiry to a case owner or request permission from the client before any referral."
+  - route_id: ROUTE-002
+    target_id: ORG-TGT-002
+    organisation: "Unnamed global telecommunications group in the UST case"
+    route_type: "No direct public route identified"
+    route_url: ""
+    route_status: no_direct_route_identified
+    route_purpose: "Permission-based referral only"
+    research_suitability: not_assessable
+    case_evidence_url: "https://www.ust.com/en/insights/ust-helped-global-telco-resolve-integration-issues-with-csb-improved-on-time-billing-by-thirty-percent"
+    evidence_observation: "The public case does not name the client. No client identity or direct access route is inferred."
+    limitations: ["Identity is undisclosed.", "Any approach must be permission-based through the publisher or another legitimate referral."]
+    next_step: "Seek a permission-based referral through UST only if authorised; otherwise identify an alternative enterprise case."
+  - route_id: ROUTE-003
+    target_id: ORG-TGT-003
+    organisation: "PCCW Global / Console Connect"
+    route_type: "Official PCCW Global general enquiry route"
+    route_url: "https://www.pccw.com/contact/index.page?locale=en"
+    route_status: public_route_verified
+    route_purpose: "PCCW Global general enquiry is listed on the official PCCW contact page; a regional PCCW Global contact is also published in its current product datasheet."
+    research_suitability: untested
+    case_evidence_url: "https://cloud.google.com/customers/pccw-global"
+    evidence_observation: "PCCW publishes a general enquiry route and the Google Cloud story identifies PCCW Global's Console Connect operations."
+    limitations: ["A general enquiry route is not a research or case-owner channel.", "The case does not establish the enterprise customer's multi-provider accountability."]
+    next_step: "If outreach is authorised, request referral to a Console Connect service operations/commercial owner and ask whether a bounded customer event can be discussed."
+  - route_id: ROUTE-004
+    target_id: ORG-TGT-004
+    organisation: "Google Cloud"
+    route_type: "Official Google Cloud sales contact route"
+    route_url: "https://cloud.google.com/contact"
+    route_status: public_route_verified
+    route_purpose: "Sales specialist and business enquiry route"
+    research_suitability: limited
+    case_evidence_url: "https://cloud.google.com/customers/pccw-global"
+    evidence_observation: "Google Cloud provides a public sales contact route and published the PCCW Global customer story."
+    limitations: ["The sales route is not a research participation channel.", "Google Cloud is the case publisher and platform provider; it cannot substitute for the enterprise customer's account."]
+    next_step: "Prefer PCCW Global as the operational case route. Use Google Cloud only for a permission-based referral if appropriate."
+  - route_id: ROUTE-005
+    target_id: ORG-TGT-005
+    organisation: "Unnamed customer and MNO parties in the TELUS Digital migration case"
+    route_type: "No direct public route identified"
+    route_url: ""
+    route_status: no_direct_route_identified
+    route_purpose: "Permission-based referral only"
+    research_suitability: not_assessable
+    case_evidence_url: "https://www.telusdigital.com/insights/enterprise-it/resource/telecom-network-migration"
+    evidence_observation: "The customer and mobile network operators are anonymised in the public case."
+    limitations: ["No identities may be inferred from the public narrative.", "TELUS Digital cannot independently validate the other parties' perspectives."]
+    next_step: "Request a permission-based referral through TELUS Digital only if authorised; otherwise use an identifiable alternative."
+  - route_id: ROUTE-006
+    target_id: ORG-TGT-006
+    organisation: "TELUS Digital"
+    route_type: "Official corporate contact page"
+    route_url: "https://www.telusdigital.com/contact"
+    route_status: public_route_verified
+    route_purpose: "General enquiry with selectable topics, including sales and media inquiries"
+    research_suitability: limited
+    case_evidence_url: "https://www.telusdigital.com/insights/enterprise-it/resource/telecom-network-migration"
+    evidence_observation: "TELUS Digital provides an official contact form and publishes the anonymised migration case."
+    limitations: ["No dedicated research contact is identified.", "A general sales/media route does not establish access to the anonymised customer or MNOs."]
+    next_step: "If authorised, request referral to the case owner and ask whether the customer can be approached with explicit permission."
+  - route_id: ROUTE-007
+    target_id: ORG-TGT-007
+    organisation: "Virgin Media O2 Business"
+    route_type: "Official business contact page"
+    route_url: "https://www.virginmediao2business.co.uk/contact-us/"
+    route_status: public_route_verified
+    route_purpose: "Business sales and existing-customer account/support routes"
+    research_suitability: limited
+    case_evidence_url: "https://www.virginmediao2business.co.uk/insights/case-studies/workforce-migration/"
+    evidence_observation: "The case is publicly identified and the business contact page directs existing customers to their account manager."
+    limitations: ["The published contact route is commercial/support oriented, not a research route.", "The prior provider is not named in the case story."]
+    next_step: "If authorised, request a referral to the delivery owner or relevant service/procurement role; screen whether the event was an independent provider substitution."
+  - route_id: ROUTE-008
+    target_id: ORG-TGT-008
+    organisation: "Unnamed wholesale telecommunications provider in the Sagacity case"
+    route_type: "No direct public route identified"
+    route_url: ""
+    route_status: no_direct_route_identified
+    route_purpose: "Permission-based referral only"
+    research_suitability: not_assessable
+    case_evidence_url: "https://25663279.fs1.hubspotusercontent-eu1.net/hubfs/25663279/Case%20Studies/Assurance%20and%20Reporting%20for%20Wholesale%20Billing%20and%20Charging%20V1-2.pdf"
+    evidence_observation: "The buyer and counterparty are anonymised in the public case."
+    limitations: ["Neither party can be identified from the public document.", "A Sagacity account cannot independently establish both parties' dispute positions."]
+    next_step: "Seek a permission-based referral through Sagacity only if authorised; otherwise find an identifiable bilateral wholesale dispute."
+  - route_id: ROUTE-009
+    target_id: ORG-TGT-009
+    organisation: "Unnamed wholesale counterparty in the Sagacity case"
+    route_type: "No direct public route identified"
+    route_url: ""
+    route_status: no_direct_route_identified
+    route_purpose: "Independent identity and permission-based referral required"
+    research_suitability: not_assessable
+    case_evidence_url: "https://25663279.fs1.hubspotusercontent-eu1.net/hubfs/25663279/Case%20Studies/Assurance%20and%20Reporting%20for%20Wholesale%20Billing%20and%20Charging%20V1-2.pdf"
+    evidence_observation: "The wholesale counterparty is not named."
+    limitations: ["Do not infer identity from indirect market clues.", "Bilateral participation may be infeasible."]
+    next_step: "Only pursue through a party-authorised referral; otherwise select an alternative dispute with identifiable parties."
+  - route_id: ROUTE-010
+    target_id: ORG-TGT-010
+    organisation: "Sagacity Solutions"
+    route_type: "Official corporate contact page"
+    route_url: "https://www.sagacitysolutions.co.uk/contact-us"
+    route_status: public_route_verified
+    route_purpose: "General enquiries, new business enquiries, partnerships; published enquiries email and telephone"
+    research_suitability: moderate
+    case_evidence_url: "https://25663279.fs1.hubspotusercontent-eu1.net/hubfs/25663279/Case%20Studies/Assurance%20and%20Reporting%20for%20Wholesale%20Billing%20and%20Charging%20V1-2.pdf"
+    evidence_observation: "Sagacity's official contact page explicitly lists enquiries for new enquiries, demos and partnerships, making it the clearest public route among the current candidate publishers for a referral request."
+    limitations: ["It remains a commercial enquiry route, not confirmed research access.", "Sagacity is the case-study author and solution provider, not an independent disputing party."]
+    next_step: "If outreach is authorised, request a permission-based referral to the buyer and ask whether an anonymised dispute can be discussed without disclosing client identity absent consent."
