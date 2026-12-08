@@ -1,0 +1,83 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+status: initial_vocabulary
+concepts:
+  - id: CON-ACTOR
+    term: Actor
+    definition: A person, organisation, role-bearing participant, AI agent or external system that participates in a relevant context.
+    group: participation
+  - id: CON-ROLE
+    term: Role
+    definition: A defined set of expected responsibilities or participation behaviours in a context.
+    group: participation
+  - id: CON-CAPABILITY
+    term: Capability
+    definition: An attributable potential of an actor or entity to achieve a defined effect in a stated context.
+    group: enterprise_and_operations
+  - id: CON-RESPONSIBILITY
+    term: Responsibility
+    definition: An obligation or accountability assigned to an actor for an outcome, activity or control.
+    group: enterprise_and_operations
+  - id: CON-OUTCOME
+    term: Outcome
+    definition: A result or effect sought or realised by an actor.
+    group: intent_and_value
+  - id: CON-GOAL
+    term: Goal
+    definition: A stated aim that guides action or evaluation.
+    group: intent_and_value
+  - id: CON-SERVICE
+    term: Service
+    definition: A managed offering that delivers one or more outcomes to a consumer or beneficiary under defined conditions.
+    group: service_and_delivery
+  - id: CON-PRODUCT
+    term: Product
+    definition: A managed commercial construct through which one or more offers or services are made available.
+    group: service_and_delivery
+  - id: CON-RESOURCE
+    term: Resource
+    definition: An entity or asset that can be allocated, used or managed to support an activity or outcome.
+    group: technology_and_infrastructure
+  - id: CON-REQUIREMENT
+    term: Requirement
+    definition: A documented, verifiable statement of a necessary capability, condition or constraint.
+    group: specification
+  - id: CON-EVIDENCE
+    term: Evidence
+    definition: Information that supports or challenges a claim, observation, hypothesis or decision.
+    group: research_and_assurance
+  - id: CON-POLICY
+    term: Policy
+    definition: A governing statement that constrains or guides decisions and actions.
+    group: control_and_governance
+  - id: CON-DECISION
+    term: Decision
+    definition: A selected course of action or determination made by an authorised actor or process.
+    group: control_and_governance
+relationship_types:
+  - id: REL-PERFORMS
+    name: performs
+  - id: REL-OWNS
+    name: owns
+  - id: REL-PROVIDES
+    name: provides
+  - id: REL-CONSUMES
+    name: consumes
+  - id: REL-ENABLES
+    name: enables
+  - id: REL-COMPOSES
+    name: composes
+  - id: REL-DEPENDS-ON
+    name: depends_on
+  - id: REL-GOVERNS
+    name: governs
+  - id: REL-FULFILS
+    name: fulfils
+  - id: REL-ASSURES
+    name: assures
+  - id: REL-MEASURES
+    name: measures
+  - id: REL-DELEGATES
+    name: delegates_to
+  - id: REL-ACCOUNTABLE
+    name: accountable_for
