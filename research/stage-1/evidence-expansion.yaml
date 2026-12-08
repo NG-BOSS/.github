@@ -1,0 +1,146 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-08"
+extends: research/stage-1/evidence-register.yaml
+evidence:
+  - id: EVD-011
+    title: "Enterprise customers expect telcos to take greater responsibility for business outcomes and ecosystem coordination"
+    source_refs: [SRC-011]
+    evidence_class: empirical_data
+    epistemic_status: sourced
+    observation: "Capgemini's 2026 B2B Pulse, based on 1,100 organisations across 13 countries and sectors plus more than 15 executive interviews, reports that 74% expect telcos to be accountable for business results, while 39% say their provider contributes to top-line growth. It also reports that 65% expect telcos to orchestrate ecosystems and 70% expect collaboration with hyperscalers and partners."
+    interpretation: "There is a measurable expectation-performance gap in the surveyed B2B market. The potential role of a telecom provider may extend from connectivity supplier toward solution coordinator, but the survey does not establish that customers want every operator to assume this role."
+    potential_implications:
+      - "Research end-to-end customer journeys across solution discovery, design, procurement, delivery, assurance, change and remedy."
+      - "Examine whether orchestration responsibility is desired, contractually accepted, economically viable and technically achievable."
+      - "Treat customer outcome accountability and multi-provider delivery as a joint commercial-operational problem."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "Survey expectations are not proof of willingness to pay or actual purchasing behaviour."
+      - "The role of a telco as orchestrator may vary by enterprise size, sector and market."
+  - id: EVD-012
+    title: "Non-connectivity growth opportunities remain difficult to scale economically"
+    source_refs: [SRC-012]
+    evidence_class: industry_report
+    epistemic_status: sourced
+    observation: "Deloitte's 2026 global telecom outlook describes the sector as mature and low-growth, with connectivity remaining the primary source of consumer business. It characterises network APIs, AI and data services as small opportunities in 2026 that could become material over time, and identifies complexity, low margins and limited system-integration value capture as challenges in broader B2B technology services."
+    interpretation: "The strategic ambition to move beyond connectivity is not itself evidence of a sustainable business model. New propositions need to demonstrate customer demand, differentiated assets, delivery economics and the ability to capture value across partners."
+    potential_implications:
+      - "Model unit economics, partner margins, cost-to-serve and lifecycle obligations alongside product and service concepts."
+      - "Avoid assuming operators should become general-purpose system integrators or own every layer of a solution."
+      - "Investigate where operator-specific assets, trust, reach, service assurance or regulatory position create defensible value."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "Global outlook findings may not apply uniformly to all operator segments or regions."
+      - "Forecasts and analyst assessments should be tested against operator financial and customer evidence."
+  - id: EVD-013
+    title: "Telecom energy use and value-chain emissions create persistent operating constraints"
+    source_refs: [SRC-013]
+    evidence_class: empirical_data
+    epistemic_status: sourced
+    observation: "GSMA's 2026 Mobile Net Zero report estimates that mobile operators consumed around 300 TWh of electricity in 2024, approximately 1% of global electricity use. It reports that around three-quarters of sector emissions are Scope 3 and that energy intensity of data transmission fell by an average of 15% annually from 2019 to 2025 among 18 reporting operators. It also highlights uncertainty in the future energy impact of AI and data-centre expansion."
+    interpretation: "Energy and emissions cannot be managed only as periodic sustainability reporting. They are operational and economic variables that interact with network capacity, traffic, infrastructure investment, procurement and partner choices."
+    potential_implications:
+      - "Investigate energy, carbon and resilience as constraints in resource allocation and service design."
+      - "Trace energy and emissions data across network, cloud, edge, suppliers and customer services."
+      - "Avoid simplistic assumptions that AI always reduces energy use; optimisation benefits may be offset by increased demand or overprovisioning."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Sector estimates include reporting, extrapolation and estimation; the reporting operator sample is limited."
+      - "Energy intensity improvements do not necessarily imply absolute energy consumption reductions."
+  - id: EVD-014
+    title: "Software-agent identity and authorization are emerging as distinct cybersecurity concerns"
+    source_refs: [SRC-014]
+    evidence_class: government_framework
+    epistemic_status: sourced
+    observation: "NIST's February 2026 concept paper proposes work on applying identity standards and best practices to software and AI agents. It highlights identification, authorization, auditing, non-repudiation and prompt-injection mitigation as areas requiring attention when agents access diverse data, tools and applications."
+    interpretation: "An agent cannot safely inherit a human or service account's broad permissions as a default. Agent identity, delegation chain, task scope, runtime authorization and evidence of action need to be independently represented and enforced."
+    potential_implications:
+      - "Research distinct identities for agent, model, principal, tool and executing service."
+      - "Examine delegated authority, purpose limitation, expiry, budgets, approval thresholds and revocation."
+      - "Treat agent actions as attributable operational and commercial events, with evidence suitable for audit and dispute resolution."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The NIST item is a concept paper and proposed research direction, not a completed standard."
+      - "Telecom-specific safety, resilience and commercial liability requirements need separate analysis."
+  - id: EVD-015
+    title: "Cloud-native telecom operations introduce lifecycle and multi-vendor integration complexity"
+    source_refs: [SRC-015]
+    evidence_class: academic_research
+    epistemic_status: sourced
+    observation: "A 2026 ACM Computing Surveys review identifies cloud-native benefits for scalability, deployment and lifecycle automation, while discussing challenges including platform-specific behaviour, real-time processing, multi-vendor collaboration, continuous integration and coordination of day-1 and day-2 operations."
+    interpretation: "Disaggregation and cloud-native deployment shift complexity rather than simply remove it. Operational responsibility spans infrastructure, platform, network function, software supply chain and service lifecycle."
+    potential_implications:
+      - "Research lifecycle coordination across design, qualification, deployment, upgrade, scaling, migration, assurance and retirement."
+      - "Examine compatibility, conformance, observability and responsibility across vendors and platforms."
+      - "Distinguish application portability from service portability and operational substitutability."
+    confidence: high
+    importance: high
+    limitations:
+      - "The review synthesises technical literature and does not quantify current market adoption."
+  - id: EVD-016
+    title: "Operators see sovereign cloud, AI and converged connectivity-cloud-security as enterprise opportunities"
+    source_refs: [SRC-016]
+    evidence_class: stakeholder_statement
+    epistemic_status: sourced
+    observation: "Analysys Mason's November 2026 survey of 13 telecom operators identifies sovereign cloud, AI and converged connectivity-cloud-security bundles as leading enterprise cloud opportunities, and examines demand for hybrid, multi-cloud and edge cloud."
+    interpretation: "Operator strategies are moving toward combinations of connectivity, compute, security and data services. Whether this translates into customer value depends on integration, trust, locality, portability, service quality and the operator's ability to coordinate specialist partners."
+    potential_implications:
+      - "Validate operator supply-side ambitions against enterprise buyer priorities and procurement evidence."
+      - "Examine sovereignty, locality, portability and shared responsibility as explicit service attributes."
+      - "Avoid conflating operator interest in an opportunity with proven market demand or competitive advantage."
+    confidence: low
+    importance: high
+    limitations:
+      - "Small sample of 13 operators and an operator-side perspective."
+      - "Full report is commercially restricted; publicly available summary is limited."
+  - id: EVD-017
+    title: "Network API commercialisation is shifting toward platform-mediated access and machine consumers"
+    source_refs: [SRC-017]
+    evidence_class: expert_interpretation
+    epistemic_status: inferred
+    observation: "Ericsson's 2026 technology outlook describes network programmability, intent-based management, agentic API exposure and machine-readable interfaces as emerging directions. It anticipates that autonomous agents may increasingly discover and invoke network capabilities."
+    interpretation: "The consumer of network capabilities may shift from a human developer integrating a fixed API to software agents selecting, negotiating and invoking capabilities dynamically. This raises questions about machine identity, authority, pricing, policy, service assurance and liability."
+    potential_implications:
+      - "Test agent-to-network interactions as a future scenario, not an established deployment pattern."
+      - "Investigate machine-readable capability descriptions, policy constraints, discovery and runtime authorization."
+      - "Connect API invocation records to commercial entitlements, usage evidence and operational outcomes."
+    confidence: low
+    importance: high
+    limitations:
+      - "Vendor outlook and future-facing claims; not independent evidence of scaled agentic API consumption."
+      - "The market and governance models for agent-driven transactions remain unsettled."
+  - id: EVD-018
+    title: "Enterprise technology buying increasingly places weight on integration, intelligence and trust"
+    source_refs: [SRC-018]
+    evidence_class: empirical_data
+    epistemic_status: sourced
+    observation: "McKinsey's February 2026 B2B survey of more than 3,000 decision-makers across 11 industries and 18 countries describes agentic AI as raising expectations around execution, integration and trust, with value moving beyond core connectivity toward security, intelligence and customer outcomes."
+    interpretation: "Enterprise expectations are shaped by broader technology and service experiences, not only telecom supplier comparisons. Telecom software should be researched in the context of enterprise workflows and partner ecosystems."
+    potential_implications:
+      - "Investigate how telecom services participate in enterprise IT, security, data and operational workflows."
+      - "Treat integration quality, trust and execution as experience dimensions, not merely technical non-functional requirements."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Broad B2B technology and telecom survey; telecom-specific findings need disaggregation."
+      - "Consultancy survey results require review of question wording and sample construction."
+  - id: EVD-019
+    title: "6G standardisation remains a staged process with a defined distinction between requirements and technology selection"
+    source_refs: [SRC-019]
+    evidence_class: standards_or_regulation
+    epistemic_status: sourced
+    observation: "ITU reports that the IMT-2030 technical requirements work advanced through 2026, with the next phase for candidate radio interface technology submissions scheduled from February 2027 to January 2029."
+    interpretation: "The 6G horizon should be treated as a sequence of research, requirements, candidate technology evaluation and eventual standardisation, not as a single imminent product release."
+    potential_implications:
+      - "Separate near-term 5G-Advanced and non-terrestrial evolution from longer-horizon IMT-2030 scenarios."
+      - "Use 6G usage scenarios to test future capability needs while marking deployment timing and commercial viability as uncertain."
+    confidence: high
+    importance: high
+    limitations:
+      - "Standards milestones are subject to approval and schedule change."
+      - "Radio interface standardisation does not determine service, business or software operating models."
