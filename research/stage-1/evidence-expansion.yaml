@@ -54,7 +54,7 @@ evidence:
   - id: EVD-014
     title: "Software-agent identity and authorization are emerging as distinct cybersecurity concerns"
     source_refs: [SRC-014]
-    evidence_class: government_framework
+    evidence_class: expert_interpretation
     epistemic_status: sourced
     observation: "NIST's February 2026 concept paper proposes work on applying identity standards and best practices to software and AI agents. It highlights identification, authorization, auditing, non-repudiation and prompt-injection mitigation as areas requiring attention when agents access diverse data, tools and applications."
     interpretation: "An agent cannot safely inherit a human or service account's broad permissions as a default. Agent identity, delegation chain, task scope, runtime authorization and evidence of action need to be independently represented and enforced."
