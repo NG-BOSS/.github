@@ -20,7 +20,7 @@ Together, they address the wider operating environment required to create, comme
 
 ## 1. Why NG-BOSS exists
 
-Telecommunications is entering a period of structural change. The assumptions on which much of today's business and operational software was built are becoming increasingly insufficient.
+Telecom is entering a period of structural change. The assumptions on which much of today's business and operational software was built are becoming increasingly insufficient.
 
 The industry is moving beyond relatively uniform, operator-owned networks and vertically integrated service delivery towards environments characterised by:
 
