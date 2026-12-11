@@ -380,7 +380,7 @@ needs:
       confidence: medium
       rationale: "The source is authoritative for trust-service preservation but does not create a telecom-specific universal retention mandate."
       scope_limitations: ["Retention and admissibility depend on jurisdiction and contract.", "No operator archive assessed."]
-- id: NGBOSS-NEED-017
+  - id: NGBOSS-NEED-017
     title: "Economically sustainable growth beyond core connectivity"
     need_type: market_segment_signal
     expressed_by:

@@ -172,7 +172,7 @@ history:
     new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
     reason: "Initial hypothesis based on ETSI long-term preservation guidance. No operator archive assessed."
     evidence_refs: [EVD-050]
-- event_id: NGBOSS-RHE-020
+  - event_id: NGBOSS-RHE-020
     requirement_ref: NGBOSS-REQ-037
     event_type: baseline_created
     recorded_at: "2026-12-11"

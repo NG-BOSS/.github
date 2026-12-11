@@ -609,7 +609,7 @@ requirements:
       rationale: "Trust-service guidance demonstrates that digital evidence validity has a lifecycle. No operator archive assessed."
       evidence_refs: [EVD-050]
       limitations: ["No universal retention period proposed.", "Controls require legal and evidential validation."]
-- id: NGBOSS-REQ-037
+  - id: NGBOSS-REQ-037
     title: End-to-end service economics and contribution visibility
     domain: cross_domain
     type: information

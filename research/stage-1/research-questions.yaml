@@ -121,7 +121,7 @@ questions:
     domains: [NG-BSS, NG-OSS, cross_domain]
     priority: high
     evidence_gaps: [retention_basis, evidence_preservation, trusted_time, key_history, cryptographic_migration, provider_exit]
-- id: NGBOSS-RQ-018
+  - id: NGBOSS-RQ-018
     theme: "Economic viability and value capture"
     question: "How should a provider evaluate the full economics of a composed service, including customer value, provider revenue, partner payments, contribution margin, cost-to-serve, capital employed, working capital, risk and lifecycle obligations?"
     stakeholder_groups: [telecommunications_providers, enterprise_customers, infrastructure_owners, service_integrators, finance_controllers, investors]

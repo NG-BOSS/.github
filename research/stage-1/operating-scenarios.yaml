@@ -245,7 +245,7 @@ scenarios:
     evidence_refs: [EVD-046, EVD-050]
     assumptions: [retention_basis_defined, data_minimisation_applied]
     validation_needs: [public_preservation_specs, public_audit_or_dispute_material]
-- id: NGBOSS-SCN-014
+  - id: NGBOSS-SCN-014
     title: "Evaluate the economics of a multi-provider enterprise outcome"
     status: proposed
     time_horizon: near_to_medium_term

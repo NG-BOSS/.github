@@ -707,7 +707,7 @@ evidence:
     claim_scope: "ETSI TS 119 511 V1.2.1."
     claim_maturity: not_applicable
     research_domains: [digital_evidence, cryptographic_agility, preservation]
-- id: EVD-051
+  - id: EVD-051
     title: "Vodafone reports digital services as a growing but not separately margin-disclosed part of Business"
     source_refs: [SRC-050]
     evidence_class: issuer_reported_financial_and_operating_data

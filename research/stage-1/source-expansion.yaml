@@ -460,7 +460,7 @@ sources:
     perspective: "Expected evidence duration and cryptographic validity"
     supports: [EVD-050]
     limitations: ["Not a telecom retention mandate.", "Retention depends on legal and contractual context."]
-- id: SRC-050
+  - id: SRC-050
     title: "Vodafone Group FY26 Results Presentation"
     publisher: "Vodafone Group Plc"
     url: "https://reports.investors.vodafone.com/view/213859904"
