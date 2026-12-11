@@ -1,0 +1,43 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/NG-BOSS/.github/schemas/industry-needs.schema.json",
+  "title":"NG-BOSS Publicly Evidenced Industry Needs","type":"object","additionalProperties":false,
+  "required":["schema_version","programme_id","baseline_as_of","needs"],
+  "properties":{
+    "schema_version":{"type":"string"},"programme_id":{"const":"NGBOSS"},
+    "baseline_as_of":{"type":"string","format":"date"},
+    "needs":{"type":"array","items":{
+      "type":"object","additionalProperties":false,
+      "required":["id","title","need_type","expressed_by","statement","interpretation","source_refs","evidence_refs","first_observed_at","assessment"],
+      "properties":{
+        "id":{"type":"string","pattern":"^NGBOSS-NEED-[0-9]{3,}$"},"title":{"type":"string"},
+        "need_type":{"enum":["expressed_requirement","expressed_expectation","strategic_ambition","documented_challenge","procurement_requirement","regulatory_obligation","incident-derived_need","market_segment_signal"]},
+        "expressed_by":{
+          "type":"object","additionalProperties":false,
+          "required":["actor_type","name","population_or_context"],
+          "properties":{
+            "actor_type":{"type":"string"},"name":{"type":"string"},"population_or_context":{"type":"string"},
+            "jurisdiction":{"type":"array","items":{"type":"string"}},"organisation_ref":{"type":"string"}
+          }
+        },
+        "statement":{"type":"string","minLength":1},"interpretation":{"type":"string","minLength":1},
+        "source_refs":{"type":"array","minItems":1,"items":{"type":"string","pattern":"^SRC-[0-9]{3,}$"}},
+        "evidence_refs":{"type":"array","minItems":1,"items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}},
+        "first_observed_at":{"type":"string","format":"date"},"last_observed_at":{"type":["string","null"],"format":"date"},
+        "related_need_refs":{"type":"array","items":{"type":"string"}},
+        "related_requirement_refs":{"type":"array","items":{"type":"string"}},
+        "assessment":{
+          "type":"object","additionalProperties":false,
+          "required":["as_of_date","currency_status","satisfaction_status","confidence","rationale"],
+          "properties":{
+            "as_of_date":{"type":"string","format":"date"},
+            "currency_status":{"enum":["emerging","current","historical","unknown","not_applicable"]},
+            "satisfaction_status":{"enum":["not_assessed","unmet","partially_met","met","contested","not_applicable"]},
+            "confidence":{"enum":["low","medium","high","to_be_assessed"]},"rationale":{"type":"string"},
+            "scope_limitations":{"type":"array","items":{"type":"string"}}
+          }
+        }
+      }
+    }}
+  }
+}
