@@ -144,3 +144,99 @@ needs:
       confidence: medium
       rationale: "Two GSMA sources in 2026 identify a commercial conversion gap. They do not assess an individual operator monetisation platform."
       scope_limitations: ["Market-level findings do not establish a universal operator revenue problem.", "The member contribution is an attributed perspective."]
+
+  - id: NGBOSS-NEED-007
+    title: "Fraud-resistant customer identity and number-change controls"
+    need_type: documented_obligation
+    expressed_by:
+      actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
+      name: "US wireless providers subject to 47 CFR 52.37"
+      population_or_context: "The FCC requires customer notification before port-out completion, account lock or freeze options, fraud-reporting processes and prompt documentation, with compliance due 18 December 2026."
+      jurisdiction: [US, UK]
+    statement: "The FCC requires customer notification before port-out completion, account lock or freeze options, fraud-reporting processes and prompt documentation, with compliance due 18 December 2026."
+    interpretation: "A telephone number is both a communications address and a security recovery channel. Its transfer can expose customer communications and downstream accounts. Systems need to treat number change as a high-impact identity event with verifiable authorisation, customer notification, reversible protection and evidence."
+    source_refs: [SRC-030]
+    evidence_refs: [EVD-030]
+    first_observed_at: "2026-11-18"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-026]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "The compliance date is imminent and explicit for covered US wireless providers. It does not establish the compliance state of any named provider."
+      scope_limitations: ["Evidence is jurisdiction- and source-specific; it does not establish implementation maturity across the industry."]
+
+  - id: NGBOSS-NEED-008
+    title: "Time-bound breach response and accountable customer-record handling"
+    need_type: documented_obligation
+    expressed_by:
+      actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
+      name: "Public electronic communications service providers subject to UK PECR; US telecommunications carriers subject to CPNI rules"
+      population_or_context: "UK ICO guidance specifies 72-hour reporting, customer notification considerations and breach-log duties. US CPNI rules specify notification sequencing and a minimum two-year breach record retention period."
+      jurisdiction: [US, UK]
+    statement: "UK ICO guidance specifies 72-hour reporting, customer notification considerations and breach-log duties. US CPNI rules specify notification sequencing and a minimum two-year breach record retention period."
+    interpretation: "Customer and communications data security is an operational lifecycle spanning detection, classification, impact, notification, remediation, evidence retention and regulatory accountability. Requirements vary by jurisdiction and data category."
+    source_refs: [SRC-031, SRC-033]
+    evidence_refs: [EVD-031, EVD-033]
+    first_observed_at: "2025-08-20"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-027]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "The sources describe UK PECR and US CPNI obligations, not a single global rule. The amended US 2024 rule text was delayed indefinitely."
+      scope_limitations: ["Evidence is jurisdiction- and source-specific; it does not establish implementation maturity across the industry."]
+
+  - id: NGBOSS-NEED-009
+    title: "Accurate and explainable revenue from subscriber contract through cash"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
+      name: "SK Telecom as issuer; Ofcom-surveyed UK fixed broadband complainants; US billing-rulemaking participants"
+      population_or_context: "SK Telecom's auditor identifies revenue existence and accuracy across interdependent subscriber, usage, rating and billing systems as a key audit matter. Ofcom survey data records recurring billing complaint reasons. The FCC has opened a proposal to modernise billing and unauthorised-charge rules."
+      jurisdiction: [US, UK]
+    statement: "SK Telecom's auditor identifies revenue existence and accuracy across interdependent subscriber, usage, rating and billing systems as a key audit matter. Ofcom survey data records recurring billing complaint reasons. The FCC has opened a proposal to modernise billing and unauthorised-charge rules."
+    interpretation: "Revenue integrity depends on correct subscriber and product state, commercial terms, usage aggregation, rating, billing, adjustment, collection and evidence. Customer-facing explainability and financial reporting controls depend on consistent event lineage."
+    source_refs: [SRC-034, SRC-035, SRC-036]
+    evidence_refs: [EVD-034, EVD-036, EVD-037]
+    first_observed_at: "2025-07-25"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-028]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "The SK Telecom auditor's key audit matter is not a finding of misstatement. Ofcom complaint data is drawn from people who complained, not all subscribers. FCC 25-41 is a proposed rulemaking."
+      scope_limitations: ["Evidence is jurisdiction- and source-specific; it does not establish implementation maturity across the industry."]
+
+  - id: NGBOSS-NEED-010
+    title: "Coordinated and proportionate fraud intelligence sharing"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
+      name: "UK telecommunications providers and fraud-prevention ecosystem participants"
+      population_or_context: "Joint UK guidance encourages lawful, proportionate cross-provider and cross-sector data sharing to identify and disrupt telecom-enabled fraud, with explicit data minimisation, provenance and correction practices."
+      jurisdiction: [US, UK]
+    statement: "Joint UK guidance encourages lawful, proportionate cross-provider and cross-sector data sharing to identify and disrupt telecom-enabled fraud, with explicit data minimisation, provenance and correction practices."
+    interpretation: "Fraud prevention requires trusted collaboration while preserving privacy and accountability. The capability must handle both positive and negative intelligence, including correction when suspicion proves unfounded."
+    source_refs: [SRC-032]
+    evidence_refs: [EVD-032]
+    first_observed_at: "2026-09-17"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-026, NGBOSS-REQ-027]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "The guidance encourages responsible sharing; it is not a blanket mandate to exchange all customer or fraud data."
+      scope_limitations: ["Evidence is jurisdiction- and source-specific; it does not establish implementation maturity across the industry."]

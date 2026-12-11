@@ -81,3 +81,28 @@ history:
     new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
     reason: "Initial assessment based on GSMA network API monetisation analysis and vendor-associated charging and billing research."
     evidence_refs: [EVD-027, EVD-028, EVD-029]
+
+  - event_id: NGBOSS-RHE-009
+    requirement_ref: NGBOSS-REQ-026
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial baseline based on the FCC's 18 December 2026 SIM-swap and port-out compliance date and UK multi-agency fraud data-sharing guidance."
+    evidence_refs: [EVD-030, EVD-032]
+  - event_id: NGBOSS-RHE-010
+    requirement_ref: NGBOSS-REQ-027
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial baseline based on UK PECR breach guidance and the current US CPNI breach notification and recordkeeping rule."
+    evidence_refs: [EVD-031, EVD-033, EVD-035]
+  - event_id: NGBOSS-RHE-011
+    requirement_ref: NGBOSS-REQ-028
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial baseline based on an issuer filing and auditor key audit matter, consumer complaints research and a US billing rulemaking proposal."
+    evidence_refs: [EVD-034, EVD-036, EVD-037]
