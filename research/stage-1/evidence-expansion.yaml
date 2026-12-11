@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-research_cutoff: "2026-12-08"
+research_cutoff: "2026-12-11"
 extends: research/stage-1/evidence-register.yaml
 evidence:
   - id: EVD-011
@@ -144,3 +144,193 @@ evidence:
     limitations:
       - "Standards milestones are subject to approval and schedule change."
       - "Radio interface standardisation does not determine service, business or software operating models."
+
+  - id: EVD-020
+    title: "PQC migration in non-terrestrial networks requires lifecycle and ecosystem coordination"
+    source_refs: [SRC-020]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "GSMA PQ.07 describes post-quantum migration across satellite-to-ground, satellite-to-user and inter-satellite communications. It identifies long satellite lifecycles, constrained processing, latency, complex supply chains and multi-stakeholder coordination, and discusses cryptographic inventory, sensitive-data identification, hybrid approaches and PKI."
+    interpretation: "Cryptographic transition is a distributed inventory, dependency and lifecycle problem, not simply an algorithm replacement."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [cryptography, inventory, network_infrastructure, trust]
+
+  - id: EVD-021
+    title: "Telecom PQC migration planning includes cryptographic inventory and cross-domain dependencies"
+    source_refs: [SRC-021]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "ATIS announced a 5G PQC Migration Playbook spanning network functions, transport security, roaming, interconnect, management systems, OSS/BSS, cloud-native infrastructure, devices, software signing, PKI, hardware security modules and third-party services. Its public description identifies cryptographic inventory, a Cryptographic Bill of Materials, risk assessment, hybrid cryptography and supplier coordination."
+    interpretation: "The cryptographic estate crosses conventional BSS/OSS, network and IT boundaries. Systems need to relate cryptographic dependencies to services, identities, communications, suppliers and records."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [cryptography, cybersecurity, inventory, information_management]
+
+  - id: EVD-022
+    title: "AI-native network operations expose lifecycle and interaction gaps"
+    source_refs: [SRC-022]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "The 9 December 2026 IETF Internet-Draft identifies gaps concerning network management agent lifecycle management, human-agent interfaces and agent-to-agent task coordination in AI-native network operations."
+    interpretation: "Agents should be treated as identifiable operational actors with lifecycle, context, authority, coordination and attributable actions, not merely as automation scripts."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [ai_agents, network_operations, governance, assurance]
+
+  - id: EVD-023
+    title: "Telecom agent autonomy raises identity, authority, containment and audit questions"
+    source_refs: [SRC-023]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "Protiviti's telecom analysis discusses unique agent identity, accountable owners, graduated autonomy, containment and audit of permissions, approvals and outcomes. It distinguishes observing network conditions from changing live configurations and highlights sensitive customer actions such as SIM transfers."
+    interpretation: "Observation, recommendation, preparation, approval and execution require distinct authority boundaries. Agent permissions should be contextual, bounded, revocable and attributable."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [ai_agents, identity, cybersecurity, customer_management, network_operations]
+
+  - id: EVD-024
+    title: "Telecom physical network records are frequently reported as incomplete or inaccurate"
+    source_refs: [SRC-024]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "The Vanson Bourne survey of 500 senior telecom decision-makers commissioned by IQGeo reports that only 13% say more than three-quarters of their network records are accurate, all respondents reported some business impact from inaccurate physical network data, and 7% say updates occur immediately after field work."
+    interpretation: "The survey indicates a reported gap between physical network change and records used for planning, activation, maintenance and commercial decisions. It does not establish logical or virtual inventory accuracy."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [network_inventory, resource_management, data_quality, field_operations]
+
+  - id: EVD-025
+    title: "ITU digital twin requirements include asset, software and resource inventory models"
+    source_refs: [SRC-025]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "ITU-T Y.3094 specifies digital twin model requirements for physical and virtual environments, hardware assets and operational status, physical location and logical affiliation, software assets, and inventory of devices, links, spectrum resources and virtual resource pools with used, idle and reserved allocation states."
+    interpretation: "Inventory is a semantic and operational model of resource identity, state, relationships and allocation, not merely a static asset list."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [network_inventory, digital_twins, resource_management, network_operations]
+
+  - id: EVD-026
+    title: "Industry analysis identifies data quality, legacy systems and governance as barriers to AI at network scale"
+    source_refs: [SRC-026]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "TM Forum's September 2026 analysis identifies AI-related incidents, legacy systems, governance and compliance, and data quality or availability as barriers to scaling AI in network domains. It describes digital twins, unified data models and inventories spanning network and service domains as parts of operator strategies."
+    interpretation: "AI adoption depends on trusted operational context and data foundations. Fragmented or stale resource identity, state, relationships and provenance constrain safe reasoning and action."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [ai_agents, network_inventory, data_governance, network_operations]
+
+  - id: EVD-027
+    title: "Network API usage and enterprise interest do not automatically translate into operator revenue"
+    source_refs: [SRC-027]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "GSMA Open Gateway's April 2026 analysis states that API revenues remain modest in sectors where enterprise awareness, usage and spending intent are stronger. It describes tactical API use, diffuse value attribution and purchasing decisions that may sit with enterprises or system integrators."
+    interpretation: "Technical exposure does not complete the commercial lifecycle. Monetisation requires value attribution, buyer identification, product packaging, pricing, procurement integration, usage measurement and settlement."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [network_apis, product_management, revenue_management, charging, settlement]
+
+  - id: EVD-028
+    title: "Network API certification is not sufficient evidence of commercial readiness"
+    source_refs: [SRC-028]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "A GSMA member contribution states that certification does not establish buyer demand, developer onboarding, sales qualification, production deployments or recurring usage."
+    interpretation: "A commercially operable API ecosystem needs discovery, identity, onboarding, product catalogue, commercial qualification, contracts, entitlement, support and recurring usage management."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [network_apis, commercial_management, partner_management, product_management]
+
+  - id: EVD-029
+    title: "Legacy monetisation platform rigidity is presented as a barrier to charging and billing adaptation"
+    source_refs: [SRC-029]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "Ericsson's vendor-published summary of Appledore Research describes legacy monetisation systems as carrying operational cost burdens and architectural rigidity that can limit emerging use cases and slow innovation and participation in new value chains."
+    interpretation: "Traditional account and billing cycles may not easily support dynamic API-mediated, multi-party and usage-sensitive commercial models. The extent of this mismatch needs independent corroboration."
+    potential_implications:
+      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
+      - "Derive testable system capabilities while retaining the source's scope and limitations."
+    confidence: low
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator unless expressly stated."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for population and limitations."
+    claim_maturity: unknown
+    research_domains: [revenue_management, charging, billing, settlement]

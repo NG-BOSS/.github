@@ -40,3 +40,44 @@ history:
       as_of_date: "2026-12-11"
     reason: "Initial programme-level hypothesis combining network API market evidence with a prospective agentic API direction. Autonomous commercial execution remains unproven."
     evidence_refs: [EVD-004, EVD-017]
+
+  - event_id: NGBOSS-RHE-004
+    requirement_ref: NGBOSS-REQ-020
+    event_type: evidence_added
+    recorded_at: "2026-12-11"
+    previous_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Added IETF AI-native network operations and telecom agent governance evidence. No implementation satisfaction assessment was made."
+    evidence_refs: [EVD-022, EVD-023]
+  - event_id: NGBOSS-RHE-005
+    requirement_ref: NGBOSS-REQ-021
+    event_type: evidence_added
+    recorded_at: "2026-12-11"
+    previous_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Added physical network record survey evidence, ITU-T digital twin model requirements and industry analysis of AI data foundations. No named operator has been assessed."
+    evidence_refs: [EVD-024, EVD-025, EVD-026]
+  - event_id: NGBOSS-RHE-006
+    requirement_ref: NGBOSS-REQ-023
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial programme-level assessment based on GSMA and ATIS telecommunications post-quantum migration guidance."
+    evidence_refs: [EVD-020, EVD-021]
+  - event_id: NGBOSS-RHE-007
+    requirement_ref: NGBOSS-REQ-024
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial assessment based on the IETF AI-native network operations problem statement and telecom agent governance analysis."
+    evidence_refs: [EVD-022, EVD-023]
+  - event_id: NGBOSS-RHE-008
+    requirement_ref: NGBOSS-REQ-025
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial assessment based on GSMA network API monetisation analysis and vendor-associated charging and billing research."
+    evidence_refs: [EVD-027, EVD-028, EVD-029]

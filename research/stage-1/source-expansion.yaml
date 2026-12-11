@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-research_cutoff: "2026-12-08"
+research_cutoff: "2026-12-11"
 extends: research/stage-1/source-register.yaml
 sources:
   - id: SRC-011
@@ -111,3 +111,123 @@ sources:
     limitations:
       - "Technical requirements and standardisation schedules do not establish commercial deployment dates or customer demand."
       - "Formal approval and subsequent RIT/SRIT evaluation stages remain distinct milestones."
+
+  - id: SRC-020
+    title: "Post Quantum Cryptography for Non-Terrestrial Networks (PQ.07)"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/technologies/security/gsma_resources/post-quantum-cryptography-for-non-terrestrial-networks-pq-07/"
+    publication_date: "2026-02-06"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_technical_guidance"
+    perspective: "Telecommunications guidance on PQC for satellite-to-ground, satellite-to-user and inter-satellite communications"
+    supports: [EVD-020]
+    limitations:
+      - "Guidance is not a binding standard or proof of operator migration."
+
+  - id: SRC-021
+    title: "5G Telecommunication PQC Migration Playbook"
+    publisher: "ATIS"
+    url: "https://atis.org/press-releases/atis-releases-5g-telecommunication-pqc-migration-playbook-a-major-planning-and-execution-guide-for-the-transition-to-post-quantum-cryptography/"
+    publication_date: "2026-11-18"
+    accessed_date: "2026-12-11"
+    source_type: "industry_migration_guidance"
+    perspective: "Telecom migration planning across networks, OSS/BSS, cloud, PKI, devices and suppliers"
+    supports: [EVD-021]
+    limitations:
+      - "Public announcement is not an audit of operator readiness; detailed playbook requires separate review."
+
+  - id: SRC-022
+    title: "The problem statement of AI Native Network Operations, draft-rqd-ainetops-problem-statement-01"
+    publisher: "IETF Datatracker"
+    url: "https://datatracker.ietf.org/doc/draft-rqd-ainetops-problem-statement/01/"
+    publication_date: "2026-12-09"
+    accessed_date: "2026-12-11"
+    source_type: "internet_draft_problem_statement"
+    perspective: "Emerging standardisation problem statement for AI-native network operations"
+    supports: [EVD-022]
+    limitations:
+      - "An Internet-Draft is work in progress, not an approved IETF standard."
+
+  - id: SRC-023
+    title: "Governing the Identity of AI Agents: A Zero Trust Imperative for Telecom"
+    publisher: "Protiviti"
+    url: "https://blog.protiviti.com/2026/12/08/governing-the-identity-of-ai-agents-a-zero-trust-imperative-for-telecom/"
+    publication_date: "2026-12-08"
+    accessed_date: "2026-12-11"
+    source_type: "professional_services_industry_analysis"
+    perspective: "Telecom-specific advisory perspective on agent identity, authority, containment and audit"
+    supports: [EVD-023]
+    limitations:
+      - "Advisory analysis, not a representative survey or binding control standard."
+
+  - id: SRC-024
+    title: "Ground Truth Survey 2026: Telecoms"
+    publisher: "IQGeo; research conducted by Vanson Bourne"
+    url: "https://www.iqgeo.com/news/only-13-of-telecom-operators-say-their-network-data-is-largely-accurate-putting-service-activations-and-ma-at-risk"
+    publication_date: "2026-10-08"
+    accessed_date: "2026-12-11"
+    source_type: "vendor_commissioned_independent_operator_survey"
+    perspective: "500 senior telecom decision-makers in the US, Canada and UK on physical network record accuracy"
+    supports: [EVD-024]
+    limitations:
+      - "Vendor-commissioned and self-reported; geographically limited and not an independent physical audit."
+
+  - id: SRC-025
+    title: "Recommendation ITU-T Y.3094: Digital twin networks, general technical requirements of the model domain in the digital twin layer"
+    publisher: "ITU-T"
+    url: "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-Y.3094-202604-I%21%21PDF-E&lang=e&type=items"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: "international_telecommunication_recommendation"
+    perspective: "Digital twin model requirements for hardware, software, inventory and resource allocation"
+    supports: [EVD-025]
+    limitations:
+      - "Technical recommendation does not establish operator implementation maturity or prescribe a complete BSS/OSS architecture."
+
+  - id: SRC-026
+    title: "From inventory to intelligence: deploying AI at scale in the network"
+    publisher: "TM Forum"
+    url: "https://inform.tmforum.org/research-and-analysis/ebooks/from-inventory-to-intelligence-deploying-ai-at-scale-in-the-network"
+    publication_date: "2026-09-28"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_research_and_analysis"
+    perspective: "Operator AI deployment barriers and network data foundations"
+    supports: [EVD-026]
+    limitations:
+      - "Industry analysis, not a census; comparative evidence only, not NG-BOSS conceptual foundation."
+
+  - id: SRC-027
+    title: "Why monetisation is the make-or-break challenge for network APIs in 2026"
+    publisher: "GSMA Open Gateway"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/why-monetisation-is-the-make-or-break-challenge-for-network-apis-in-2026/"
+    publication_date: "2026-04-22"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_analysis"
+    perspective: "Network API demand, enterprise usage and operator revenue conversion"
+    supports: [EVD-027]
+    limitations:
+      - "Market-level analysis; not evidence about every operator or API."
+
+  - id: SRC-028
+    title: "After Certification: How MNOs Can Monetise Network APIs"
+    publisher: "GSMA member contribution by GMS"
+    url: "https://www.gsma.com/get-involved/gsma-membership/cn/gsma_resources/after-certification-network-apis/"
+    publication_date: "2026-09-08"
+    accessed_date: "2026-12-11"
+    source_type: "industry_member_commercial_analysis"
+    perspective: "Commercial execution after network API certification"
+    supports: [EVD-028]
+    limitations:
+      - "Attributed member perspective, not a representative survey."
+
+  - id: SRC-029
+    title: "Ericsson Charging and Billing Evolved by Appledore Research"
+    publisher: "Ericsson; Appledore Research"
+    url: "https://www.ericsson.com/en/oss-bss/monetization/charging-and-billing-evolved"
+    publication_date: "2026-09-30"
+    accessed_date: "2026-12-11"
+    source_type: "vendor_published_analyst_research"
+    perspective: "Monetisation platform modernization, charging and billing agility"
+    supports: [EVD-029]
+    limitations:
+      - "Vendor-associated research; claims about legacy rigidity require independent corroboration."

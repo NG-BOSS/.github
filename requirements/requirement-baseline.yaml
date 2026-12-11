@@ -14,7 +14,7 @@ requirements:
     origin: derived
     derived_from:
       change_drivers: []
-      evidence: [EVD-014]
+      evidence: [EVD-014, EVD-022, EVD-023]
       research_questions: []
       scenarios: [NGBOSS-SCN-005]
     actors: [human_principal, software_agent, service_provider, network_operator]
@@ -37,7 +37,7 @@ requirements:
       confidence: high
       scope: "Cross-sector agent identity and authority concern, with telecom-specific requirements not yet validated."
       rationale: "The source is a NIST concept paper, not a completed standard. It establishes an active problem space but does not establish current implementation coverage across telecom systems."
-      evidence_refs: [EVD-014]
+      evidence_refs: [EVD-014, EVD-022, EVD-023]
       limitations:
         - "The evidence describes proposed research and does not establish a universally adopted control baseline."
         - "No operator estate has been assessed for requirement satisfaction."
@@ -51,7 +51,7 @@ requirements:
     origin: derived
     derived_from:
       change_drivers: []
-      evidence: [EVD-015]
+      evidence: [EVD-015, EVD-024, EVD-025, EVD-026]
       research_questions: []
       scenarios: [NGBOSS-SCN-003, NGBOSS-SCN-004]
     actors: [network_operator, infrastructure_provider, service_provider]
@@ -74,7 +74,7 @@ requirements:
       confidence: medium
       scope: "Research-derived requirement hypothesis for cloud-native, multi-vendor telecom environments."
       rationale: "The cited academic review documents lifecycle and integration challenges, but does not assess individual operators' inventory systems or prove a universal gap."
-      evidence_refs: [EVD-015]
+      evidence_refs: [EVD-015, EVD-024, EVD-025, EVD-026]
       limitations:
         - "The source is a literature review rather than an operator estate assessment."
         - "Physical, logical and service inventory boundaries require further research."
@@ -115,3 +115,109 @@ requirements:
       limitations:
         - "The agentic API consumption direction is prospective and vendor-authored."
         - "No evidence currently establishes common charging, settlement or dispute patterns for autonomous agents invoking network capabilities."
+
+  - id: NGBOSS-REQ-023
+    title: Cryptographic dependency inventory and managed transition
+    domain: cross_domain
+    type: security
+    status: under_research
+    statement: "The operating environment shall maintain an attributable inventory of cryptographic mechanisms and dependencies used by managed services, network functions, applications, identities, communications and records, and support risk-based assessment and controlled migration between approved cryptographic mechanisms."
+    rationale: "GSMA and ATIS guidance identifies cryptographic inventory, risk-based migration, hybrid approaches, PKI readiness and supplier coordination as elements of post-quantum transition planning."
+    origin: technical_derived
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-020, EVD-021]
+      research_questions: []
+      scenarios: []
+    actors: [network_operator, service_provider, security_owner, infrastructure_provider, supplier]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-020, NGBOSS-REQ-021]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2026-02-06"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Programme-level hypothesis for cryptographic dependency discovery and migration governance across telecom services and systems."
+      rationale: "Two telecommunications sources in 2026 identify migration planning and cryptographic inventory concerns. No named operator estate has been assessed."
+      evidence_refs: [EVD-020, EVD-021]
+      limitations: ["Guidance does not establish a universal legal deadline or prove operator readiness.", "Detailed requirements for customer records, communications, PKI and supplier contracts require further research."]
+  - id: NGBOSS-REQ-024
+    title: Governed lifecycle and authority for network-operation agents
+    domain: NG-OSS
+    type: trust
+    status: under_research
+    statement: "The operating environment shall govern each network-operation agent through an attributable lifecycle and enforce context-, task- and impact-scoped authority for agent interactions and actions, including delegation, approval, escalation, containment, revocation and outcome evidence."
+    rationale: "The emerging IETF problem statement identifies agent lifecycle and human-agent and agent-agent interaction gaps. Telecom-focused analysis highlights unique identity, bounded permissions, graduated autonomy, containment and action audit."
+    origin: composite
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-022, EVD-023]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-005, NGBOSS-SCN-008]
+    actors: [network_operator, software_agent, human_operator, security_owner, service_provider]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-020, NGBOSS-REQ-021]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-08"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Network-operation agent lifecycle and authority; does not prescribe a universal autonomy level."
+      rationale: "Sources identify a current problem space and control recommendations, but the IETF document is an Internet-Draft and no operator implementation has been assessed."
+      evidence_refs: [EVD-022, EVD-023]
+      limitations: ["The Internet-Draft is work in progress.", "Advisory recommendations are not a formal standard or empirical operator baseline."]
+  - id: NGBOSS-REQ-025
+    title: Network API commercial lifecycle and revenue traceability
+    domain: NG-BSS
+    type: functional
+    status: under_research
+    statement: "The business operating environment shall support network capability products from discovery and qualification through developer and enterprise onboarding, offer, contract, entitlement, consumption, charging, invoicing, partner settlement and dispute resolution, preserving traceability between commercial terms, invocation evidence and recognised revenue."
+    rationale: "GSMA analysis identifies a gap between API awareness or usage and operator revenue, and states certification alone does not establish enterprise demand, onboarding, production use or recurring usage. Vendor-associated analysis adds a lower-confidence modernization concern."
+    origin: composite
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-027, EVD-028, EVD-029]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-005, NGBOSS-SCN-008]
+    actors: [network_operator, api_provider, api_aggregator, developer, enterprise_customer, commercial_partner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-022]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-04-22"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Commercial lifecycle of network capability products and partner-mediated API consumption."
+      rationale: "Two GSMA sources identify the commercial conversion gap; vendor-associated material requires independent corroboration. No operator monetisation estate has been assessed."
+      evidence_refs: [EVD-027, EVD-028, EVD-029]
+      limitations: ["Market-level analysis does not establish a universal revenue problem.", "Legacy platform rigidity requires corroboration from operator disclosures and procurement evidence."]

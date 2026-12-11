@@ -52,3 +52,95 @@ needs:
       scope_limitations:
         - "Only 13 operators were surveyed."
         - "The full report is commercially restricted and the public summary is limited."
+  - id: NGBOSS-NEED-003
+    title: Accurate and current physical network records
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: surveyed_telecommunications_operator_decision_makers
+      name: Senior telecom decision-makers in the IQGeo Ground Truth Survey 2026
+      population_or_context: "Vanson Bourne survey of 500 senior decision-makers at telecom operators in the US, Canada and UK, commissioned by IQGeo. Self-reported and geographically bounded."
+      jurisdiction: [US, CA, UK]
+    statement: "The survey reports only 13% say more than three-quarters of network records are accurate, all respondents report some business impact from inaccurate physical network data, and 7% say updates occur immediately after field work."
+    interpretation: "Evidence of a reported challenge in physical network record quality and update latency. It does not establish the condition of every operator or of logical and virtual inventory."
+    source_refs: [SRC-024]
+    evidence_refs: [EVD-024]
+    first_observed_at: "2026-10-08"
+    last_observed_at: null
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-021]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "Recent survey reports material impacts across its respondent sample, but sponsor, self-reporting and geography limit generalisation. No named operator estate has been assessed."
+      scope_limitations: ["Vendor-commissioned survey; self-reported rather than physical audit.", "Evidence relates primarily to physical network records."]
+  - id: NGBOSS-NEED-004
+    title: Governable post-quantum cryptographic migration
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_industry_and_network_operators
+      name: GSMA and ATIS telecommunications migration guidance
+      population_or_context: "Industry guidance addresses migration across network, OSS/BSS, cloud, device, PKI and inter-operator dependencies; it is not a survey of operator implementation."
+      jurisdiction: [multi_market]
+    statement: "GSMA and ATIS guidance identifies cryptographic inventory, risk-based prioritisation, hybrid migration, PKI readiness, supplier dependencies and inter-operator coordination as migration-planning concerns."
+    interpretation: "The industry has articulated a need to plan and govern cryptographic migration across a distributed and long-lived technology estate. No named operator is inferred to be unprepared."
+    source_refs: [SRC-020, SRC-021]
+    evidence_refs: [EVD-020, EVD-021]
+    first_observed_at: "2026-02-06"
+    last_observed_at: "2026-11-18"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-023]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "Two telecommunications industry sources in 2026 identify migration planning and cryptographic inventory concerns. They do not assess operator-specific implementation."
+      scope_limitations: ["Guidance does not establish a universal legal deadline.", "No operator-specific cryptographic estate has been assessed."]
+  - id: NGBOSS-NEED-005
+    title: Identity, authority and control for autonomous network agents
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_industry_and_standards_community
+      name: IETF AI-native network operations draft and Protiviti telecom analysis
+      population_or_context: "An Internet-Draft identifies agent lifecycle and interaction gaps; Protiviti provides telecom-focused advisory analysis. Neither is a representative operator survey."
+      jurisdiction: [multi_market]
+    statement: "Public technical and professional analysis identifies the need to govern network-agent lifecycle, human-agent and agent-agent interactions, unique identity, bounded permissions, containment and action audit."
+    interpretation: "This establishes an emerging problem space, not proof of scaled autonomous network operations or a universal implementation gap."
+    source_refs: [SRC-022, SRC-023]
+    evidence_refs: [EVD-022, EVD-023]
+    first_observed_at: "2026-12-08"
+    last_observed_at: "2026-12-09"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-020, NGBOSS-REQ-024]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "Recent sources identify concrete governance and standardisation concerns. The IETF document is work in progress and the advisory article is not empirical evidence of operator implementation."
+      scope_limitations: ["No operator agent deployment or control environment has been assessed.", "The IETF document is an Internet-Draft."]
+  - id: NGBOSS-NEED-006
+    title: Commercial conversion of network API capabilities into recurring revenue
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_operators_and_network_api_ecosystem
+      name: GSMA Open Gateway analysis and GSMA member contribution
+      population_or_context: "Public industry analysis describes gaps between API awareness or use, certification, enterprise buying and operator revenue; it does not establish the performance of every operator or API."
+      jurisdiction: [multi_market]
+    statement: "GSMA publications identify modest operator revenue despite enterprise API interest and use, and state that certification alone does not establish demand, developer onboarding, production deployment or repeat usage."
+    interpretation: "The commercialisation challenge spans product definition, buyer qualification, onboarding, contracts, entitlements, usage attribution, pricing and revenue realisation."
+    source_refs: [SRC-027, SRC-028]
+    evidence_refs: [EVD-027, EVD-028]
+    first_observed_at: "2026-04-22"
+    last_observed_at: "2026-09-08"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-025]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "Two GSMA sources in 2026 identify a commercial conversion gap. They do not assess an individual operator monetisation platform."
+      scope_limitations: ["Market-level findings do not establish a universal operator revenue problem.", "The member contribution is an attributed perspective."]
