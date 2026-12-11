@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-baseline_id: NGBOSS-BASELINE-2026-12-11-002
+baseline_id: NGBOSS-BASELINE-2026-12-11-003
 as_of_date: "2026-12-11"
 baseline_scope: "Programme-level research hypotheses derived from the public evidence currently indexed. This is not an assessment of a named operator or deployed product estate."
 requirements:
@@ -327,3 +327,144 @@ requirements:
       rationale: "An issuer filing and independent auditor's key audit matter provide direct evidence of multi-system revenue controls; regulator and consumer research add customer-facing context. No operator revenue platform has been assessed."
       evidence_refs: [EVD-034, EVD-036, EVD-037]
       limitations: ["The SK Telecom audit matter does not establish misstatement or control failure.", "Consumer complaint survey results are not population-wide billing-error rates.", "The FCC NPRM is not a final rule."]
+
+  - id: NGBOSS-REQ-029
+    title: Multi-party usage attribution and financial reconciliation
+    domain: cross_domain
+    type: information
+    status: under_research
+    statement: "The operating environment shall preserve attributable, time-aware and integrity-protected evidence of capability reservation, invocation and consumption across participating providers, and support reconciliation of those events to commercial entitlements, charges, invoices, partner settlements and disputes."
+    rationale: "Composed services may involve multiple networks, infrastructure owners, aggregators and service providers. The programme needs to establish event authority, provenance, duplicate and missing-record handling, attribution and financial reconciliation across those boundaries."
+    origin: technical_derived
+    derived_from:
+      change_drivers: [heterogeneous_infrastructure, ecosystem_operating_models, programmable_services, agentic_execution]
+      evidence: [EVD-038, EVD-040]
+      research_questions: [RQ-DISTRIBUTED-USAGE-01, RQ-DISTRIBUTED-USAGE-02, RQ-DISTRIBUTED-USAGE-03]
+      scenarios: []
+    actors: [customer, service_provider, network_operator, infrastructure_owner, api_aggregator, billing_provider, settlement_provider, finance_controller, software_agent]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-028]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Cross-provider programme-level requirement hypothesis. No canonical event model or charging architecture is prescribed."
+      rationale: "Existing research establishes revenue evidence complexity and API ecosystem development. Specific distributed usage-record and settlement mechanics require further authoritative standards research."
+      evidence_refs: [EVD-038, EVD-040]
+      limitations: ["The current tranche does not yet provide detailed 3GPP charging-record analysis.", "No operator implementation has been assessed."]
+  - id: NGBOSS-REQ-030
+    title: Ecosystem offer, partner and commercial lifecycle orchestration
+    domain: NG-BSS
+    type: functional
+    status: under_research
+    statement: "The business operating environment shall support discovery, qualification, composition, commercialisation and lifecycle management of offers involving multiple providers and partner capabilities, including role, entitlement, consent, contractual terms, pricing, revenue allocation, settlement and exit or substitution."
+    rationale: "Network API ecosystems and converged communications markets create opportunities for multi-party offers, but technical exposure alone does not establish a viable commercial lifecycle. The provider must manage partner economics and customer rights as first-class concerns."
+    origin: composite
+    derived_from:
+      change_drivers: [ecosystem_operating_models, programmable_services, platform_convergence]
+      evidence: [EVD-038, EVD-039, EVD-040]
+      research_questions: [RQ-PROVIDER-ECOSYSTEM-01, RQ-PROVIDER-ECOSYSTEM-02]
+      scenarios: []
+    actors: [enterprise_customer, consumer, service_provider, network_operator, infrastructure_owner, content_provider, marketplace_operator, commercial_partner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-025, NGBOSS-REQ-028, NGBOSS-REQ-029]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Candidate business requirement for multi-party service propositions. Does not prescribe a marketplace, platform or ownership model."
+      rationale: "OECD, Deloitte and GSMA sources establish the strategic context for cross-layer competition and network capability ecosystems, but do not prove the commercial design or demand."
+      evidence_refs: [EVD-038, EVD-039, EVD-040]
+      limitations: ["Partner incentives, regulatory constraints and customer willingness to pay remain open.", "No named provider implementation has been assessed."]
+  - id: NGBOSS-REQ-031
+    title: Outcome-level service commitment and assurance across provider boundaries
+    domain: integrated
+    type: resilience
+    status: under_research
+    statement: "The operating environment shall represent and coordinate outcome-level service commitments across participating providers, including service dependencies, measurable objectives, responsibility boundaries, resource constraints, exceptions, recovery actions, customer communication and evidence of delivered outcomes."
+    rationale: "Connected mobility, distributed AI and enterprise services combine capabilities from multiple infrastructure and service providers. A customer outcome may depend on parties that do not share a single operational or commercial owner."
+    origin: composite
+    derived_from:
+      change_drivers: [heterogeneous_infrastructure, ecosystem_operating_models, distributed_compute, outcome_oriented_services]
+      evidence: [EVD-041, EVD-043, EVD-044, EVD-045]
+      research_questions: [RQ-OUTCOME-ORCHESTRATION-01, RQ-OUTCOME-ORCHESTRATION-02]
+      scenarios: []
+    actors: [enterprise_customer, service_integrator, network_operator, cloud_provider, edge_provider, infrastructure_owner, application_provider, service_assurance_owner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-024, NGBOSS-REQ-029, NGBOSS-REQ-030]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Cross-provider outcome assurance hypothesis. Safety-critical and regulated outcomes require domain-specific assurance beyond this programme-level statement."
+      rationale: "Public mobility and edge-service programme material demonstrates multi-party dependencies, while provider AI infrastructure analysis highlights distributed resource roles. Customer demand and responsibility allocation remain unvalidated."
+      evidence_refs: [EVD-041, EVD-043, EVD-044, EVD-045]
+      limitations: ["Research project activity does not establish commercial deployment.", "No safety or liability regime is specified."]
+  - id: NGBOSS-REQ-032
+    title: Governed AI-assisted innovation and service realisation
+    domain: cross_domain
+    type: trust
+    status: under_research
+    statement: "The operating environment shall support AI-assisted opportunity discovery, proposition design, feasibility analysis, service composition, integration, validation, deployment and continuous improvement with traceable inputs, decision provenance, explicit authority, human approval where required, and evidence of technical, commercial, regulatory and operational assurance."
+    rationale: "AI may compress analysis, design and integration work, but it cannot replace accountable approval, physical deployment, commercial validation, safety assurance or regulatory authorisation. The lifecycle must preserve evidence and responsibility as autonomy increases."
+    origin: technical_derived
+    derived_from:
+      change_drivers: [agentic_execution, AI_native_operations, ecosystem_operating_models]
+      evidence: [EVD-038, EVD-041, EVD-042, EVD-043]
+      research_questions: [RQ-ACCELERATED-INNOVATION-01, RQ-ACCELERATED-INNOVATION-02]
+      scenarios: []
+    actors: [product_manager, enterprise_architect, software_agent, human_approver, service_provider, commercial_partner, risk_owner, operations_owner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-020, NGBOSS-REQ-024, NGBOSS-REQ-030, NGBOSS-REQ-031]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Candidate cross-domain lifecycle requirement. AI autonomy, human approval and assurance controls must be proportionate to risk and legal role."
+      rationale: "The evidence supports the strategic convergence of AI infrastructure and ecosystem services. The proposed lifecycle is a research hypothesis requiring operational and economic validation."
+      evidence_refs: [EVD-038, EVD-041, EVD-042, EVD-043]
+      limitations: ["No claim is made that AI can eliminate physical, regulatory or accountable human steps.", "No existing provider innovation lifecycle has been assessed."]

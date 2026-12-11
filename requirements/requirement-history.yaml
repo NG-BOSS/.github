@@ -106,3 +106,36 @@ history:
     new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
     reason: "Initial baseline based on an issuer filing and auditor key audit matter, consumer complaints research and a US billing rulemaking proposal."
     evidence_refs: [EVD-034, EVD-036, EVD-037]
+
+  - event_id: NGBOSS-RHE-012
+    requirement_ref: NGBOSS-REQ-029
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from converged market and network API evidence; authoritative distributed charging and usage-record research remains open."
+    evidence_refs: [EVD-038, EVD-040]
+  - event_id: NGBOSS-RHE-013
+    requirement_ref: NGBOSS-REQ-030
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from OECD, Deloitte and GSMA public research on converged markets, operator economics and network capability ecosystems."
+    evidence_refs: [EVD-038, EVD-039, EVD-040]
+  - event_id: NGBOSS-RHE-014
+    requirement_ref: NGBOSS-REQ-031
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from public AI infrastructure and connected mobility or edge-service programme evidence."
+    evidence_refs: [EVD-041, EVD-043, EVD-044, EVD-045]
+  - event_id: NGBOSS-RHE-015
+    requirement_ref: NGBOSS-REQ-032
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis on AI-assisted service realisation, retaining accountable assurance and human authority."
+    evidence_refs: [EVD-038, EVD-041, EVD-042, EVD-043]

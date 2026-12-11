@@ -105,3 +105,13 @@ Research should connect these domains rather than treat them as isolated technol
 7. Revisit earlier conclusions when new evidence materially changes the picture.
 
 No target architecture or normative requirement is approved solely by this Stage 1 research package.
+
+## Expanded research tranche: provider ecosystem and outcome orchestration
+
+The 11 December 2026 tranche expands Stage 1 across three connected workstreams: distributed usage and financial evidence; the future provider's competitive and ecosystem position; and enterprise outcome orchestration with AI-assisted innovation-to-realisation. See the [research dossier](research-dossiers/2026-12-11-provider-ecosystem-and-outcome-orchestration.md).
+
+The tranche introduces public evidence EVD-038–045, industry needs NGBOSS-NEED-011–013 and candidate requirements NGBOSS-REQ-029–032. These are strategic and operating hypotheses, not approved requirements or proof of market demand. All four new requirements remain under research and satisfaction not assessed.
+
+The provider-moat hypotheses include infrastructure reach, distributed compute, trusted identity, context, ecosystem orchestration, assured delivery and commercial integration. Each must be tested against customer willingness to pay, partner economics, margin, capital intensity, regulatory constraints and competing capabilities. The research explicitly distinguishes ecosystem transaction value from provider revenue, partner revenue, contribution margin, capital employed and customer value.
+
+No organisation or participant is to be contacted. This tranche is public-documentary research only.
