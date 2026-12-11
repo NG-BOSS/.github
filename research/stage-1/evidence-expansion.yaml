@@ -745,7 +745,7 @@ evidence:
       - "Industry analysis is not a substitute for named customer procurement evidence."
     observed_at: "2026-12-11"
     claim_scope: "GSMA Open Gateway network API monetisation analysis, 22 April 2026."
-    claim_maturity: emerging
+    claim_maturity: measured
     research_domains: [network_api_commerce, operator_economics, enterprise_procurement]
   - id: EVD-053
     title: "Open Gateway has achieved broad operator and channel-partner alignment"
