@@ -26,6 +26,6 @@ Do not infer that a requirement is unmet from a public ambition, strategy announ
 
 ## Baseline and history
 
-The programme requirement baseline demonstrates dated, evidence-linked candidate requirements. The requirement history records material changes without erasing previous assessments.
+The [programme requirement baseline](requirement-baseline.yaml) demonstrates dated, evidence-linked candidate requirements. The [requirement history](requirement-history.yaml) records material changes without erasing previous assessments.
 
-See the public evidence method and research corpus model for source attribution, temporal rules and traceability.
+See the [public evidence method](../research/stage-1/public-evidence-method.md) and [research corpus model](../research/corpus-model.md) for source attribution, temporal rules and traceability.
