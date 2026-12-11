@@ -1,83 +1,104 @@
-# Stage 1: Outside-in landscape and ambition research
+# Stage 1: Outside-in landscape, industry needs and future requirements research
 
-**Status:** Secondary research baseline plus preliminary stakeholder and operating-case research  
-**Research cut-off:** 8 December 2026  
-**Maturity:** Preliminary. This is not validated industry consensus, approved target architecture or normative requirements.
+**Status:** Public documentary and secondary research baseline, with preliminary operating scenarios  
+**Research baseline:** 11 December 2026  
+**Maturity:** Preliminary and evolving. Findings are not validated industry consensus, approved target architecture or accepted normative requirements.
 
 ## Purpose
 
-Establish a traceable account of external changes affecting telecommunications businesses, service ecosystems and operational environments. Identify stakeholder ambitions, constraints and unresolved questions before deriving future experiences, capabilities, responsibilities or software requirements.
+Establish a dated, traceable account of external technological, economic, regulatory, security and operating-environment changes, alongside the needs, challenges, ambitions, obligations and outcomes publicly expressed or demonstrated by telecommunications organisations, enterprise customers, infrastructure providers, suppliers, regulators and other ecosystem participants.
 
 Stage 1 is deliberately outside-in. It does not take an existing BSS/OSS taxonomy, the NG-BOSS eight-system specification, TM Forum ODA or another industry architecture as its conceptual starting point. Existing models may be examined later as comparative evidence.
 
+Public documentary research is a primary method. Corporate disclosures, regulatory filings, court records, procurement documents, public incident reports, standards, technical research, market studies and product/deployment documentation may be used without organisational permission. Interviews and private access are optional supplementary methods, not programme dependencies.
+
 ## Research discipline
 
-Each record distinguishes evidence, interpretation, hypothesis and implication. Confidence is not importance. Conflicting evidence must be retained. Vendor, consultancy and industry-association material must be labelled by provenance and perspective. Public case studies are not representative samples of the market.
+Each material claim distinguishes:
+- The public source and its provenance.
+- The bounded evidence claim supported by that source.
+- The organisation, population or actor to which the claim is attributed.
+- Researcher interpretation and potential operating implications.
+- Corroborating, qualifying and contradictory evidence.
+- Publication, event, effective, first-observed and revalidation dates.
+- Confidence, scope, limitations and unresolved questions.
+
+A public statement establishes what its author or reported population said. It does not automatically prove that a capability has been delivered, that an outcome has been achieved, that a requirement is unmet, or that a claim is representative of the industry.
 
 ## Research assets
 
 | Asset | Purpose |
 |---|---|
-| [Source register](source-register.yaml) and [source expansion](source-expansion.yaml) | Provenance, dates, source type, perspective and limitations |
-| [Evidence register](evidence-register.yaml) and [evidence expansion](evidence-expansion.yaml) | Atomic observations, interpretations and implications |
-| [Change-driver assessment](change-driver-assessment.yaml) | Cross-domain external forces and uncertainties |
-| [Stakeholder ambitions](stakeholder-ambitions.yaml) | Initial ambition and tension hypotheses |
-| [Research questions](research-questions.yaml) and [research agenda](research-agenda.yaml) | Questions and six prioritised work packages |
-| [Cross-cutting tensions](cross-cutting-tensions.yaml) | Unresolved tensions to test |
-| [Stakeholder evidence protocol](stakeholder-evidence-protocol.md) | Evidence classes, claim maturity, sampling and quality controls |
-| [Interview guides](interview-guides.md) and [sampling framework](sampling-framework.yaml) | Primary research instruments |
-| [Operating scenario catalogue](operating-scenarios.yaml) | Eight proposed cross-ecosystem operating scenarios |
-| [Case study method](case-study-method.md) | Case selection, evidence handling and scenario assessment rules |
-| [Case study source register](case-study-sources.yaml) | Public case source provenance and limitations |
-| [Industry case register](industry-case-register.yaml) | Initial case inventory and scenario-level assessments |
-| [Scenario validation agenda](scenario-validation-agenda.yaml) | Prioritised evidence gaps and counter-evidence to seek |
-| [Primary case reconstruction protocol](primary-case-reconstruction-protocol.md) | Method for reconstructing real operating events, decisions and evidence |
-| [Primary case workbench](primary-case-reconstruction/README.md) | Three planned case records for enterprise accountability, provider substitution and usage disputes |
-| [Primary case schema](../../schemas/primary-case-reconstruction.schema.json) | Machine validation of primary case records |
-| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Recruitment, case access, role coverage, verified public routes and candidate screening |
-| [Industry case schema](../../schemas/industry-case-register.schema.json) | Machine validation of the case register |
-| [Operating scenario schema](../../schemas/operating-scenario-catalog.schema.json) | Machine validation of scenario catalogue |
+| Source register and source expansion | Canonical source provenance, publication/access dates, perspective and limitations |
+| Evidence register and evidence expansion | Atomic observations, attributed claims, interpretations and implications |
+| Industry needs register | Publicly expressed expectations, ambitions, requirements and challenges |
+| Public evidence method | Public source types, attribution, legal/filing interpretation, corroboration and temporal rules |
+| Research corpus model | Canonical record chain, identifiers, ownership and temporal integrity |
+| Change-driver assessment | Cross-domain external forces and uncertainties |
+| Stakeholder ambitions | Initial ambition and tension hypotheses |
+| Research questions and research agenda | Questions and prioritised work packages |
+| Cross-cutting tensions | Unresolved tensions to test |
+| Operating scenario catalogue | Proposed cross-ecosystem operating scenarios |
+| Industry case register | Public case inventory and scenario-level assessments |
+| Primary case reconstruction | Optional documentary case workbench |
+| Fieldwork recruitment workbench | Optional supplementary primary-research preparation; not a prerequisite |
 
-## Preliminary case synthesis
+## Two complementary research streams
 
-- **Network APIs:** GSMA reports multi-market Open Gateway participation and commercial API launches, and maintains a use-case catalogue. This supports the existence of a growing channel-mediated API ecosystem, but does not establish recurring demand, revenue or end-to-end accountability.
-- **Terrestrial and satellite connectivity:** Virgin Media O2 announced a commercial direct-to-device satellite service in the UK with explicit device, application and service constraints. Other public material describes demonstrations and partnerships, not equivalent commercial maturity.
-- **Agentic operations:** Google Cloud describes agent deployments at One NZ; GSMA Foundry documents multi-agent network operations at China Mobile. These are bounded operational cases, and authority, safety and outcome evidence need operator-side validation.
-- **Incident diagnosis:** TM Forum reports a Singtel controlled-production case with faster diagnosis and recovery, while retaining human decision and execution of corrective action. This is evidence of assisted investigation, not broad autonomous remediation.
+### Technology and environmental drivers
 
-Public evidence does not yet establish a complete multi-provider enterprise outcome contract, provider substitution with preserved accountability, autonomous agent-to-network commercial transactions, or failure and recourse patterns for agentic actions.
+Research advances and constraints in AI and agentic systems, cryptography and post-quantum migration, network and infrastructure evolution, cloud and edge, non-terrestrial connectivity, programmable capabilities, cybersecurity, regulation, economics, energy and resilience.
 
-## Current research priorities
+### Publicly expressed industry needs and challenges
 
-1. Enterprise service composition and accountability: obtain contracts, provider responsibility allocation, fulfilment and customer outcome evidence.
-2. Cross-provider incident coordination: reconstruct detection, customer impact, escalation, evidence exchange, remediation and recovery.
-3. Provider substitution: examine portability, transition risk, continuity, commercial penalties and liability.
-4. Resource constraints: examine capacity allocation under competing service commitments, cost, energy and resilience priorities.
-5. Terrestrial/NTN continuity: validate eligibility, transition, charging, support and incident arrangements beyond launch announcements.
-6. Agentic authority and recovery: obtain operator-side evidence on identity, delegation, execution scope, approvals, rollback, audit and recourse.
+Research what organisations and market participants say and demonstrate through public corporate disclosures, annual reports, financial filings, investor communications, regulatory submissions, consultation responses, court proceedings, tenders, procurement specifications, incident disclosures, security advisories, product documentation and public deployments.
 
-For every case, seek disconfirming evidence and perspectives missing from public announcements. Do not infer prevalence from the case inventory.
+Capture declared ambitions separately from formal obligations, documented challenges, procurement requirements, adjudicated findings and measured outcomes.
 
-## Primary case reconstruction and access
+## Temporal requirement baseline
 
-The primary-case workbench addresses material gaps left by public case evidence. The [reconstruction workbench](primary-case-reconstruction/README.md) holds three primary capture plans and a [documentary reconstruction dossier](primary-case-reconstruction/documentary-case-reconstruction.md) with source-qualified chronologies for PCR-001 to PCR-003. The [fieldwork recruitment workbench](fieldwork-recruitment/README.md) now includes a staged access plan, organisation/role longlist, candidate-linked access register and draft outreach instruments. These are preparation assets only: no participant or organisation has been contacted, access secured, or consent requested.
+The programme maintains separate assessments for:
+- Requirement lifecycle: proposed, under research, reviewed, accepted, rejected or superseded.
+- Currency: emerging, current, historical, unknown or not applicable.
+- Satisfaction: not assessed, unmet, partially met, met, contested or not applicable.
+- Future significance: increasing, stable, transforming, declining or uncertain.
+- Confidence: low, medium, high or to be assessed.
 
-## Research sequence
+The first dated baseline is in the programme requirement baseline, with changes preserved in requirement history. A public statement or strategic ambition is not sufficient evidence that a requirement is unmet. Satisfaction requires evidence about a defined system, organisation, scope and time period.
 
-1. Complete stakeholder evidence collection and scenario validation.
-2. Expand and diversify evidence, especially primary operator, enterprise customer, developer, infrastructure-provider and regulator material.
-3. Identify contradictions and structural tensions.
-4. Separate near-term realities (0–3 years), medium-term transitions (3–7 years) and longer-horizon possibilities (7–12+ years).
-5. Produce reviewed findings with explicit confidence and traceability before Stage 2 experience design.
+## Preliminary research priorities
+
+1. Operator economics, enterprise outcomes and the changing role of telecommunications providers.
+2. Network capability exposure, API commercialisation and machine/agent consumers.
+3. Agent identity, authority, security, auditability and operational recovery.
+4. Network inventory, resource state, cloud-native lifecycle and multi-provider reconciliation.
+5. Cryptographic agility, post-quantum migration, identity and protection of long-lived records and communications.
+6. Service composition, customer identity, revenue management, usage attribution, charging and settlement.
+7. Federated service responsibility, assurance, continuity, resilience, energy and resource trade-offs.
+
+Research should connect these domains rather than treat them as isolated technology topics. For example, an agent invoking a network capability creates linked questions about identity, delegated authority, inventory state, service eligibility, commercial entitlement, usage evidence, charging and audit records.
 
 ## Interpretation guardrails
 
 - A standards roadmap is not a commercial deployment forecast.
-- An API launch is not proof of sustained demand or revenue.
-- An automation deployment is not proof of safe autonomy across business and operational boundaries.
-- A coverage extension is not automatically seamless application continuity.
-- An announced partnership is not proof of integrated operational execution.
-- Regulatory obligations require jurisdiction, scope, applicability and effective-date analysis.
+- A corporate ambition is not proof of delivered capability.
+- A survey expectation is not a procurement commitment or universal market requirement.
+- A pleading is an allegation, not a judicial finding.
+- A settlement is not an admission unless the public record expressly establishes that.
+- A regulatory proposal is not an effective obligation; record jurisdiction, scope and effective date.
+- A product announcement or proof of concept is not proof of scaled production operation.
+- A source's publication date is not necessarily the date the underlying need arose.
+- Do not infer that a requirement is unmet without evidence about the relevant implementation.
 - Do not infer future software boundaries from current product packaging or organisational silos.
 
-No capability model, target architecture or normative requirement is approved by this research package.
+## Research sequence
+
+1. Expand and maintain the public source and evidence corpus across all research domains.
+2. Capture publicly expressed industry needs and documented challenges with explicit attribution.
+3. Synthesize cross-source patterns, contradictions, dependencies and evidence gaps.
+4. Derive operating scenarios and candidate capabilities from the combined evidence.
+5. Establish dated candidate requirement baselines and revalidate them as evidence changes.
+6. Interpret shared findings separately for NG-BSS and NG-OSS while preserving cross-domain dependencies.
+7. Revisit earlier conclusions when new evidence materially changes the picture.
+
+No target architecture or normative requirement is approved solely by this Stage 1 research package.
