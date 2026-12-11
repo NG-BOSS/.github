@@ -1,3 +1,513 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+research_cutoff: "2026-12-11"
+extends: research/stage-1/source-register.yaml
+sources:
+  - id: SRC-011
+    title: "The B2B pulse for telcos: Six strategic imperatives to win in connectivity and beyond"
+    publisher: "Capgemini Research Institute"
+    url: "https://www.capgemini.com/insights/research-library/b2b-in-telco-2026/"
+    publication_date: "2026-02"
+    accessed_date: "2026-12-08"
+    source_type: enterprise_customer_survey_and_interviews
+    perspective: "Enterprise customer expectations across 13 countries and sectors; 1,100 organisations and 15+ executive interviews"
+    supports: [EVD-011]
+    limitations:
+      - "Research commissioned and published by a services and technology consultancy; inspect detailed methodology and question wording."
+      - "Surveyed expectations are not equivalent to procurement behaviour or realised operator performance."
+  - id: SRC-012
+    title: "2026 Global Telecommunications Industry Outlook"
+    publisher: "Deloitte Center for Technology, Media & Telecommunications"
+    url: "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-telecom-outlooks/telecommunications-industry-outlook.html"
+    publication_date: "2026-02-18"
+    accessed_date: "2026-12-08"
+    source_type: "industry_outlook_and_analysis"
+    perspective: "Global telecommunications market and operator economics"
+    supports: [EVD-012]
+    limitations:
+      - "Analyst interpretation; conclusions depend on market definitions and selected datasets."
+      - "Global trends conceal substantial differences among markets and operator types."
+  - id: SRC-013
+    title: "Mobile Net Zero Report 2026"
+    publisher: "GSMA"
+    url: "https://view.gsma.com/mobile-net-zero-2026"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: "industry_association_environmental_research"
+    perspective: "Mobile operator energy consumption, emissions, renewables and supplier value chains"
+    supports: [EVD-013]
+    limitations:
+      - "Industry association data relies partly on operator disclosures, estimates and extrapolations."
+      - "Global averages and sector-level estimates should not be treated as forecasts for an individual operator."
+  - id: SRC-014
+    title: "New Concept Paper on Identity and Authority of Software Agents"
+    publisher: "National Institute of Standards and Technology (NIST), National Cybersecurity Center of Excellence"
+    url: "https://www.nist.gov/news-events/news/2026/02/new-concept-paper-identity-and-authority-software-agents"
+    publication_date: "2026-02-05"
+    accessed_date: "2026-12-08"
+    source_type: "government_cybersecurity_research"
+    perspective: "Identity, authorization and security controls for software and AI agents"
+    supports: [EVD-014]
+    limitations:
+      - "Concept paper describing a proposed project and research questions, not a completed standard or final control baseline."
+      - "Cross-sector guidance requires adaptation to telecom operational safety and commercial authority."
+  - id: SRC-015
+    title: "A Cloud Native Journey for Telecommunication Networks: Components, Applications and Open Challenges"
+    publisher: "ACM Computing Surveys"
+    url: "https://doi.org/10.1145/3801492"
+    publication_date: "2026-04-18"
+    accessed_date: "2026-12-08"
+    source_type: "peer_reviewed_academic_survey"
+    perspective: "Research synthesis on cloud-native telecom network architecture and operations"
+    supports: [EVD-015]
+    limitations:
+      - "A review of technical research does not quantify current adoption across operators."
+      - "Technical portability does not imply operational or commercial substitutability."
+  - id: SRC-016
+    title: "Telecoms operator cloud services for enterprise customers: operator survey"
+    publisher: "Analysys Mason"
+    url: "https://www.analysysmason.com/research/content/reports/cloud-services-survey/"
+    publication_date: "2026-11-25"
+    accessed_date: "2026-12-08"
+    source_type: "operator_survey"
+    perspective: "Survey of 13 telecom operators on enterprise cloud opportunities and customer demand"
+    supports: [EVD-016]
+    limitations:
+      - "Small operator sample; findings should be treated as directional."
+      - "Operator perceptions of customer demand should be tested with enterprise buyers."
+  - id: SRC-017
+    title: "Technology and telecom trends 2026"
+    publisher: "Ericsson Technology Review"
+    url: "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/technology-trends-2026"
+    publication_date: "2026"
+    accessed_date: "2026-12-08"
+    source_type: "vendor_technology_outlook"
+    perspective: "Network vendor perspective on programmable networks, agentic APIs and autonomous operations"
+    supports: [EVD-017]
+    limitations:
+      - "Vendor strategy and technology outlook; claims about future market outcomes are prospective."
+      - "Use as a source of hypotheses, not independent validation of commercial readiness."
+  - id: SRC-018
+    title: "Winning B2B customers in technology and telecommunications"
+    publisher: "McKinsey"
+    url: "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/winning-b2b-customers-in-technology-and-telecommunications"
+    publication_date: "2026-02-26"
+    accessed_date: "2026-12-08"
+    source_type: "enterprise_decision_maker_survey"
+    perspective: "Survey of more than 3,000 enterprise decision-makers across 11 industries and 18 countries"
+    supports: [EVD-018]
+    limitations:
+      - "Consultancy survey and interpretation; review detailed sample and question methodology."
+      - "Broad technology and telecom findings may not isolate telecom provider performance."
+  - id: SRC-019
+    title: "IMT-2030: Technical requirements for the 6G future"
+    publisher: "International Telecommunication Union (ITU)"
+    url: "https://www.itu.int/en/mediacentre/backgrounders/Pages/5G-fifth-generation-of-mobile-technologies.aspx"
+    publication_date: "2026-03-17; updated 2026"
+    accessed_date: "2026-12-08"
+    source_type: "intergovernmental_standards_body_update"
+    perspective: "IMT-2030 standardisation process, usage scenarios and technical requirements"
+    supports: [EVD-019]
+    limitations:
+      - "Technical requirements and standardisation schedules do not establish commercial deployment dates or customer demand."
+      - "Formal approval and subsequent RIT/SRIT evaluation stages remain distinct milestones."
+
+  - id: SRC-020
+    title: "Post Quantum Cryptography for Non-Terrestrial Networks (PQ.07)"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/technologies/security/gsma_resources/post-quantum-cryptography-for-non-terrestrial-networks-pq-07/"
+    publication_date: "2026-02-06"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_technical_guidance"
+    perspective: "Telecommunications guidance on PQC for satellite-to-ground, satellite-to-user and inter-satellite communications"
+    supports: [EVD-020]
+    limitations:
+      - "Guidance is not a binding standard or proof of operator migration."
+
+  - id: SRC-021
+    title: "5G Telecommunication PQC Migration Playbook"
+    publisher: "ATIS"
+    url: "https://atis.org/press-releases/atis-releases-5g-telecommunication-pqc-migration-playbook-a-major-planning-and-execution-guide-for-the-transition-to-post-quantum-cryptography/"
+    publication_date: "2026-11-18"
+    accessed_date: "2026-12-11"
+    source_type: "industry_migration_guidance"
+    perspective: "Telecom migration planning across networks, OSS/BSS, cloud, PKI, devices and suppliers"
+    supports: [EVD-021]
+    limitations:
+      - "Public announcement is not an audit of operator readiness; detailed playbook requires separate review."
+
+  - id: SRC-022
+    title: "The problem statement of AI Native Network Operations, draft-rqd-ainetops-problem-statement-01"
+    publisher: "IETF Datatracker"
+    url: "https://datatracker.ietf.org/doc/draft-rqd-ainetops-problem-statement/01/"
+    publication_date: "2026-12-09"
+    accessed_date: "2026-12-11"
+    source_type: "internet_draft_problem_statement"
+    perspective: "Emerging standardisation problem statement for AI-native network operations"
+    supports: [EVD-022]
+    limitations:
+      - "An Internet-Draft is work in progress, not an approved IETF standard."
+
+  - id: SRC-023
+    title: "Governing the Identity of AI Agents: A Zero Trust Imperative for Telecom"
+    publisher: "Protiviti"
+    url: "https://blog.protiviti.com/2026/12/08/governing-the-identity-of-ai-agents-a-zero-trust-imperative-for-telecom/"
+    publication_date: "2026-12-08"
+    accessed_date: "2026-12-11"
+    source_type: "professional_services_industry_analysis"
+    perspective: "Telecom-specific advisory perspective on agent identity, authority, containment and audit"
+    supports: [EVD-023]
+    limitations:
+      - "Advisory analysis, not a representative survey or binding control standard."
+
+  - id: SRC-024
+    title: "Ground Truth Survey 2026: Telecoms"
+    publisher: "IQGeo; research conducted by Vanson Bourne"
+    url: "https://www.iqgeo.com/news/only-13-of-telecom-operators-say-their-network-data-is-largely-accurate-putting-service-activations-and-ma-at-risk"
+    publication_date: "2026-10-08"
+    accessed_date: "2026-12-11"
+    source_type: "vendor_commissioned_independent_operator_survey"
+    perspective: "500 senior telecom decision-makers in the US, Canada and UK on physical network record accuracy"
+    supports: [EVD-024]
+    limitations:
+      - "Vendor-commissioned and self-reported; geographically limited and not an independent physical audit."
+
+  - id: SRC-025
+    title: "Recommendation ITU-T Y.3094: Digital twin networks, general technical requirements of the model domain in the digital twin layer"
+    publisher: "ITU-T"
+    url: "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-Y.3094-202604-I%21%21PDF-E&lang=e&type=items"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: "international_telecommunication_recommendation"
+    perspective: "Digital twin model requirements for hardware, software, inventory and resource allocation"
+    supports: [EVD-025]
+    limitations:
+      - "Technical recommendation does not establish operator implementation maturity or prescribe a complete BSS/OSS architecture."
+
+  - id: SRC-026
+    title: "From inventory to intelligence: deploying AI at scale in the network"
+    publisher: "TM Forum"
+    url: "https://inform.tmforum.org/research-and-analysis/ebooks/from-inventory-to-intelligence-deploying-ai-at-scale-in-the-network"
+    publication_date: "2026-09-28"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_research_and_analysis"
+    perspective: "Operator AI deployment barriers and network data foundations"
+    supports: [EVD-026]
+    limitations:
+      - "Industry analysis, not a census; comparative evidence only, not NG-BOSS conceptual foundation."
+
+  - id: SRC-027
+    title: "Why monetisation is the make-or-break challenge for network APIs in 2026"
+    publisher: "GSMA Open Gateway"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/why-monetisation-is-the-make-or-break-challenge-for-network-apis-in-2026/"
+    publication_date: "2026-04-22"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_analysis"
+    perspective: "Network API demand, enterprise usage and operator revenue conversion"
+    supports: [EVD-027]
+    limitations:
+      - "Market-level analysis; not evidence about every operator or API."
+
+  - id: SRC-028
+    title: "After Certification: How MNOs Can Monetise Network APIs"
+    publisher: "GSMA member contribution by GMS"
+    url: "https://www.gsma.com/get-involved/gsma-membership/cn/gsma_resources/after-certification-network-apis/"
+    publication_date: "2026-09-08"
+    accessed_date: "2026-12-11"
+    source_type: "industry_member_commercial_analysis"
+    perspective: "Commercial execution after network API certification"
+    supports: [EVD-028]
+    limitations:
+      - "Attributed member perspective, not a representative survey."
+
+  - id: SRC-029
+    title: "Ericsson Charging and Billing Evolved by Appledore Research"
+    publisher: "Ericsson; Appledore Research"
+    url: "https://www.ericsson.com/en/oss-bss/monetization/charging-and-billing-evolved"
+    publication_date: "2026-09-30"
+    accessed_date: "2026-12-11"
+    source_type: "vendor_published_analyst_research"
+    perspective: "Monetisation platform modernization, charging and billing agility"
+    supports: [EVD-029]
+    limitations:
+      - "Vendor-associated research; claims about legacy rigidity require independent corroboration."
+
+  - id: SRC-030
+    title: "Protecting Consumers From SIM-Swap and Port-Out Fraud: compliance date announcement"
+    publisher: "Federal Communications Commission; Federal Register"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-11-18/html/2026-23522.htm"
+    publication_date: "2026-11-18"
+    accessed_date: "2026-12-11"
+    source_type: "federal_register_final_rule_compliance_announcement"
+    perspective: "47 CFR 52.37 compliance date for US commercial mobile radio service providers; customer notification, account lock/freeze and fraud documentation"
+    supports: [EVD-030]
+    limitations:
+      - "The underlying order was adopted in 2023; this 2026 notice establishes the compliance date. Scope is US wireless providers."
+
+  - id: SRC-031
+    title: "Security breaches: communications networks and services (PECR guidance)"
+    publisher: "UK Information Commissioner's Office"
+    url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/communications-networks-and-services/security-breaches/"
+    publication_date: "2025-08-20"
+    accessed_date: "2026-12-11"
+    source_type: "regulator_guidance"
+    perspective: "UK PECR security breach notification, affected customer notification and breach-log requirements for public electronic communications service providers"
+    supports: [EVD-031]
+    limitations:
+      - "Guidance reflects the Data Use and Access Act change to 72-hour reporting; applicability depends on provider and breach scope."
+
+  - id: SRC-032
+    title: "Sharing data to tackle fraud: Guidance for telecoms providers"
+    publisher: "Comms Council UK, Home Office and Ofcom; ICO input"
+    url: "https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/information-for-industry/scams/guidance/sharing-data-to-tackle-fraud---guidance-for-telecoms-providers.pdf"
+    publication_date: "2026-09-17"
+    accessed_date: "2026-12-11"
+    source_type: "multi_agency_industry_guidance"
+    perspective: "UK cross-provider and cross-sector fraud data sharing, lawful basis, data minimisation, records and correction"
+    supports: [EVD-032]
+    limitations:
+      - "Guidance does not itself create a general legal obligation to share all fraud data; new measures noted in the document have a January 2027 commencement."
+
+  - id: SRC-033
+    title: "47 CFR § 64.2011: Notification of customer proprietary network information security breaches"
+    publisher: "US Government Publishing Office; Code of Federal Regulations"
+    url: "https://www.govinfo.gov/app/details/CFR-2025-title47-vol3/CFR-2025-title47-vol3-sec64-2011"
+    publication_date: "2025-10-01"
+    accessed_date: "2026-12-11"
+    source_type: "codified_federal_regulation"
+    perspective: "Current codified US CPNI breach notification and recordkeeping provision as of the 2025 annual CFR edition"
+    supports: [EVD-033]
+    limitations:
+      - "The 2024 amendments to this section were delayed indefinitely; this record describes the text in force in the cited CFR edition, not the delayed amendment."
+
+  - id: SRC-034
+    title: "Annual Business Report for year ended 31 December 2025 (Form 6-K)"
+    publisher: "SK Telecom Co., Ltd.; filed with US Securities and Exchange Commission"
+    url: "https://www.sec.gov/Archives/edgar/data/1015650/000119312526160182/d103525d6k.htm"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_filing_and_independent_auditor_report"
+    perspective: "Auditor key audit matter for existence and accuracy of wireless service revenue, including activation, cancellation, plan changes, usage aggregation, rating, billing and interfaces; cybersecurity incident customer measures"
+    supports: [EVD-034, EVD-035]
+    limitations:
+      - "Issuer filing includes management disclosures and an independent auditor's key audit matter. A key audit matter is not a finding of misstatement or control failure."
+
+  - id: SRC-035
+    title: "FCC 25-41: Protecting Consumers from Unauthorized Carrier Changes and Related Unauthorized Charges; Truth-in-Billing and Billing Format"
+    publisher: "Federal Communications Commission"
+    url: "https://docs.fcc.gov/public/attachments/FCC-25-41A1.pdf"
+    publication_date: "2025-07-25"
+    accessed_date: "2026-12-11"
+    source_type: "regulatory_notice_of_proposed_rulemaking"
+    perspective: "US proposal to review and modernise slamming and truth-in-billing rules while preserving protections against unauthorised carrier changes and charges"
+    supports: [EVD-036]
+    limitations:
+      - "This is a Notice of Proposed Rulemaking, not a final rule or new binding requirement."
+
+  - id: SRC-036
+    title: "Complaints Handling Tracker 2024: Technical Report and unweighted data tables"
+    publisher: "Ofcom; fieldwork by BVA BDRC"
+    url: "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/data/statistics/2025/complaints-handling/complaints-handling-tracker-2024---technical-report.pdf"
+    publication_date: "2025"
+    accessed_date: "2026-12-11"
+    source_type: "regulator_commissioned_consumer_survey"
+    perspective: "UK consumer complaints survey; 6,321 interviews, with billing and customer service complaint categories and provider crossbreaks"
+    supports: [EVD-037]
+    limitations:
+      - "Survey respondents were selected from people who had complained in the prior six months; subgroup figures must not be interpreted as prevalence among all subscribers."
+
+  - id: SRC-037
+    title: "Competition dynamics in evolving communication markets and the connectivity ecosystem"
+    publisher: "Organisation for Economic Co-operation and Development (OECD)"
+    url: "https://www.oecd.org/en/publications/competition-dynamics-in-evolving-communication-markets-and-the-connectivity-ecosystem_bf651e38-en.html"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "intergovernmental_competition_policy_research"
+    perspective: "Competition, cooperation, vertical integration and contestability across communications, cloud, AI, data centres, satellite and digital services"
+    supports: [EVD-038]
+    limitations:
+      - "Policy analysis is not a market-by-market competition decision or assessment of a named operator."
+      - "The existence of cross-layer competition and cooperation does not establish that a particular provider has a competitive advantage."
+  - id: SRC-038
+    title: "2026 Telecommunications Industry Outlook"
+    publisher: "Deloitte"
+    url: "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-telecom-outlooks/telecommunications-industry-outlook.html"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "professional_services_industry_outlook"
+    perspective: "Telecommunications market economics, B2B growth, network investment and adjacent service opportunities"
+    supports: [EVD-039]
+    limitations:
+      - "Analyst outlook and market estimates depend on assumptions and definitions; they are not operator-specific audited results."
+      - "Opportunity estimates do not establish customer demand, provider profitability or realised returns."
+  - id: SRC-039
+    title: "Open Gateway: State of the Market Report, H1 2026"
+    publisher: "GSMA Intelligence"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsmai-publish-the-latest-open-gateway-state-of-the-market-read-it-to-find-out-valuable-insights/"
+    publication_date: "2026-07-13"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_research"
+    perspective: "Operator participation, common network APIs, channel partners and network capability ecosystem development"
+    supports: [EVD-040]
+    limitations:
+      - "Industry association reporting; participation and API alignment do not establish recurring revenue or end-customer willingness to pay."
+      - "Market maturity and commercial outcomes may vary materially by region and use case."
+  - id: SRC-040
+    title: "The critical bets on the future of telco value creation"
+    publisher: "McKinsey & Company"
+    url: "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-critical-bets-on-the-future-of-telco-value-creation"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "management_consulting_analysis"
+    perspective: "Potential telecommunications provider roles in AI infrastructure and future value creation"
+    supports: [EVD-041]
+    limitations:
+      - "Consulting analysis and survey evidence should be examined for sample, assumptions and market scope."
+      - "Strategic hypotheses do not establish realised operator economics or customer willingness to pay."
+  - id: SRC-041
+    title: "Charting AI Monetisation: The Telco Landscape Report 2026"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/01/AI4I_AI_Monetisation_Models.pdf"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_research"
+    perspective: "Operator AI infrastructure, sovereign AI, GPU, edge inference, AI-RAN and AI-enabled service opportunities"
+    supports: [EVD-042]
+    limitations:
+      - "Industry association research is a strategic signal, not independent proof of demand, commercial viability or profitability."
+      - "Specific report edition and underlying case evidence should be verified before using market estimates."
+  - id: SRC-042
+    title: "Telco AI Cloud strategic vision"
+    publisher: "SoftBank Corp."
+    url: "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260302_03/"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "corporate_strategy_announcement"
+    perspective: "Corporate strategy combining GPU cloud, AI-RAN, edge computing and orchestration of AI and radio resources"
+    supports: [EVD-043]
+    limitations:
+      - "Corporate announcement describes strategy and intended capabilities, not independent validation of production scale, customer demand, utilisation or returns."
+  - id: SRC-043
+    title: "Strategic deployment agenda for connected and automated mobility"
+    publisher: "European Smart Networks and Services Joint Undertaking"
+    url: "https://smart-networks.europa.eu/5g-strategic-deployment-agenda-for-connected-and-automated-mobility-on-roads/"
+    publication_date: "2026-01-08"
+    accessed_date: "2026-12-11"
+    source_type: "public_private_research_programme_agenda"
+    perspective: "Multi-party 5G and future connectivity ecosystem for connected and automated mobility"
+    supports: [EVD-044]
+    limitations:
+      - "Strategic deployment agenda and project activity do not prove broad commercial deployment, safety certification or positive unit economics."
+  - id: SRC-044
+    title: "Turin5Games: 5G edge cloud gaming and immersive experience project"
+    publisher: "European Smart Networks and Services Joint Undertaking project consortium"
+    url: "https://smart-networks.europa.eu/wp-content/uploads/2025/06/sns_tps_brochure_may25_final.pdf"
+    publication_date: "2025-06"
+    accessed_date: "2026-12-11"
+    source_type: "public_research_project_and_trial"
+    perspective: "Use of 5G, edge cloud and immersive technologies in cloud gaming and interactive experiences"
+    supports: [EVD-045]
+    limitations:
+      - "A research project or trial is not evidence of sustained commercial adoption, profitability or broad market demand."
+
+  - id: SRC-045
+    title: "3GPP TS 32.240 V19.5.0: Charging architecture and principles"
+    publisher: "3GPP / ETSI"
+    url: "https://www.etsi.org/deliver/etsi_ts/132200_132299/132240/19.05.00_60/ts_132240v190500p.pdf"
+    publication_date: "2026-10"
+    accessed_date: "2026-12-11"
+    source_type: international_telecommunications_technical_specification
+    perspective: "Release 19 charging architecture and inter-PLMN settlement"
+    supports: [EVD-046]
+    limitations: ["Scope is 3GPP charging and inter-PLMN accounting, not all digital ecosystem transactions.", "Specification does not prove deployment."]
+  - id: SRC-046
+    title: "3GPP TS 32.255 V18.9.0: 5G data connectivity domain charging"
+    publisher: "3GPP / ETSI"
+    url: "https://www.etsi.org/deliver/etsi_ts/132200_132299/132255/18.09.00_60/ts_132255v180900p.pdf"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: international_telecommunications_technical_specification
+    perspective: "5G CHF CDR generation, partial records and sequence"
+    supports: [EVD-047]
+    limitations: ["Applies to 5G data connectivity charging.", "Does not define universal cross-provider correlation."]
+  - id: SRC-047
+    title: "GSMA Billing and Charging Evolution"
+    publisher: "GSM Association"
+    url: "https://www.gsma.com/get-involved/working-groups/interoperability-data-specifications-and-settlement-group/billing-and-charging-evolution/"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: industry_association_settlement_process
+    perspective: "Wholesale roaming settlement, reporting, reconciliation and disputes"
+    supports: [EVD-048]
+    limitations: ["Detailed BCE specifications are member-restricted and were not accessed.", "Public overview does not prove market-wide adoption."]
+  - id: SRC-048
+    title: "RFC 2866: RADIUS Accounting"
+    publisher: "Internet Engineering Task Force"
+    url: "https://www.rfc-editor.org/rfc/rfc2866.html"
+    publication_date: "2000-06"
+    accessed_date: "2026-12-11"
+    source_type: internet_standards_track_informational
+    perspective: "Accounting requests, session identifiers and recording acknowledgement"
+    supports: [EVD-049]
+    limitations: ["Older informational protocol with subsequent updates.", "Acknowledgement does not prove measurement truth."]
+  - id: SRC-049
+    title: "ETSI TS 119 511 V1.2.1: Long-term preservation of digital signatures and general data"
+    publisher: "European Telecommunications Standards Institute"
+    url: "https://www.etsi.org/deliver/etsi_ts/119500_119599/119511/01.02.01_60/ts_119511v010201p.pdf"
+    publication_date: "2025-10"
+    accessed_date: "2026-12-11"
+    source_type: trust_services_technical_specification
+    perspective: "Expected evidence duration and cryptographic validity"
+    supports: [EVD-050]
+    limitations: ["Not a telecom retention mandate.", "Retention depends on legal and contractual context."]
+  - id: SRC-050
+    title: "Vodafone Group FY26 Results Presentation"
+    publisher: "Vodafone Group Plc"
+    url: "https://reports.investors.vodafone.com/view/213859904"
+    publication_date: "2026-05"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_financial_results_presentation"
+    perspective: "Group financial performance, Vodafone Business digital services, AI-enabled operational productivity and capital returns"
+    supports: [EVD-051, EVD-054]
+    limitations:
+      - "Issuer-reported figures and management commentary; digital services definitions include reclassifications and do not disclose standalone contribution margin for the whole category."
+      - "Productivity indicators are company-reported operational measures, not independently audited cash savings."
+  - id: SRC-051
+    title: "Why monetisation is the make-or-break challenge for network APIs in 2026"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/why-monetisation-is-the-make-or-break-challenge-for-network-apis-in-2026/"
+    publication_date: "2026-04-22"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_analysis"
+    perspective: "Enterprise demand, API consumption, purchasing power and operator revenue capture"
+    supports: [EVD-052]
+    limitations:
+      - "Industry association analysis; the public article does not disclose operator-level revenue, margins or complete survey methodology."
+      - "Findings describe network APIs and should not be generalised to every digital service category."
+  - id: SRC-052
+    title: "From Ambition to Execution: How Open Gateway Is Scaling the Global API Economy"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/newsroom/article/from-ambition-to-execution-how-open-gateway-is-scaling-the-global-api-economy/"
+    publication_date: "2026-03-04"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_programme_update"
+    perspective: "Operator-group, network and channel-partner participation in a common network API framework"
+    supports: [EVD-053]
+    limitations:
+      - "Participation and alignment counts do not establish API traffic, customer willingness to pay, operator revenue or profitability."
+      - "Programme-wide figures are reported by the initiative sponsor."
+  - id: SRC-053
+    title: "Vodafone H1 FY27 Results Presentation"
+    publisher: "Vodafone Group Plc"
+    url: "https://reports.investors.vodafone.com/view/207932593"
+    publication_date: "2026-11"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_financial_results_presentation"
+    perspective: "Latest reported Business digital-services growth, portfolio mix and regional performance"
+    supports: [EVD-055]
+    limitations:
+      - "Issuer-reported results; category definitions include IoT, cloud, security, SDN and digital solutions."
+      - "Revenue growth does not establish category profitability, incremental cash generation or capital efficiency."
   - id: SRC-054
     title: "T-Mobile USA complaint, T-Mobile USA Inc. v. Lycamobile USA Inc."
     publisher: "King County Superior Court; T-Mobile USA Inc."
