@@ -380,3 +380,72 @@ needs:
       confidence: medium
       rationale: "The source is authoritative for trust-service preservation but does not create a telecom-specific universal retention mandate."
       scope_limitations: ["Retention and admissibility depend on jurisdiction and contract.", "No operator archive assessed."]
+  - id: NGBOSS-NEED-017
+    title: "Economically sustainable growth beyond core connectivity"
+    need_type: market_segment_signal
+    expressed_by:
+      actor_type: telecommunications_service_provider
+      name: "Vodafone Group Plc"
+      population_or_context: "Issuer-reported FY26 and H1 FY27 Business service results, including digital services revenue mix and growth."
+      jurisdiction: [multi_market]
+    statement: "Vodafone reports digital services contributing more than one quarter of Business service revenue, with continued organic growth across SaaS, cloud, security and software-defined networking."
+    interpretation: "This is evidence of a growing adjacent-service portfolio at one large provider. It does not prove attractive margin, capital returns or transferability to other operators."
+    source_refs: [SRC-050, SRC-053]
+    evidence_refs: [EVD-051, EVD-055]
+    first_observed_at: "2026-05"
+    last_observed_at: "2026-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-037]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "Issuer disclosures show revenue scale and growth, but do not establish category-level profitability or capital efficiency."
+      scope_limitations: ["One provider group; category composition differs by reporting period.", "No standalone margin or return on capital for the complete category."]
+  - id: NGBOSS-NEED-018
+    title: "Convert network capability adoption into measurable operator value capture"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_industry_association
+      name: "GSMA Open Gateway analysis"
+      population_or_context: "Public analysis of enterprise demand, developer activity, network API usage and operator monetisation."
+      jurisdiction: [multi_market]
+    statement: "GSMA identifies a gap between enterprise awareness or API usage and operator revenue, with embedded consumption, diffuse value attribution and buyer or channel-partner power affecting monetisation."
+    interpretation: "The challenge concerns commercial conversion and value capture, not only API exposure or technical interoperability. It may generalise to other embedded capabilities, but that wider applicability remains to be tested."
+    source_refs: [SRC-051, SRC-052]
+    evidence_refs: [EVD-052, EVD-053]
+    first_observed_at: "2026-04-22"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-038]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "The monetisation gap is explicitly described by GSMA, but operator-level revenue and margin data remain unavailable in the public source."
+      scope_limitations: ["Network API market only.", "No named operator unit economics or enterprise procurement file assessed."]
+  - id: NGBOSS-NEED-019
+    title: "Translate AI-enabled productivity into verified economic outcomes"
+    need_type: strategic_ambition
+    expressed_by:
+      actor_type: telecommunications_service_provider
+      name: "Vodafone Group Plc"
+      population_or_context: "Public FY26 operating metrics for AI-enabled customer operations, procurement, commercial optimisation, software delivery and energy management."
+      jurisdiction: [multi_market]
+    statement: "Vodafone reports AI-enabled improvements in selected operational measures, including resolution rates, analysis time, sourcing time and software-development productivity."
+    interpretation: "The measures indicate practical deployment and potential productivity value. They do not establish the amount of cost removed, revenue gained, risk reduced or capacity redeployed."
+    source_refs: [SRC-050]
+    evidence_refs: [EVD-054]
+    first_observed_at: "2026-05"
+    last_observed_at: null
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-039]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "Issuer metrics provide operational signals, but causal attribution and realised financial effects are not disclosed."
+      scope_limitations: ["One provider's reported use cases.", "Productivity indicators are not equivalent to cash savings."]

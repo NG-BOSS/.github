@@ -245,3 +245,43 @@ scenarios:
     evidence_refs: [EVD-046, EVD-050]
     assumptions: [retention_basis_defined, data_minimisation_applied]
     validation_needs: [public_preservation_specs, public_audit_or_dispute_material]
+  - id: NGBOSS-SCN-014
+    title: "Evaluate the economics of a multi-provider enterprise outcome"
+    status: proposed
+    time_horizon: near_to_medium_term
+    context: "A provider proposes an enterprise outcome that combines connectivity, identity APIs, cloud or edge compute, security and a specialist application. Each participant has separate costs, commercial terms, service commitments and evidence."
+    trigger: "The enterprise requests a priced outcome and the provider must decide whether to act as prime provider, channel participant or capability supplier."
+    actors: [enterprise_buyer, service_provider, network_operator, cloud_provider, edge_provider, api_aggregator, application_provider, finance_controller, partner_manager]
+    objectives: [quantify_customer_value, model_total_delivery_cost, allocate_partner_value, price_service, assess_risk_adjusted_return]
+    preconditions: [service_scope_defined, provider_cost_inputs_available, partner_terms_estimable, outcome_measurement_agreed]
+    main_flow: [define_customer_outcome, identify_required_capabilities, map_provider_dependencies, estimate_resource_and_delivery_costs, model_partner_and_channel_economics, compare_pricing_options, calculate_contribution_and_capital_returns, define_commitments_and_exclusions, approve_or_decline_proposition]
+    exception_paths: [cost_data_unavailable, partner_price_changes, outcome_not_attributable, customer_value_not_quantifiable, risk_exceeds_tolerance]
+    decision_points: [prime_or_channel_role, fixed_or_consumption_pricing, revenue_share_or_resale, accept_or_decline_margin, fund_or_partner_capability]
+    information_needs: [customer_value_baseline, billable_units, resource_cost, partner_cost, integration_effort, support_cost, risk_cost, capital_employed, contract_terms, renewal_and_churn]
+    control_and_authority_questions: [who_owns_price, who_approves_margin_exception, who_accepts_partner_risk, who_commits_customer_outcome]
+    outcome_measures: [customer_value_realised, gross_margin, contribution_margin, cost_to_serve, return_on_capital, renewal_rate, dispute_rate]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-002, NGBOSS-RQ-018, NGBOSS-RQ-019]
+    evidence_refs: [EVD-051, EVD-052, EVD-055]
+    assumptions: [provider_costs_can_be_estimated, partner_commercial_terms_can_be_modelled]
+    validation_needs: [public_segment_financials, public_procurement_awards, public_contract_pricing, audited_operator_results]
+  - id: NGBOSS-SCN-015
+    title: "Accelerate a new service from opportunity to assured operation"
+    status: proposed
+    time_horizon: near_to_medium_term
+    context: "A provider identifies a new enterprise service opportunity that requires network capabilities, compute, data, AI and multiple partners. AI-enabled tools support discovery, solution design, simulation, integration and operations."
+    trigger: "A customer opportunity or market signal requires a differentiated service to be designed and launched within a constrained commercial window."
+    actors: [enterprise_customer, product_owner, commercial_manager, solution_architect, software_agent, engineering_team, operations_team, security_owner, finance_controller, partner_manager]
+    objectives: [reduce_realisation_time, validate_demand, reduce_rework, preserve_assurance, measure_economic_benefit]
+    preconditions: [authority_model_defined, service_constraints_available, partner_capabilities_discoverable, assurance_gates_defined]
+    main_flow: [capture_opportunity, qualify_customer_problem, discover_capabilities, generate_solution_options, simulate_cost_and_performance, review_risk_and_authority, agree_commercial_terms, integrate_and_test, deploy_with_controls, measure_service_and_economic_outcomes]
+    exception_paths: [hallucinated_capability, invalid_cost_assumption, partner_unavailable, failed_assurance_gate, unapproved_customer_commitment, production_regression]
+    decision_points: [whether_to_fund_prototype, whether_to_accept_generated_design, whether_human_approval_is_required, whether_to_launch_or_revise]
+    information_needs: [customer_evidence, capability_catalogue, cost_model, partner_terms, architecture_constraints, test_results, security_evidence, approval_record, cycle_time_baseline, realised_benefit]
+    control_and_authority_questions: [who_owns_product_decision, who_approves_generated_design, who_can_commit_partner, who_authorises_production_release]
+    outcome_measures: [opportunity_to_contract_time, contract_to_live_time, rework_rate, assurance_defect_rate, launch_cost, realised_contribution, customer_outcome_attainment]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-004, NGBOSS-RQ-020]
+    evidence_refs: [EVD-054, EVD-055]
+    assumptions: [ai_assistance_is_reviewable, baseline_metrics_exist_or_can_be_reconstructed]
+    validation_needs: [public_operational_metrics, public_product_launch_timelines, public_ai_governance_and_assurance_material]

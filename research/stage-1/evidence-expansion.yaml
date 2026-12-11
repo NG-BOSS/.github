@@ -707,3 +707,103 @@ evidence:
     claim_scope: "ETSI TS 119 511 V1.2.1."
     claim_maturity: not_applicable
     research_domains: [digital_evidence, cryptographic_agility, preservation]
+  - id: EVD-051
+    title: "Vodafone reports digital services as a growing but not separately margin-disclosed part of Business"
+    source_refs: [SRC-050]
+    evidence_class: issuer_reported_financial_and_operating_data
+    epistemic_status: sourced
+    observation: "Vodafone's FY26 results presentation reports digital services at 26% of Vodafone Business service revenue and 14.2% organic growth for FY26. It reports Q4 growth of 52.7% in SaaS and 35.1% in software-defined networking services. The category includes IoT, cloud and security, and from Q1 FY26 also SDN and digital communications solutions."
+    interpretation: "The results demonstrate that a large operator can grow a portfolio beyond core connectivity and make it material within Business service revenue. They do not show whether the category earns attractive contribution margins or returns on capital."
+    potential_implications:
+      - "Track revenue mix alongside gross margin, contribution margin, cost-to-serve, acquisition cost, working capital and capital employed."
+      - "Preserve category definitions and reclassification history when comparing periods."
+      - "Separate organic growth from acquisition effects and portfolio expansion."
+    confidence: high
+    importance: high
+    limitations:
+      - "Issuer presentation; no standalone digital-services margin is disclosed in the cited page."
+      - "Category composition changed during FY26."
+    observed_at: "2026-12-11"
+    claim_scope: "Vodafone Group FY26 Results Presentation, Vodafone Business digital services."
+    claim_maturity: measured
+    research_domains: [operator_economics, enterprise_services, revenue_diversification]
+  - id: EVD-052
+    title: "Network API usage and enterprise interest do not automatically translate into operator revenue"
+    source_refs: [SRC-051]
+    evidence_class: industry_association_market_analysis
+    epistemic_status: sourced
+    observation: "GSMA's April 2026 analysis states that operator revenues from network APIs remain modest despite enterprise awareness, developer activity and stated spending intentions. It identifies tactical or embedded consumption, diffuse value attribution and enterprise purchasing power concentrated in large buyers or system integrators as factors that constrain operator monetisation."
+    interpretation: "The API opportunity is not solved by standardisation, availability or adoption alone. Providers need a route to the budget owner, measurable value attribution, pricing suited to the use case and a defensible share of the value created."
+    potential_implications:
+      - "Distinguish API availability, production usage, buyer adoption, billed revenue and retained contribution."
+      - "Test embedded, consumption, subscription, revenue-share and outcome-linked pricing against actual buyer workflows."
+      - "Model channel-partner bargaining power and customer ownership."
+    confidence: medium
+    importance: very_high
+    limitations:
+      - "The public article does not provide operator-level revenue or margin datasets."
+      - "Industry analysis is not a substitute for named customer procurement evidence."
+    observed_at: "2026-12-11"
+    claim_scope: "GSMA Open Gateway network API monetisation analysis, 22 April 2026."
+    claim_maturity: measured
+    research_domains: [network_api_commerce, operator_economics, enterprise_procurement]
+  - id: EVD-053
+    title: "Open Gateway has achieved broad operator and channel-partner alignment"
+    source_refs: [SRC-052]
+    evidence_class: industry_association_programme_data
+    epistemic_status: sourced
+    observation: "GSMA reported in March 2026 that 86 operator groups, representing more than 300 networks and around 80% of global mobile connections, were aligned with Open Gateway, alongside more than 60 channel partners including hyperscalers, aggregators and CPaaS providers."
+    interpretation: "The initiative has established substantial supply-side coordination and channel participation. This is an enabling condition for reach and interoperability, not evidence that network APIs have become a profitable platform business."
+    potential_implications:
+      - "Treat ecosystem reach and channel access as platform inputs whose value depends on actual consumption and commercial conversion."
+      - "Examine who owns the enterprise relationship, pricing decision, service assurance and customer data at each channel boundary."
+      - "Measure cross-market consistency and the cost of maintaining commercial and operational participation."
+    confidence: high
+    importance: high
+    limitations:
+      - "Participation counts do not establish production usage, revenue, margin or customer retention."
+      - "Figures are reported by the initiative sponsor."
+    observed_at: "2026-12-11"
+    claim_scope: "GSMA Open Gateway programme update, 4 March 2026."
+    claim_maturity: measured
+    research_domains: [network_api_ecosystem, interoperability, go_to_market]
+  - id: EVD-054
+    title: "Vodafone reports measurable AI-enabled operational productivity indicators"
+    source_refs: [SRC-050]
+    evidence_class: issuer_reported_operating_metrics
+    epistemic_status: sourced
+    observation: "Vodafone's FY26 results presentation reports more than 70% end-to-end resolution for its SuperTOBi virtual assistant, an 85% reduction in campaign analysis time, more than 30% reduction in sourcing time, and a 12% productivity increase across the software development lifecycle. The presentation also reports 98% accuracy in year-ahead energy consumption forecasting."
+    interpretation: "AI is being applied to customer operations, commercial optimisation, procurement, software delivery and energy management. Time and quality indicators may create economic value, but they do not by themselves establish cashable savings, lower total cost, improved customer lifetime value or safe autonomous execution."
+    potential_implications:
+      - "Measure baseline, adoption, quality, rework, exception handling, human oversight and realised financial effect."
+      - "Link AI-enabled work to end-to-end process outcomes rather than isolated model productivity."
+      - "Distinguish capacity released from cost removed or revenue generated."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Company-reported metrics; definitions and measurement methods vary by use case."
+      - "No causal attribution or independent validation is established by the presentation."
+    observed_at: "2026-12-11"
+    claim_scope: "Vodafone Group FY26 Results Presentation, AI and shared operations."
+    claim_maturity: measured
+    research_domains: [ai_enabled_operations, productivity, service_realisation]
+  - id: EVD-055
+    title: "Vodafone reports continued growth in Business digital services in H1 FY27"
+    source_refs: [SRC-053]
+    evidence_class: issuer_reported_financial_and_operating_data
+    epistemic_status: sourced
+    observation: "Vodafone's H1 FY27 results presentation reports digital services at 27.8% of Business service revenue and 19.7% organic growth in H1. It reports 80.4% SaaS growth and 13.2% cloud and security revenue growth in H1."
+    interpretation: "The later reporting period supports the direction of portfolio growth, while regional and product mix remain important. The figures still do not establish the profitability or capital efficiency of digital services."
+    potential_implications:
+      - "Revalidate revenue mix and growth over successive reporting periods."
+      - "Seek segment-level contribution, delivery cost, renewal, churn and capital data before concluding that growth is economically attractive."
+      - "Compare growth in adjacent services with core connectivity economics and the cost of partner delivery."
+    confidence: high
+    importance: high
+    limitations:
+      - "Issuer-reported figures; category definitions and reporting scope must be checked across periods."
+      - "Revenue growth does not establish contribution margin or return on invested capital."
+    observed_at: "2026-12-11"
+    claim_scope: "Vodafone Group H1 FY27 Results Presentation."
+    claim_maturity: measured
+    research_domains: [operator_economics, enterprise_services, revenue_diversification]

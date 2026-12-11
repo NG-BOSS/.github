@@ -121,3 +121,24 @@ questions:
     domains: [NG-BSS, NG-OSS, cross_domain]
     priority: high
     evidence_gaps: [retention_basis, evidence_preservation, trusted_time, key_history, cryptographic_migration, provider_exit]
+  - id: NGBOSS-RQ-018
+    theme: "Economic viability and value capture"
+    question: "How should a provider evaluate the full economics of a composed service, including customer value, provider revenue, partner payments, contribution margin, cost-to-serve, capital employed, working capital, risk and lifecycle obligations?"
+    stakeholder_groups: [telecommunications_providers, enterprise_customers, infrastructure_owners, service_integrators, finance_controllers, investors]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [service_unit_economics, partner_margin_stack, cost_to_serve, capital_efficiency, customer_lifetime_value, risk_adjusted_returns]
+  - id: NGBOSS-RQ-019
+    theme: "Commercial value attribution and sharing"
+    question: "How should commercial value be attributed and shared when a provider capability is embedded in another organisation's workflow, platform or customer proposition?"
+    stakeholder_groups: [operators, hyperscalers, aggregators, system_integrators, enterprise_buyers, developers]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [budget_owner, value_measurement, channel_power, pricing_model, revenue_share, customer_relationship_ownership]
+  - id: NGBOSS-RQ-020
+    theme: "AI-compressed innovation and service realisation economics"
+    question: "Which stages of opportunity discovery, solution design, qualification, simulation, contracting, integration, deployment and continuous improvement can AI materially accelerate, and how should resulting productivity, quality, risk and financial outcomes be measured?"
+    stakeholder_groups: [operators, enterprise_customers, product_teams, engineering, operations, finance_controllers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [baseline_cycle_time, human_review_cost, integration_effort, exception_rate, deployment_lead_time, cashable_benefit, assurance_cost]

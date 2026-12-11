@@ -172,3 +172,27 @@ history:
     new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
     reason: "Initial hypothesis based on ETSI long-term preservation guidance. No operator archive assessed."
     evidence_refs: [EVD-050]
+  - event_id: NGBOSS-RHE-020
+    requirement_ref: NGBOSS-REQ-037
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from operator-reported digital-services growth and GSMA analysis of the gap between network API usage and operator monetisation."
+    evidence_refs: [EVD-051, EVD-052, EVD-055]
+  - event_id: NGBOSS-RHE-021
+    requirement_ref: NGBOSS-REQ-038
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis based on GSMA evidence about value attribution, embedded consumption and channel-partner influence in network API monetisation."
+    evidence_refs: [EVD-052, EVD-053]
+  - event_id: NGBOSS-RHE-022
+    requirement_ref: NGBOSS-REQ-039
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from public operator metrics for AI-enabled operations. The evidence does not establish full lifecycle automation or realised financial benefit."
+    evidence_refs: [EVD-054, EVD-055]

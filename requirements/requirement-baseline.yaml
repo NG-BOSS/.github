@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-baseline_id: NGBOSS-BASELINE-2026-12-11-004
+baseline_id: NGBOSS-BASELINE-2026-12-11-005
 as_of_date: "2026-12-11"
 baseline_scope: "Programme-level research hypotheses derived from the public evidence currently indexed. This is not an assessment of a named operator or deployed product estate."
 requirements:
@@ -609,3 +609,108 @@ requirements:
       rationale: "Trust-service guidance demonstrates that digital evidence validity has a lifecycle. No operator archive assessed."
       evidence_refs: [EVD-050]
       limitations: ["No universal retention period proposed.", "Controls require legal and evidential validation."]
+  - id: NGBOSS-REQ-037
+    title: End-to-end service economics and contribution visibility
+    domain: cross_domain
+    type: information
+    status: under_research
+    statement: "The operating environment shall support traceable economic views of a composed service across customer price and value, resource consumption, provider and partner costs, integration and support effort, discounts, risk provisions, working capital and capital employed, enabling contribution and return measures to be evaluated over the service lifecycle."
+    rationale: "Public operator reporting shows adjacent-service revenue growth while network API analysis identifies a gap between adoption and operator monetisation. Revenue alone is insufficient to establish economic viability."
+    origin: composite
+    derived_from:
+      change_drivers: [ecosystem_operating_models, programmable_services, ai_enabled_business_and_operations]
+      evidence: [EVD-051, EVD-052, EVD-055]
+      research_questions: [NGBOSS-RQ-018]
+      scenarios: [NGBOSS-SCN-014]
+    actors: [product_owner, commercial_manager, finance_controller, partner_manager, service_owner, infrastructure_owner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-028, NGBOSS-REQ-034, NGBOSS-REQ-035]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Programme-level economic information hypothesis; no accounting model or cost-allocation method prescribed."
+      rationale: "The evidence supports the need to distinguish revenue growth from contribution and capital returns. Provider-specific implementation remains unassessed."
+      evidence_refs: [EVD-051, EVD-052, EVD-055]
+      limitations: ["No operator-level product contribution dataset assessed.", "Cost allocation and transfer pricing require further research."]
+  - id: NGBOSS-REQ-038
+    title: Commercial value attribution and partner allocation
+    domain: NG-BSS
+    type: functional
+    status: under_research
+    statement: "The business operating environment shall support explicit commercial models for direct, embedded, channel-mediated and outcome-linked services, including attribution of billable value, partner entitlements, revenue shares, discounts, fees, adjustments and customer-facing responsibility."
+    rationale: "GSMA's network API analysis identifies a gap between usage and operator revenue, with value attribution and channel bargaining power influencing monetisation."
+    origin: composite
+    derived_from:
+      change_drivers: [ecosystem_operating_models, programmable_services]
+      evidence: [EVD-052, EVD-053]
+      research_questions: [NGBOSS-RQ-019]
+      scenarios: [NGBOSS-SCN-014]
+    actors: [service_provider, network_operator, api_aggregator, hyperscaler, system_integrator, enterprise_customer, partner_manager, finance_controller]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-029, NGBOSS-REQ-034, NGBOSS-REQ-035]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Commercial design hypothesis for network APIs and composed services; pricing models remain use-case dependent."
+      rationale: "The public evidence identifies value attribution and go-to-market as constraints, not a single preferred pricing model."
+      evidence_refs: [EVD-052, EVD-053]
+      limitations: ["No public operator-level API margin dataset.", "Customer procurement evidence remains limited."]
+  - id: NGBOSS-REQ-039
+    title: Measurable AI-assisted service innovation lifecycle
+    domain: integrated
+    type: operational_quality
+    status: under_research
+    statement: "The operating environment shall make AI-assisted service innovation and delivery measurable across opportunity qualification, design, simulation, commercial approval, integration, assurance, deployment and operation, retaining baselines, generated artefacts, review decisions, exceptions, rework and realised outcomes."
+    rationale: "Public operator metrics show AI applied across customer operations, procurement, software development and energy management, but productivity indicators alone do not establish realised financial benefit or assurance quality."
+    origin: composite
+    derived_from:
+      change_drivers: [ai_enabled_business_and_operations, ecosystem_operating_models]
+      evidence: [EVD-054, EVD-055]
+      research_questions: [NGBOSS-RQ-020]
+      scenarios: [NGBOSS-SCN-015]
+    actors: [product_owner, software_agent, solution_architect, engineering_team, operations_team, security_owner, finance_controller]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-020, NGBOSS-REQ-023, NGBOSS-REQ-037]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Research hypothesis; does not authorise autonomous production release or bypass human accountability."
+      rationale: "Evidence shows practical AI deployment but not a complete innovation-to-realisation lifecycle or causal financial impact."
+      evidence_refs: [EVD-054, EVD-055]
+      limitations: ["No independent productivity validation.", "Physical deployment, safety, regulatory and commercial gates remain outside AI acceleration alone."]
