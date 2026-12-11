@@ -631,3 +631,79 @@ evidence:
     claim_scope: "Public project and trial material associated with Turin5Games."
     claim_maturity: piloted
     research_domains: [cloud_gaming, immersive_services, edge_computing, customer_experience]
+
+  - id: EVD-046
+    title: "3GPP Release 19 explicitly incorporates BCE alongside TAP for inter-PLMN settlement"
+    source_refs: [SRC-045]
+    evidence_class: international_technical_specification
+    epistemic_status: sourced
+    observation: "3GPP TS 32.240 V19.5.0 describes inter-PLMN roaming accounts as settled through TAP and GSMA BCE. The visited PLMN collects CDRs and routes them into BCE reporting and invoicing; the home PLMN reconciles BCE reports and charging documents against its own records before subscriber billing. The specification history records a September 2026 change request adding BCE for inter-PLMN settlement."
+    interpretation: "Usage records, wholesale reports, charging documents, partner reconciliation and retail billing are linked in current 3GPP charging architecture. This is bounded roaming process evidence, not a universal ecosystem ledger."
+    potential_implications: ["Study boundaries between measured usage, wholesale reports, charging documents and retail billing.", "Distinguish source measurement from commercial acceptance."]
+    confidence: high
+    importance: high
+    limitations: ["Specification does not prove operator deployment.", "Scope is inter-PLMN settlement."]
+    observed_at: "2026-12-11"
+    claim_scope: "3GPP TS 32.240 V19.5.0, clause 5.5.3 and history."
+    claim_maturity: not_applicable
+    research_domains: [charging, roaming, inter_operator_settlement, revenue_assurance]
+  - id: EVD-047
+    title: "5G charging records support partial-session closure and sequence control"
+    source_refs: [SRC-046]
+    evidence_class: international_technical_specification
+    epistemic_status: sourced
+    observation: "3GPP TS 32.255 describes CHF CDR generation and partial-record closure. Subsequent records use incremented sequence numbers. Triggers include changes in QoS, location, serving node, PLMN, radio access type, handover, UPF and access configuration; records include opening time, duration and closure information."
+    interpretation: "One session may generate multiple related records. Downstream processes need sequence-aware correlation, completeness checks and partial-record handling."
+    potential_implications: ["Distinguish session, charging request, partial record and final record.", "Test ordering, late arrival, missing sequence and duplicate delivery."]
+    confidence: high
+    importance: high
+    limitations: ["Scoped to 5G data connectivity charging.", "No universal cross-provider correlation key is specified."]
+    observed_at: "2026-12-11"
+    claim_scope: "3GPP TS 32.255 V18.9.0, clauses 5.2.3 and 6.2."
+    claim_maturity: not_applicable
+    research_domains: [5g_charging, cdr, partial_records, event_correlation]
+  - id: EVD-048
+    title: "GSMA BCE describes wholesale settlement, reconciliation and dispute handling"
+    source_refs: [SRC-047]
+    evidence_class: industry_association_process_specification
+    epistemic_status: sourced
+    observation: "The GSMA public BCE overview identifies Usage Data Reports, Billing Statement Reports and Detailed Data Records, with reconciliation of usage and/or charges, reject and dispute reporting, and flexible settlement periods."
+    interpretation: "Detailed usage, summary billing and charging documents are distinct linked artefacts. Acceptance, rejection and dispute are explicit lifecycle stages."
+    potential_implications: ["Keep usage reports, financial statements and settlement instructions distinct.", "Represent correction and resubmission without overwriting originals."]
+    confidence: high
+    importance: high
+    limitations: ["Detailed BCE specifications are member-restricted.", "No adoption or performance is inferred."]
+    observed_at: "2026-12-11"
+    claim_scope: "GSMA public BCE overview."
+    claim_maturity: not_applicable
+    research_domains: [wholesale_settlement, reconciliation, dispute_management]
+  - id: EVD-049
+    title: "RADIUS accounting specifies session identifiers and acknowledgement of recorded packets"
+    source_refs: [SRC-048]
+    evidence_class: internet_protocol_specification
+    epistemic_status: sourced
+    observation: "RFC 2866 requires Acct-Session-Id on accounting requests, uses the same identifier for start and stop records, and specifies acknowledgement when a packet is successfully recorded. It also describes retransmission."
+    interpretation: "Delivery acknowledgement and session correlation do not prove measurement correctness or financial acceptance."
+    potential_implications: ["Distinguish transport delivery, durable receipt, semantic validation and financial acceptance.", "Define duplicate handling across retransmission and proxy boundaries."]
+    confidence: high
+    importance: medium
+    limitations: ["Older informational protocol.", "Does not define modern partner reconciliation."]
+    observed_at: "2026-12-11"
+    claim_scope: "IETF RFC 2866."
+    claim_maturity: not_applicable
+    research_domains: [aaa_accounting, session_correlation, record_delivery]
+  - id: EVD-050
+    title: "Long-term evidence validity depends on keys, certificates, revocation data and algorithms"
+    source_refs: [SRC-049]
+    evidence_class: trust_services_technical_specification
+    epistemic_status: sourced
+    observation: "ETSI TS 119 511 identifies private-key validity, certificate validity, revocation-information availability, hash-function resistance and public-key resistance as determinants of expected evidence duration."
+    interpretation: "Evidence may need to remain verifiable after source systems and cryptographic mechanisms change."
+    potential_implications: ["Preserve signature validation material and trusted time assertions.", "Plan cryptographic renewal without altering original evidence."]
+    confidence: high
+    importance: high
+    limitations: ["Not a telecom retention mandate.", "No universal retention period."]
+    observed_at: "2026-12-11"
+    claim_scope: "ETSI TS 119 511 V1.2.1."
+    claim_maturity: not_applicable
+    research_domains: [digital_evidence, cryptographic_agility, preservation]

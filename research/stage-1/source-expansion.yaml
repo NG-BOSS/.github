@@ -409,3 +409,54 @@ sources:
     supports: [EVD-045]
     limitations:
       - "A research project or trial is not evidence of sustained commercial adoption, profitability or broad market demand."
+
+  - id: SRC-045
+    title: "3GPP TS 32.240 V19.5.0: Charging architecture and principles"
+    publisher: "3GPP / ETSI"
+    url: "https://www.etsi.org/deliver/etsi_ts/132200_132299/132240/19.05.00_60/ts_132240v190500p.pdf"
+    publication_date: "2026-10"
+    accessed_date: "2026-12-11"
+    source_type: international_telecommunications_technical_specification
+    perspective: "Release 19 charging architecture and inter-PLMN settlement"
+    supports: [EVD-046]
+    limitations: ["Scope is 3GPP charging and inter-PLMN accounting, not all digital ecosystem transactions.", "Specification does not prove deployment."]
+  - id: SRC-046
+    title: "3GPP TS 32.255 V18.9.0: 5G data connectivity domain charging"
+    publisher: "3GPP / ETSI"
+    url: "https://www.etsi.org/deliver/etsi_ts/132200_132299/132255/18.09.00_60/ts_132255v180900p.pdf"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: international_telecommunications_technical_specification
+    perspective: "5G CHF CDR generation, partial records and sequence"
+    supports: [EVD-047]
+    limitations: ["Applies to 5G data connectivity charging.", "Does not define universal cross-provider correlation."]
+  - id: SRC-047
+    title: "GSMA Billing and Charging Evolution"
+    publisher: "GSM Association"
+    url: "https://www.gsma.com/get-involved/working-groups/interoperability-data-specifications-and-settlement-group/billing-and-charging-evolution/"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: industry_association_settlement_process
+    perspective: "Wholesale roaming settlement, reporting, reconciliation and disputes"
+    supports: [EVD-048]
+    limitations: ["Detailed BCE specifications are member-restricted and were not accessed.", "Public overview does not prove market-wide adoption."]
+  - id: SRC-048
+    title: "RFC 2866: RADIUS Accounting"
+    publisher: "Internet Engineering Task Force"
+    url: "https://www.rfc-editor.org/rfc/rfc2866.html"
+    publication_date: "2000-06"
+    accessed_date: "2026-12-11"
+    source_type: internet_standards_track_informational
+    perspective: "Accounting requests, session identifiers and recording acknowledgement"
+    supports: [EVD-049]
+    limitations: ["Older informational protocol with subsequent updates.", "Acknowledgement does not prove measurement truth."]
+  - id: SRC-049
+    title: "ETSI TS 119 511 V1.2.1: Long-term preservation of digital signatures and general data"
+    publisher: "European Telecommunications Standards Institute"
+    url: "https://www.etsi.org/deliver/etsi_ts/119500_119599/119511/01.02.01_60/ts_119511v010201p.pdf"
+    publication_date: "2025-10"
+    accessed_date: "2026-12-11"
+    source_type: trust_services_technical_specification
+    perspective: "Expected evidence duration and cryptographic validity"
+    supports: [EVD-050]
+    limitations: ["Not a telecom retention mandate.", "Retention depends on legal and contractual context."]
