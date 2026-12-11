@@ -147,7 +147,7 @@ needs:
 
   - id: NGBOSS-NEED-007
     title: "Fraud-resistant customer identity and number-change controls"
-    need_type: documented_obligation
+    need_type: regulatory_obligation
     expressed_by:
       actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
       name: "US wireless providers subject to 47 CFR 52.37"
@@ -171,7 +171,7 @@ needs:
 
   - id: NGBOSS-NEED-008
     title: "Time-bound breach response and accountable customer-record handling"
-    need_type: documented_obligation
+    need_type: regulatory_obligation
     expressed_by:
       actor_type: "telecommunications_providers_and_regulatory_or_consumer_evidence"
       name: "Public electronic communications service providers subject to UK PECR; US telecommunications carriers subject to CPNI rules"
