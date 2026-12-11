@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/NG-BOSS/.github/schemas/source-register.schema.json",
+  "title":"NG-BOSS Research Source Register","type":"object","additionalProperties":false,
+  "required":["schema_version","programme_id","sources"],
+  "properties":{
+    "schema_version":{"type":"string"},"programme_id":{"const":"NGBOSS"},
+    "research_cutoff":{"type":"string"},"extends":{"type":"string"},
+    "sources":{"type":"array","items":{
+      "type":"object","additionalProperties":false,
+      "required":["id","title","publisher","url","publication_date","accessed_date","source_type","perspective","limitations"],
+      "properties":{
+        "id":{"type":"string","pattern":"^SRC-[0-9]{3,}$"},
+        "title":{"type":"string","minLength":1},"publisher":{"type":"string","minLength":1},
+        "url":{"type":"string","format":"uri"},"publication_date":{"type":"string","minLength":4},
+        "accessed_date":{"type":"string","format":"date"},"source_type":{"type":"string","minLength":1},
+        "perspective":{"type":"string","minLength":1},"supports":{"type":"array","items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}},
+        "limitations":{"type":"array","items":{"type":"string"}},
+        "document_status":{"enum":["current","superseded","withdrawn","archived","unknown"]},
+        "jurisdiction":{"type":"array","items":{"type":"string"}},
+        "organisation_refs":{"type":"array","items":{"type":"string"}},
+        "event_date":{"type":["string","null"]},"effective_date":{"type":["string","null"]},
+        "retrieval_notes":{"type":"string"}
+      }
+    }}
+  }
+}
