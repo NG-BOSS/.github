@@ -27,7 +27,7 @@ A public statement establishes what its author or reported population said. It d
 
 ## Research assets
 
-The [research dossier collection](research-dossiers/README.md) contains cross-source syntheses connecting technology developments and public industry evidence to operating implications and candidate requirements.
+The [research dossier collection](research-dossiers/README.md) contains cross-source syntheses connecting technology developments and public industry evidence to operating implications and candidate requirements. The customer trust and revenue integrity dossier adds regulatory and issuer evidence on subscriber identity, breach handling, fraud intelligence and billing controls.
 
 
 | Asset | Purpose |

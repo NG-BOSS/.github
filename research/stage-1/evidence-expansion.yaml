@@ -334,3 +334,155 @@ evidence:
     claim_scope: "As described by the cited public source; see source register for population and limitations."
     claim_maturity: unknown
     research_domains: [revenue_management, charging, billing, settlement]
+
+  - id: EVD-030
+    title: "Wireless providers face a dated requirement for SIM-swap and port-out safeguards"
+    source_refs: [SRC-030]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "The FCC's 18 November 2026 Federal Register notice sets 18 December 2026 as the compliance date for 47 CFR 52.37 for US commercial mobile radio service providers. The rule requires pre-completion customer notification of port-out requests, advance notice of available account protections, a no-cost account lock or freeze option, a clear fraud-reporting process and prompt documentation of fraudulent ports."
+    interpretation: "Number portability and SIM changes are high-impact changes to the customer's communications identity and can redirect calls and messages. Controls need to be embedded in identity, account, workflow and evidence systems, not handled only as a customer-service script."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [customer_identity, fraud_prevention, communications_security, account_management]
+
+  - id: EVD-031
+    title: "UK electronic communications providers have breach notification and evidence-log duties"
+    source_refs: [SRC-031]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "The ICO's PECR guidance, updated 20 August 2025, states that providers must notify the ICO within 72 hours of becoming aware of the essential facts of a relevant personal data breach, consider customer notification where privacy may be adversely affected, and keep a breach log recording facts, effects and remediation. The ICO asks providers to submit the log monthly."
+    interpretation: "Breach response requires a time-aware case record connecting detection, affected data, impact assessment, regulator and customer notifications, remediation and retained evidence. The record must support later review and regulatory reporting."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [privacy, cybersecurity, records_management, incident_management]
+
+  - id: EVD-032
+    title: "Telecom fraud prevention is increasingly framed as a governed data-sharing problem"
+    source_refs: [SRC-032]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "Guidance produced by Comms Council UK, the Home Office and Ofcom, with ICO input, describes cross-provider and cross-sector sharing as important to detecting and disrupting telecom-enabled fraud. It recommends establishing a lawful basis, sharing the minimum necessary data, using established schemes, recording what was shared, with whom, why and the expected outcome, and correcting records when suspicions prove unfounded."
+    interpretation: "Fraud intelligence needs controlled interoperability across providers and external organisations. Data-sharing workflows need purpose, lawful basis, provenance, minimisation, recipient controls, retention, correction and feedback, rather than unrestricted data pooling."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [fraud_prevention, data_sharing, privacy, ecosystem_management]
+
+  - id: EVD-033
+    title: "US CPNI breach rules require notification sequencing and retained breach records"
+    source_refs: [SRC-033]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "The 2025 US Code of Federal Regulations text for 47 CFR 64.2011 requires carriers to notify the US Secret Service and FBI no later than seven business days after reasonable determination of a CPNI breach, then notify customers after completing the law-enforcement notification process, subject to specified restrictions. Carriers must retain breach, notification and circumstance records for at least two years. The 2024 amendments to this section were delayed indefinitely."
+    interpretation: "Telecom customer information security creates explicit event sequencing, decision and recordkeeping needs. Systems must distinguish the current applicable rule from delayed amendments and support jurisdiction-specific notification clocks and evidence retention."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [customer_information, privacy, cybersecurity, records_management, compliance]
+
+  - id: EVD-034
+    title: "Wireless service revenue depends on complex, interdependent subscriber and billing systems"
+    source_refs: [SRC-034]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "SK Telecom's 2025 annual business report identifies existence and accuracy of wireless service revenue as a key audit matter. Its independent auditor describes a broad range of rate plans and frequent activations, cancellations and plan changes, with revenue initiated, processed, measured and recognised through multiple interdependent IT systems for subscriber lifecycle, usage aggregation, rating, billing and related interfaces. The auditor describes tests of IT controls and samples of cancellation billing against contract terms, rating data and cash collections. The audit opinion was unqualified."
+    interpretation: "This is direct public evidence that revenue integrity is an end-to-end data and control problem across subscriber state, commercial terms, usage records, rating, billing and cash. It does not mean the auditor found a misstatement or control deficiency."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [revenue_management, billing, usage_records, subscriber_management, auditability]
+
+  - id: EVD-035
+    title: "A cybersecurity incident can propagate into customer compensation and service-revenue adjustments"
+    source_refs: [SRC-034]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "SK Telecom's 2025 filing states that wireless service revenue was reduced by KRW 454,143 million in 2025 reflecting customer appreciation packages and early cancellation-fee waivers provided in response to a cybersecurity incident."
+    interpretation: "Security incidents can create commercial consequences that must be reflected consistently in customer entitlements, credits, cancellation terms, revenue recognition and financial reporting. The filing does not establish the precise causal chain for each customer adjustment or the nature of all affected data."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [cybersecurity, customer_management, revenue_management, billing, financial_records]
+
+  - id: EVD-036
+    title: "US regulators are reviewing whether traditional billing and carrier-change rules remain fit for current markets"
+    source_refs: [SRC-035]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "In FCC 25-41, adopted 24 July and released 25 July 2025, the Commission opened a rulemaking on whether slamming and Truth-in-Billing rules remain necessary and proposed modernisation and simplification while retaining core consumer protections against unauthorised carrier changes and charges. The Commission described the rules as potentially outdated and highly prescriptive. The document is a proposal, not a final rule."
+    interpretation: "The design challenge is not simply to reproduce historical bill layouts or carrier-switch controls. Future systems need verifiable customer authorisation, understandable charges and auditable commercial events while remaining adaptable to changing service and channel models."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: high
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [billing, customer_authorisation, revenue_management, regulatory_change]
+
+  - id: EVD-037
+    title: "Billing accuracy and charge comprehension remain visible complaint categories in UK telecom research"
+    source_refs: [SRC-036]
+    evidence_class: public_documentary_research
+    epistemic_status: sourced
+    observation: "Ofcom's 2024 Complaints Handling Tracker used 6,321 interviews conducted from 11 November 2024 to 6 January 2025. Its provider tables report that among surveyed fixed-broadband customers who complained about billing and customer service, inaccurate bills, bills higher than expected, payment issues and charges customers said they should not have incurred were recurring complaint reasons. Provider-specific percentages vary; the sample is not all subscribers."
+    interpretation: "The evidence supports the continued relevance of explainable bills, traceable usage and rating, customer-authorisation evidence, timely correction and dispute handling. It does not measure the prevalence of billing errors among all telecom customers."
+    potential_implications:
+      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
+      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
+    observed_at: "2026-12-11"
+    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
+    claim_maturity: unknown
+    research_domains: [billing, customer_experience, dispute_management, revenue_assurance]

@@ -231,3 +231,87 @@ sources:
     supports: [EVD-029]
     limitations:
       - "Vendor-associated research; claims about legacy rigidity require independent corroboration."
+
+  - id: SRC-030
+    title: "Protecting Consumers From SIM-Swap and Port-Out Fraud: compliance date announcement"
+    publisher: "Federal Communications Commission; Federal Register"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-11-18/html/2026-23522.htm"
+    publication_date: "2026-11-18"
+    accessed_date: "2026-12-11"
+    source_type: "federal_register_final_rule_compliance_announcement"
+    perspective: "47 CFR 52.37 compliance date for US commercial mobile radio service providers; customer notification, account lock/freeze and fraud documentation"
+    supports: [EVD-030]
+    limitations:
+      - "The underlying order was adopted in 2023; this 2026 notice establishes the compliance date. Scope is US wireless providers."
+
+  - id: SRC-031
+    title: "Security breaches: communications networks and services (PECR guidance)"
+    publisher: "UK Information Commissioner's Office"
+    url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/communications-networks-and-services/security-breaches/"
+    publication_date: "2025-08-20"
+    accessed_date: "2026-12-11"
+    source_type: "regulator_guidance"
+    perspective: "UK PECR security breach notification, affected customer notification and breach-log requirements for public electronic communications service providers"
+    supports: [EVD-031]
+    limitations:
+      - "Guidance reflects the Data Use and Access Act change to 72-hour reporting; applicability depends on provider and breach scope."
+
+  - id: SRC-032
+    title: "Sharing data to tackle fraud: Guidance for telecoms providers"
+    publisher: "Comms Council UK, Home Office and Ofcom; ICO input"
+    url: "https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/information-for-industry/scams/guidance/sharing-data-to-tackle-fraud---guidance-for-telecoms-providers.pdf"
+    publication_date: "2026-09-17"
+    accessed_date: "2026-12-11"
+    source_type: "multi_agency_industry_guidance"
+    perspective: "UK cross-provider and cross-sector fraud data sharing, lawful basis, data minimisation, records and correction"
+    supports: [EVD-032]
+    limitations:
+      - "Guidance does not itself create a general legal obligation to share all fraud data; new measures noted in the document have a January 2027 commencement."
+
+  - id: SRC-033
+    title: "47 CFR § 64.2011: Notification of customer proprietary network information security breaches"
+    publisher: "US Government Publishing Office; Code of Federal Regulations"
+    url: "https://www.govinfo.gov/app/details/CFR-2025-title47-vol3/CFR-2025-title47-vol3-sec64-2011"
+    publication_date: "2025-10-01"
+    accessed_date: "2026-12-11"
+    source_type: "codified_federal_regulation"
+    perspective: "Current codified US CPNI breach notification and recordkeeping provision as of the 2025 annual CFR edition"
+    supports: [EVD-033]
+    limitations:
+      - "The 2024 amendments to this section were delayed indefinitely; this record describes the text in force in the cited CFR edition, not the delayed amendment."
+
+  - id: SRC-034
+    title: "Annual Business Report for year ended 31 December 2025 (Form 6-K)"
+    publisher: "SK Telecom Co., Ltd.; filed with US Securities and Exchange Commission"
+    url: "https://www.sec.gov/Archives/edgar/data/1015650/000119312526160182/d103525d6k.htm"
+    publication_date: "2026-04"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_filing_and_independent_auditor_report"
+    perspective: "Auditor key audit matter for existence and accuracy of wireless service revenue, including activation, cancellation, plan changes, usage aggregation, rating, billing and interfaces; cybersecurity incident customer measures"
+    supports: [EVD-034, EVD-035]
+    limitations:
+      - "Issuer filing includes management disclosures and an independent auditor's key audit matter. A key audit matter is not a finding of misstatement or control failure."
+
+  - id: SRC-035
+    title: "FCC 25-41: Protecting Consumers from Unauthorized Carrier Changes and Related Unauthorized Charges; Truth-in-Billing and Billing Format"
+    publisher: "Federal Communications Commission"
+    url: "https://docs.fcc.gov/public/attachments/FCC-25-41A1.pdf"
+    publication_date: "2025-07-25"
+    accessed_date: "2026-12-11"
+    source_type: "regulatory_notice_of_proposed_rulemaking"
+    perspective: "US proposal to review and modernise slamming and truth-in-billing rules while preserving protections against unauthorised carrier changes and charges"
+    supports: [EVD-036]
+    limitations:
+      - "This is a Notice of Proposed Rulemaking, not a final rule or new binding requirement."
+
+  - id: SRC-036
+    title: "Complaints Handling Tracker 2024: Technical Report and unweighted data tables"
+    publisher: "Ofcom; fieldwork by BVA BDRC"
+    url: "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/data/statistics/2025/complaints-handling/complaints-handling-tracker-2024---technical-report.pdf"
+    publication_date: "2025"
+    accessed_date: "2026-12-11"
+    source_type: "regulator_commissioned_consumer_survey"
+    perspective: "UK consumer complaints survey; 6,321 interviews, with billing and customer service complaint categories and provider crossbreaks"
+    supports: [EVD-037]
+    limitations:
+      - "Survey respondents were selected from people who had complained in the prior six months; subgroup figures must not be interpreted as prevalence among all subscribers."

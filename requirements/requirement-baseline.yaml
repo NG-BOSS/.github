@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-baseline_id: NGBOSS-BASELINE-2026-12-11-001
+baseline_id: NGBOSS-BASELINE-2026-12-11-002
 as_of_date: "2026-12-11"
 baseline_scope: "Programme-level research hypotheses derived from the public evidence currently indexed. This is not an assessment of a named operator or deployed product estate."
 requirements:
@@ -221,3 +221,109 @@ requirements:
       rationale: "Two GSMA sources identify the commercial conversion gap; vendor-associated material requires independent corroboration. No operator monetisation estate has been assessed."
       evidence_refs: [EVD-027, EVD-028, EVD-029]
       limitations: ["Market-level analysis does not establish a universal revenue problem.", "Legacy platform rigidity requires corroboration from operator disclosures and procurement evidence."]
+
+  - id: NGBOSS-REQ-026
+    title: Protected customer identity and high-impact account changes
+    domain: cross_domain
+    type: security
+    status: under_research
+    statement: "The operating environment shall treat changes to customer identity, subscriber credentials, SIM association, number portability and account recovery as high-impact security events, requiring risk-appropriate authentication and authorisation, pre-completion customer notification where applicable, customer-controlled protection, fraud reporting, remediation and attributable evidence."
+    rationale: "FCC rules for US wireless providers establish dated controls for port-out fraud, including advance customer notification, no-cost account locks or freezes, and documented fraud reporting. UK fraud-sharing guidance adds cross-provider intelligence and correction considerations."
+    origin: composite
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-030, EVD-032]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-007, NGBOSS-SCN-008]
+    actors: [subscriber, customer, network_operator, service_provider, fraud_prevention_partner, customer_service_agent, software_agent]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-020, NGBOSS-REQ-024]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2023-12-08"
+      applicable_from: "2026-12-18"
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Programme-level requirement hypothesis; the cited FCC compliance date applies to covered US wireless providers. Other jurisdictions require separate legal mapping."
+      rationale: "The US rule has an explicit compliance date of 18 December 2026. No operator implementation has been assessed."
+      evidence_refs: [EVD-030, EVD-032]
+      limitations: ["Do not generalise US requirements globally.", "The rule allows flexibility in authentication methods; this requirement does not prescribe one universal factor or method."]
+  - id: NGBOSS-REQ-027
+    title: Governed customer-data breach and evidence lifecycle
+    domain: cross_domain
+    type: privacy
+    status: under_research
+    statement: "The operating environment shall support a jurisdiction- and data-category-aware lifecycle for customer information security incidents, including detection time, affected data and population, impact assessment, regulatory and customer notification decisions, notification records, remediation, evidence retention and controlled disclosure."
+    rationale: "UK PECR guidance and US CPNI rules impose time-bound notification and recordkeeping duties. The underlying data and event history must be available to support defensible decisions and later audit."
+    origin: composite
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-031, EVD-033, EVD-035]
+      research_questions: []
+      scenarios: []
+    actors: [data_controller, network_operator, service_provider, security_owner, privacy_officer, regulator, customer]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-023]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2025-08-20"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Cross-jurisdiction requirement hypothesis; implementation must be configured to applicable law, service type, data category and effective date."
+      rationale: "Regulatory sources establish current notification and recordkeeping obligations in defined jurisdictions. No operator incident-management implementation has been assessed."
+      evidence_refs: [EVD-031, EVD-033, EVD-035]
+      limitations: ["UK and US regimes differ in scope and notification sequence.", "Delayed amendments must not be treated as in force."]
+  - id: NGBOSS-REQ-028
+    title: End-to-end service revenue and billing evidence integrity
+    domain: NG-BSS
+    type: information
+    status: under_research
+    statement: "The business operating environment shall preserve a traceable and reconcilable relationship between customer and subscriber identity, product and contract terms, lifecycle changes, service and usage events, aggregation, rating, charges, invoices, adjustments, collections and recognised revenue, and support controls that detect and explain inconsistencies."
+    rationale: "SK Telecom's 2025 auditor report identifies the interdependent subscriber, usage aggregation, rating and billing systems as a key audit matter for revenue existence and accuracy. Ofcom consumer research and the FCC billing rulemaking provide complementary evidence concerning bill accuracy, authorised charges and customer comprehension."
+    origin: composite
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-034, EVD-036, EVD-037]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-008]
+    actors: [customer, subscriber, network_operator, service_provider, billing_provider, commercial_partner, finance_controller]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-021, NGBOSS-REQ-025]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2025-07-25"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Programme-level requirement hypothesis for consumer, enterprise and partner service revenue; not a prescribed billing architecture."
+      rationale: "An issuer filing and independent auditor's key audit matter provide direct evidence of multi-system revenue controls; regulator and consumer research add customer-facing context. No operator revenue platform has been assessed."
+      evidence_refs: [EVD-034, EVD-036, EVD-037]
+      limitations: ["The SK Telecom audit matter does not establish misstatement or control failure.", "Consumer complaint survey results are not population-wide billing-error rates.", "The FCC NPRM is not a final rule."]
