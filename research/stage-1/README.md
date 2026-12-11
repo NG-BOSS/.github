@@ -115,3 +115,12 @@ The tranche introduces public evidence EVD-038–045, industry needs NGBOSS-NEED
 The provider-moat hypotheses include infrastructure reach, distributed compute, trusted identity, context, ecosystem orchestration, assured delivery and commercial integration. Each must be tested against customer willingness to pay, partner economics, margin, capital intensity, regulatory constraints and competing capabilities. The research explicitly distinguishes ecosystem transaction value from provider revenue, partner revenue, contribution margin, capital employed and customer value.
 
 No organisation or participant is to be contacted. This tranche is public-documentary research only.
+## Expanded research tranche: economic value capture and AI-assisted realisation
+
+The 11 December 2026 tranche tests the economics behind the provider ecosystem proposition. It connects Vodafone's reported Business digital-services growth and AI-enabled operating metrics with GSMA's analysis of the gap between network API activity and operator revenue. The accompanying dossier distinguishes ecosystem reach, API availability, production usage, customer value, provider revenue, partner revenue, contribution margin, cost-to-serve and capital returns.
+
+The tranche adds public sources SRC-050–053, evidence EVD-051–055, industry needs NGBOSS-NEED-017–019, research questions NGBOSS-RQ-018–020, operating scenarios NGBOSS-SCN-014–015 and candidate requirements NGBOSS-REQ-037–039. All candidate requirements remain under research with satisfaction not assessed.
+
+The key test is not whether a provider can report growth or deploy AI. It is whether it can repeatedly create customer value, retain a defensible share of that value, deliver at acceptable lifecycle cost and risk, and convert AI-enabled productivity into verified economic outcomes. No single pricing model, provider role or competitive moat is presumed.
+
+No organisation or participant is to be contacted. This tranche is public-documentary research only.

@@ -460,3 +460,51 @@ sources:
     perspective: "Expected evidence duration and cryptographic validity"
     supports: [EVD-050]
     limitations: ["Not a telecom retention mandate.", "Retention depends on legal and contractual context."]
+- id: SRC-050
+    title: "Vodafone Group FY26 Results Presentation"
+    publisher: "Vodafone Group Plc"
+    url: "https://reports.investors.vodafone.com/view/213859904"
+    publication_date: "2026-05"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_financial_results_presentation"
+    perspective: "Group financial performance, Vodafone Business digital services, AI-enabled operational productivity and capital returns"
+    supports: [EVD-051, EVD-054]
+    limitations:
+      - "Issuer-reported figures and management commentary; digital services definitions include reclassifications and do not disclose standalone contribution margin for the whole category."
+      - "Productivity indicators are company-reported operational measures, not independently audited cash savings."
+  - id: SRC-051
+    title: "Why monetisation is the make-or-break challenge for network APIs in 2026"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/why-monetisation-is-the-make-or-break-challenge-for-network-apis-in-2026/"
+    publication_date: "2026-04-22"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_analysis"
+    perspective: "Enterprise demand, API consumption, purchasing power and operator revenue capture"
+    supports: [EVD-052]
+    limitations:
+      - "Industry association analysis; the public article does not disclose operator-level revenue, margins or complete survey methodology."
+      - "Findings describe network APIs and should not be generalised to every digital service category."
+  - id: SRC-052
+    title: "From Ambition to Execution: How Open Gateway Is Scaling the Global API Economy"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/newsroom/article/from-ambition-to-execution-how-open-gateway-is-scaling-the-global-api-economy/"
+    publication_date: "2026-03-04"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_programme_update"
+    perspective: "Operator-group, network and channel-partner participation in a common network API framework"
+    supports: [EVD-053]
+    limitations:
+      - "Participation and alignment counts do not establish API traffic, customer willingness to pay, operator revenue or profitability."
+      - "Programme-wide figures are reported by the initiative sponsor."
+  - id: SRC-053
+    title: "Vodafone H1 FY27 Results Presentation"
+    publisher: "Vodafone Group Plc"
+    url: "https://reports.investors.vodafone.com/view/207932593"
+    publication_date: "2026-11"
+    accessed_date: "2026-12-11"
+    source_type: "issuer_financial_results_presentation"
+    perspective: "Latest reported Business digital-services growth, portfolio mix and regional performance"
+    supports: [EVD-055]
+    limitations:
+      - "Issuer-reported results; category definitions include IoT, cloud, security, SDN and digital solutions."
+      - "Revenue growth does not establish category profitability, incremental cash generation or capital efficiency."
