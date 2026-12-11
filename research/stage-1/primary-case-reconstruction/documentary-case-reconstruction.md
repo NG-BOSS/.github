@@ -56,7 +56,7 @@ How did a wholesale MVNO relationship, exclusivity terms and a 5G alternative-su
 2. Reconstruct the migration lifecycle: cohort identification, eligibility decision, Vodafone service activation, SIM/profile or provisioning changes, customer communications, porting, service acceptance and post-migration assurance.
 3. Identify who owned each decision: Virgin Mobile commercial/product, EE wholesale, Vodafone wholesale/operations, and any migration delivery partner.
 4. Request sanitised evidence only if permissioned: contract clause extracts, migration governance records, cohort-level counts, exception reports, service assurance measures and dispute correspondence.
-5. Treat litigation submissions as claims by the submitting party; seek independent operational accounts from both sides and Vodafone.
+5. Treat litigation submissions as claims by the submitting party; search for public operational, regulatory or court records from the parties and other independent sources; do not contact the organisations.
 
 **Decision:** Priority documentary PCR-002 lead. Primary fieldwork selection remains conditional on access to at least two materially independent operational perspectives and evidence beyond the judgment.
 
@@ -154,7 +154,7 @@ These positions are not reconciled by the pleadings. The public docket index rec
 3. Reconstruct the competing invoice positions and contractual dispute windows, including the parties' responsibilities to provide and challenge usage data.
 4. Establish what was known by each party at each point, when the discrepancy was detected, what was corrected and how the correction was verified.
 5. Corroborate settlement and dismissal dates using official court records if accessible.
-6. Seek a permissioned, sanitised evidence walkthrough from both parties. The third-party billing provider should be included only if it can be identified through legitimate public evidence or permissioned referral.
+6. Use only public filings, docket records and independently published evidence. Do not request private walkthroughs or contact the parties or billing provider.
 
 **Decision:** Leading PCR-003 documentary case. Strongest of the current candidates for bilateral dispute reconstruction, but primary selection requires independent party access and a non-confidential evidence walkthrough.
 
@@ -170,7 +170,7 @@ These are case-specific research propositions, not findings about prevalence acr
 
 ## Immediate research decisions
 
-1. PCR-002: complete a clause-by-clause documentary chronology and seek permissioned operational perspectives from EE, Virgin Mobile and Vodafone.
-2. PCR-001: request an independent SGN account and identify one bounded service event, with Arqiva's multi-MNO dependency and SLA claims as the screening focus.
-3. PCR-003: verify the T-Mobile/Lycamobile settlement and dismissal against official records, then assess whether both parties can participate in a sanitised evidence walkthrough.
+1. PCR-002: complete a clause-by-clause public-document chronology using judgments, regulatory material and disclosed contract records only.
+2. PCR-001: search public sources for a bounded service event that can test Arqiva's multi-MNO dependency and SLA claims.
+3. PCR-003: verify the T-Mobile/Lycamobile settlement and dismissal against official records if accessible without contacting the parties.
 4. Keep all primary case records in planned status until consent, access and evidence conditions are satisfied.

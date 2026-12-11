@@ -142,3 +142,24 @@ questions:
     domains: [NG-BSS, NG-OSS, cross_domain]
     priority: high
     evidence_gaps: [baseline_cycle_time, human_review_cost, integration_effort, exception_rate, deployment_lead_time, cashable_benefit, assurance_cost]
+  - id: NGBOSS-RQ-021
+    theme: "Wholesale usage evidence and invoice auditability"
+    question: "What evidence chain, audit rights and correction mechanisms establish completeness and reproducibility from subscriber or resource identity through usage, mediation, rating, invoice, payment, deposit and dispute closure?"
+    stakeholder_groups: [network_operators, mvnos, wholesale_customers, billing_providers, finance_controllers, auditors, legal_teams]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [identity_to_usage_completeness, mediation_lineage, invoice_reproducibility, audit_rights, disputed_amount_handling, deposit_reconciliation, settlement_evidence]
+  - id: NGBOSS-RQ-022
+    theme: "Supplier dependency and platform input economics"
+    question: "How should a provider identify, price, govern and mitigate dependencies on software, cloud, compute, network and data inputs when a supplier may also compete in the downstream service market?"
+    stakeholder_groups: [service_providers, cloud_providers, software_suppliers, enterprise_buyers, procurement_teams, legal_teams, finance_controllers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [input_price_parity, licensing_portability, supplier_concentration, switching_cost, contract_protection, downstream_competition]
+  - id: NGBOSS-RQ-023
+    theme: "Procurement structures and lifecycle accountability"
+    question: "How do buyers structure multi-lot frameworks, prime-provider contracts, call-offs, service changes and assurance obligations, and how do these structures affect supplier economics and end-to-end accountability?"
+    stakeholder_groups: [enterprise_buyers, public_procurement_authorities, operators, managed_service_providers, resellers, systems_integrators, auditors]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [framework_to_calloff_conversion, prime_subcontractor_boundary, service_change_pricing, performance_evidence, supplier_margin, outcome_measurement]

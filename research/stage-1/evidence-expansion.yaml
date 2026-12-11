@@ -807,3 +807,93 @@ evidence:
     claim_scope: "Vodafone Group H1 FY27 Results Presentation."
     claim_maturity: measured
     research_domains: [operator_economics, enterprise_services, revenue_diversification]
+  - id: EVD-056
+    title: "Wholesale usage completeness depended on subscriber identity allocation and third-party billing mediation"
+    source_refs: [SRC-054]
+    evidence_class: court_filed_party_pleading
+    epistemic_status: sourced
+    observation: "T-Mobile's complaint states that it supplied CDRs at 15-minute intervals and monthly, plus usage and invoice reports. It alleges that IMSIs assigned to Lycamobile were not allocated to the third-party billing service processing its usage, causing some subscriber data usage to be omitted from billing records. T-Mobile states that it corrected the allocation by 31 August 2022."
+    interpretation: "A defect in identity-to-processing configuration can affect usage completeness before rating and invoice generation."
+    potential_implications: ["Link subscriber identity ranges, provisioning, network usage, mediation inclusion and invoice totals.", "Detect anomalous zero-usage populations and identity-range coverage gaps.", "Assign responsibility for measurement, mediation, billing and evidence delivery."]
+    confidence: medium
+    importance: very_high
+    limitations: ["Plaintiff allegations, not judicial findings.", "Underlying CDRs, identity mapping and processor logs are not public."]
+    observed_at: "2026-12-11"
+    claim_scope: "T-Mobile complaint, King County Superior Court No. 22-2-20756-6 SEA."
+    claim_maturity: unknown
+    research_domains: [wholesale_billing, usage_evidence, identity_and_provisioning, revenue_assurance]
+  - id: EVD-057
+    title: "The wholesale customer challenged data accuracy, invoice reproducibility and deposit application"
+    source_refs: [SRC-055]
+    evidence_class: court_filed_party_pleading
+    epistemic_status: sourced
+    observation: "Lycamobile's answer and counterclaim alleges that usage information had been inaccurate for approximately 16 months, that it notified T-Mobile of CDR inaccuracies in July 2022, and that it lacked sufficient detail to audit increased charges. It challenged the application of disputed amounts against its security deposit."
+    interpretation: "The dispute concerns not only data correctness but also meaningful auditability, allocation of measurement and billing responsibility, contractual payment mechanics and dispute resolution."
+    potential_implications: ["Provide a reproducible bridge from source records to rated units, invoice lines, minimum commitments and adjustments.", "Separate disputed and undisputed amounts in payment and deposit workflows.", "Make correction and audit rights explicit."]
+    confidence: medium
+    importance: very_high
+    limitations: ["Defendant allegations, not judicial findings.", "Underlying records and settlement terms are not public."]
+    observed_at: "2026-12-11"
+    claim_scope: "Lycamobile answer and counterclaim filed 20 January 2023."
+    claim_maturity: unknown
+    research_domains: [wholesale_billing, commercial_disputes, auditability, financial_controls]
+  - id: EVD-058
+    title: "The T-Mobile and Lycamobile litigation ended after a reported settlement with terms undisclosed"
+    source_refs: [SRC-056]
+    evidence_class: secondary_court_docket_index
+    epistemic_status: sourced
+    observation: "Trellis records a notice of settlement on 11 September 2024 and an order of dismissal with prejudice on 19 September 2024."
+    interpretation: "The public record reviewed establishes reported procedural closure, not which party's account was accepted or whether any payment, credit or adjustment occurred."
+    potential_implications: ["Distinguish dispute closure, legal disposition, financial settlement and operational remediation.", "Retain settlement terms as unknown unless official records establish them."]
+    confidence: medium
+    importance: high
+    limitations: ["Secondary docket index; official signed order not obtained.", "No settlement amount, admissions or adjustment is established."]
+    observed_at: "2026-12-11"
+    claim_scope: "King County Superior Court No. 22-2-20756-6 SEA."
+    claim_maturity: unknown
+    research_domains: [commercial_disputes, settlement, evidence_preservation]
+  - id: EVD-059
+    title: "Cloud software licensing litigation highlights strategic input-price dependencies"
+    source_refs: [SRC-057]
+    evidence_class: independent_legal_and_market_reporting
+    epistemic_status: sourced
+    observation: "Reuters reports that the UK Competition Appeal Tribunal certified a collective claim alleging higher Windows Server wholesale licensing prices on rival cloud platforms than on Azure. Microsoft disputes the allegations; certification did not determine liability or loss."
+    interpretation: "A provider's economics and customer portability can depend on software inputs supplied by an organisation that also competes downstream. This is a comparative platform-economics case, not a telecom billing precedent."
+    potential_implications: ["Model software licensing and other critical third-party inputs in total service cost.", "Test portability, supplier concentration and exit protections.", "Identify where a proposed moat depends on an input controlled by a competitor."]
+    confidence: medium
+    importance: high
+    limitations: ["Procedural stage only; no finding of infringement, causation or damages.", "Reported claim valuation is not an award."]
+    observed_at: "2026-12-11"
+    claim_scope: "UK collective claim concerning Windows Server licensing, reported 21 April 2026."
+    claim_maturity: unknown
+    research_domains: [cloud_economics, platform_competition, supplier_dependency]
+  - id: EVD-060
+    title: "UK public mobile framework separates catalogue supply, mobile solutions and telecoms audit"
+    source_refs: [SRC-058]
+    evidence_class: public_procurement_award_record
+    epistemic_status: sourced
+    observation: "The 2026 Mobile Voice and Data Services 2 framework separates mobile catalogue and optional services (£1.1bn ex VAT), mobile solutions (£300m) and telecommunications audit/advisory (£100m). Multiple operators, resellers and specialist suppliers were appointed, with different quality/price weightings by lot and call-offs permitted with or without further competition."
+    interpretation: "Procurement design separates catalogue supply, integrated solutions and independent assurance. Published framework values are ceilings, not actual spend or guaranteed supplier revenue."
+    potential_implications: ["Model framework admission and call-off economics separately.", "Represent supplier role, lot scope, competition route and buyer-side governance.", "Examine independent assurance as a distinct ecosystem service."]
+    confidence: high
+    importance: high
+    limitations: ["Secondary summary of official notices.", "Call-off spend, supplier revenue, margins and delivery outcomes are not disclosed."]
+    observed_at: "2026-12-11"
+    claim_scope: "Crown Commercial Service Mobile Voice and Data Services 2, September 2026."
+    claim_maturity: measured
+    research_domains: [enterprise_procurement, commercial_models, supplier_ecosystems]
+  - id: EVD-061
+    title: "Managed network procurement makes integration and lifecycle change explicit"
+    source_refs: [SRC-059]
+    evidence_class: public_procurement_contract_record
+    epistemic_status: sourced
+    observation: "Essex County Council's managed network procurement describes a unified service across approximately 175 sites and around 9,000 users, replacing Wi-Fi, LAN and WAN components. The scope includes proactive support, reporting, commercial flexibility, cost and carbon insight, cloud use and continuity. The award to MLL Telecom is reported at £24.208m ex VAT for seven years."
+    interpretation: "The buyer is procuring a managed operational service rather than only circuits or equipment. The notice anticipates organisational changes that may affect contract entity, volume and scope."
+    potential_implications: ["Treat site, user, legal-entity and supplier changes as contract lifecycle events.", "Link performance and cost reporting to buyer outcomes.", "Separate prime-provider accountability from underlying supplier dependencies."]
+    confidence: high
+    importance: high
+    limitations: ["Detailed unit prices, subcontracts, service-credit mechanics and achieved savings are not disclosed.", "Award value does not establish margin or performance."]
+    observed_at: "2026-12-11"
+    claim_scope: "Essex County Council Managed Network Services contract, signed 29 May 2026."
+    claim_maturity: measured
+    research_domains: [managed_services, enterprise_procurement, service_lifecycle, contract_change]

@@ -1,6 +1,6 @@
 # Primary case reconstruction workbench
 
-These three records are **research plans and empty capture structures**, not evidence that interviews or case access have been secured.
+These records are **primary-case plans and capture structures**, not evidence that interviews, recruitment or case access have been secured.
 
 | Case | Scenario | Reconstruction focus |
 |---|---|---|
@@ -8,16 +8,14 @@ These three records are **research plans and empty capture structures**, not evi
 | [PCR-002](primary-cases/PCR-002-provider-substitution.yaml) | SCN-007 | Provider migration, portability and continuity |
 | [PCR-003](primary-cases/PCR-003-usage-settlement-dispute.yaml) | SCN-008 | Usage measurement, charging and settlement dispute |
 
-See the [documentary case reconstruction](documentary-case-reconstruction.md) for public-source chronologies and evidence limitations. This desk research does not change the primary case records from planned status.
+See the [documentary case reconstruction](documentary-case-reconstruction.md) for public-source chronologies and evidence limitations. Public documentary research is the active method. Do not initiate interviews, recruitment, referrals, evidence requests or other contact with organisations or participants.
 
-Use the [reconstruction protocol](../primary-case-reconstruction-protocol.md) and [JSON Schema](../../../schemas/primary-case-reconstruction.schema.json) for all records.
+The [reconstruction protocol](../primary-case-reconstruction-protocol.md) and [JSON Schema](../../../schemas/primary-case-reconstruction.schema.json) remain available as methodological assets. Their historical fieldwork steps are not authorised for execution under the current programme remit.
 
-## Research sequence
-1. Identify a bounded real event and a case owner.
-2. Recruit participants from at least two materially different roles or organisations.
-3. Agree consent, attribution and sanitisation before collecting artefacts.
-4. Reconstruct chronology, decisions, hand-offs and authority.
-5. Corroborate material claims and seek counter-evidence.
-6. Assess scenario implications only after evidence review.
+## Current research sequence
 
-A case must remain in its actual research status. Do not fill templates with illustrative or invented findings.
+1. Extend public-source chronologies and identify primary records.
+2. Separate party allegations, judicial findings, provider statements and research inferences.
+3. Corroborate material claims with independent public sources where possible.
+4. Record unknowns and limitations; do not populate private evidence fields with assumptions.
+5. Keep primary-case records in their actual status. Documentary reconstruction does not imply participant access.

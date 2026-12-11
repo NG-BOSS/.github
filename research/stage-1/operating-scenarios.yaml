@@ -285,3 +285,23 @@ scenarios:
     evidence_refs: [EVD-054, EVD-055]
     assumptions: [ai_assistance_is_reviewable, baseline_metrics_exist_or_can_be_reconstructed]
     validation_needs: [public_operational_metrics, public_product_launch_timelines, public_ai_governance_and_assurance_material]
+  - id: NGBOSS-SCN-016
+    title: "Govern a managed network service across contract, site and supplier changes"
+    status: proposed
+    time_horizon: near_to_medium_term
+    context: "A buyer consolidates multiple site networks into a managed service. A prime provider coordinates access, equipment, cloud connectivity, security and support while the buyer's site estate, users and organisational structure may change during the contract."
+    trigger: "A contract is awarded or a material change in site count, user population, service scope, legal entity or underlying supplier occurs."
+    actors: [enterprise_buyer, procurement_authority, prime_service_provider, network_operator, technology_supplier, cloud_provider, subcontractor, service_owner, finance_controller, assurance_owner]
+    objectives: [maintain_service_continuity, control_contract_change, preserve_cost_transparency, verify_service_outcomes, maintain_supplier_accountability]
+    preconditions: [contract_scope_baselined, service_levels_defined, supplier_roles_recorded, change_authority_defined]
+    main_flow: [establish_contract_baseline, map_sites_users_and_services, assign_prime_and_subcontractor_responsibilities, record_service_and_cost_baselines, detect_scope_or_supplier_change, assess_operational_and_commercial_impact, approve_change, implement_and_assure_change, reconcile_cost_and_service_measures, report_outcomes]
+    exception_paths: [unpriced_scope_change, supplier_exit, site_transfer, service_level_breach, conflicting_supplier_records, buyer_legal_entity_change]
+    decision_points: [whether_change_is_in_scope, whether_to_recompete, who_approves_price_change, who_accepts_service_risk, whether_to_replace_subcontractor]
+    information_needs: [contract_versions, site_and_user_inventory, service_dependencies, supplier_terms, unit_prices, service_level_evidence, change_requests, approval_records, invoices, performance_reports]
+    control_and_authority_questions: [who_can_commit_change, who_owns_end_to_end_service, who_accepts_subcontractor_risk, who_verifies_savings_and_service_quality]
+    outcome_measures: [service_availability, change_lead_time, change_cost, cost_per_site_or_user, service_credit_value, incident_resolution, buyer_outcome_attainment]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-018, NGBOSS-RQ-023]
+    evidence_refs: [EVD-060, EVD-061]
+    assumptions: [contract_scope_and_change_events_are_recorded, service_measures_can_be_reconciled_to_cost]
+    validation_needs: [official_contract_schedules, call_off_awards, buyer_performance_reports, supplier_subcontracting_disclosures]

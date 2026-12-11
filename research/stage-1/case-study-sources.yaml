@@ -66,3 +66,51 @@ sources:
     source_perspective: "Industry association report of a planned live NTN demonstration"
     source_type: "demonstration_announcement"
     limitations: ["Planned demonstration is not evidence of commercial availability or repeatable continuity.", "Results, device support and operational integration require follow-up."]
+  - id: CASE-SRC-009
+    title: "T-Mobile USA complaint, T-Mobile USA Inc. v. Lycamobile USA Inc."
+    publisher: "King County Superior Court; T-Mobile USA Inc."
+    publication_date: "2022-12-16"
+    url: "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt47a6555fe800fff8/6626a1f8aabe2603ae62f24e/13.pdf"
+    source_perspective: "Plaintiff pleading on wholesale CDRs, IMSI allocation, billing mediation and invoices"
+    source_type: "court_filed_party_pleading"
+    limitations: ["Allegations are not findings.", "Underlying usage and billing artefacts are not public."]
+  - id: CASE-SRC-010
+    title: "Lycamobile USA answer and counterclaim"
+    publisher: "King County Superior Court; Lycamobile USA Inc."
+    publication_date: "2023-01-20"
+    url: "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt88bca82c7fe88dfa/6626a22625f1eb17ad377729/30.pdf"
+    source_perspective: "Defendant pleading on data accuracy, auditability, contract pricing and deposit application"
+    source_type: "court_filed_party_pleading"
+    limitations: ["Allegations are not findings.", "Complete technical and commercial evidence is not public."]
+  - id: CASE-SRC-011
+    title: "T-Mobile USA Inc. v. Lycamobile USA Inc. docket chronology"
+    publisher: "Trellis"
+    publication_date: "2024-09"
+    url: "https://trellis.law/case/53033/22-2-20756-6-sea/t-mobile-usa-inc-vs-lycamobile-usa-inc"
+    source_perspective: "Secondary docket index reporting settlement notice and dismissal"
+    source_type: "secondary_court_docket_index"
+    limitations: ["Official signed order not obtained.", "Settlement terms unknown."]
+  - id: CASE-SRC-012
+    title: "Microsoft must face $2.8 billion UK lawsuit over cloud computing licences"
+    publisher: "Reuters"
+    publication_date: "2026-04-21"
+    url: "https://www.reuters.com/sustainability/boards-policy-regulation/microsoft-must-face-28-billion-uk-lawsuit-over-cloud-computing-licences-2026-04-21/"
+    source_perspective: "Independent reporting on a certified collective claim about cloud software licensing economics"
+    source_type: "independent_legal_and_market_reporting"
+    limitations: ["Procedural certification is not a finding of liability.", "Microsoft disputes the allegations."]
+  - id: CASE-SRC-013
+    title: "Mobile Voice and Data Services 2 framework award"
+    publisher: "Crown Commercial Service; D3 Tenders"
+    publication_date: "2026-09-07"
+    url: "https://d3tenders.com/contract/?ocid=ocds-h6vhtk-04fc61"
+    source_perspective: "Public framework award covering mobile supply, solutions and telecoms audit/advisory lots"
+    source_type: "public_procurement_award_record"
+    limitations: ["Framework values are ceilings, not actual spend.", "Call-off outcomes are not included."]
+  - id: CASE-SRC-014
+    title: "Essex County Council Managed Network Services contract"
+    publisher: "Essex County Council; OpenContracts"
+    publication_date: "2026-06-26"
+    url: "https://opencontracts.uk/contract/managed-network-services-0592b5"
+    source_perspective: "Public managed-network award and scope record"
+    source_type: "public_procurement_contract_record"
+    limitations: ["Detailed pricing and subcontracts are not disclosed.", "Award value is not margin or proof of outcomes."]

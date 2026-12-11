@@ -508,3 +508,63 @@ sources:
     limitations:
       - "Issuer-reported results; category definitions include IoT, cloud, security, SDN and digital solutions."
       - "Revenue growth does not establish category profitability, incremental cash generation or capital efficiency."
+  - id: SRC-054
+    title: "T-Mobile USA complaint, T-Mobile USA Inc. v. Lycamobile USA Inc."
+    publisher: "King County Superior Court; T-Mobile USA Inc."
+    url: "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt47a6555fe800fff8/6626a1f8aabe2603ae62f24e/13.pdf"
+    publication_date: "2022-12-16"
+    accessed_date: "2026-12-11"
+    source_type: "court_filed_party_pleading"
+    perspective: "Plaintiff allegations about wholesale CDRs, IMSI allocation, third-party billing mediation, invoices and payment"
+    supports: [EVD-056]
+    limitations: ["Party allegations, not judicial findings.", "Underlying CDRs, IMSI mapping and billing processor records are not public."]
+  - id: SRC-055
+    title: "Lycamobile USA answer and counterclaim"
+    publisher: "King County Superior Court; Lycamobile USA Inc."
+    url: "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt88bca82c7fe88dfa/6626a22625f1eb17ad377729/30.pdf"
+    publication_date: "2023-01-20"
+    accessed_date: "2026-12-11"
+    source_type: "court_filed_party_pleading"
+    perspective: "Defendant allegations about usage-data accuracy, auditability, contract pricing and deposit application"
+    supports: [EVD-057]
+    limitations: ["Party allegations, not judicial findings.", "Underlying datasets and settlement terms are not public."]
+  - id: SRC-056
+    title: "T-Mobile USA Inc. v. Lycamobile USA Inc. docket chronology"
+    publisher: "Trellis"
+    url: "https://trellis.law/case/53033/22-2-20756-6-sea/t-mobile-usa-inc-vs-lycamobile-usa-inc"
+    publication_date: "2024-09"
+    accessed_date: "2026-12-11"
+    source_type: "secondary_court_docket_index"
+    perspective: "Reported notice of settlement and dismissal with prejudice"
+    supports: [EVD-058]
+    limitations: ["Secondary docket index, not official signed court documents.", "Settlement terms, admissions and financial adjustments are unknown."]
+  - id: SRC-057
+    title: "Microsoft must face $2.8 billion UK lawsuit over cloud computing licences"
+    publisher: "Reuters"
+    url: "https://www.reuters.com/sustainability/boards-policy-regulation/microsoft-must-face-28-billion-uk-lawsuit-over-cloud-computing-licences-2026-04-21/"
+    publication_date: "2026-04-21"
+    accessed_date: "2026-12-11"
+    source_type: "independent_legal_and_market_reporting"
+    perspective: "Competition Appeal Tribunal certification of a collective cloud software licensing claim"
+    supports: [EVD-059]
+    limitations: ["Certification is procedural, not a finding of infringement or loss.", "Microsoft disputes the allegations."]
+  - id: SRC-058
+    title: "Mobile Voice and Data Services 2 framework award"
+    publisher: "Crown Commercial Service; D3 Tenders"
+    url: "https://d3tenders.com/contract/?ocid=ocds-h6vhtk-04fc61"
+    publication_date: "2026-09-07"
+    accessed_date: "2026-12-11"
+    source_type: "public_procurement_award_record"
+    perspective: "Framework lots, supplier panels, framework values, evaluation weightings and call-off structure"
+    supports: [EVD-060]
+    limitations: ["Framework values are not actual spend or guaranteed revenue.", "Call-off economics and supplier margins are not disclosed."]
+  - id: SRC-059
+    title: "Essex County Council Managed Network Services contract"
+    publisher: "Essex County Council; OpenContracts"
+    url: "https://opencontracts.uk/contract/managed-network-services-0592b5"
+    publication_date: "2026-06-26"
+    accessed_date: "2026-12-11"
+    source_type: "public_procurement_contract_record"
+    perspective: "Managed network service scope, award value, term, site/user scale and change provisions"
+    supports: [EVD-061]
+    limitations: ["Detailed unit prices, subcontracts and performance data are not disclosed.", "Award value is not supplier margin or proof of outcomes."]

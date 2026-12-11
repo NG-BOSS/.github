@@ -1,7 +1,7 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
 status: preliminary_case_inventory
-research_cutoff: "2026-12-08"
+research_cutoff: "2026-12-11"
 cases:
   - id: CASE-001
     title: "Commercial network API ecosystem and channel-mediated distribution"
@@ -81,6 +81,58 @@ cases:
     research_questions: ["How is terrestrial core integration achieved?", "Who controls service selection and customer policy?", "What service levels, charging and fault-management arrangements are agreed?"]
     initial_assessment: not_tested
     confidence: low
+  - id: CASE-007
+    title: "T-Mobile USA and Lycamobile USA wholesale usage-data and invoice dispute"
+    organisations: ["T-Mobile USA Inc.", "Lycamobile USA Inc.", "Unnamed third-party billing service provider"]
+    geography: "United States; King County, Washington"
+    scenario_refs: [NGBOSS-SCN-008, NGBOSS-SCN-010, NGBOSS-SCN-013]
+    source_refs: [CASE-SRC-009, CASE-SRC-010, CASE-SRC-011]
+    maturity: measured
+    claims: ["Pleadings describe a wholesale agreement with recurring and usage-based charges, minimum commitments, advance payments and a security deposit.", "T-Mobile alleged an IMSI allocation error caused some usage to be omitted from billing records and said it corrected the allocation by 31 August 2022.", "Lycamobile alleged inaccurate usage data, inadequate auditability and improper deposit application.", "A secondary docket index reports a settlement notice and dismissal with prejudice in September 2024."]
+    limitations: ["Opposing pleadings are allegations, not findings.", "Underlying CDRs, IMSI mapping, mediation outputs and invoice calculations are not public.", "Settlement terms and financial adjustments are unknown."]
+    missing_perspectives: ["third-party billing processor", "independent billing auditor", "official signed dismissal order"]
+    research_questions: ["How is identity-to-usage completeness proven?", "What constitutes meaningful invoice auditability?", "How are disputed and undisputed sums and deposits reconciled?"]
+    initial_assessment: partially_supports
+    confidence: medium
+  - id: CASE-008
+    title: "Microsoft Windows Server licensing claim across competing cloud platforms"
+    organisations: ["Microsoft", "UK business claimant class", "Amazon Web Services", "Google Cloud", "Alibaba Cloud"]
+    geography: "United Kingdom"
+    scenario_refs: [NGBOSS-SCN-014, NGBOSS-SCN-002]
+    source_refs: [CASE-SRC-012]
+    maturity: measured
+    claims: ["Reuters reports certification of a collective claim alleging higher Windows Server wholesale prices on rival clouds than on Azure.", "The claim raises the effect of software input pricing on cloud competition and enterprise costs."]
+    limitations: ["Procedural certification is not a liability finding.", "Microsoft disputes the allegations and the reported claim valuation is not an award."]
+    missing_perspectives: ["cloud-provider cost evidence", "customer-level licensing data", "final tribunal determination"]
+    research_questions: ["How should providers model critical software input costs?", "How do licensing terms affect portability and supplier dependency?"]
+    initial_assessment: qualifies
+    confidence: medium
+  - id: CASE-009
+    title: "UK central-government mobile services framework procurement"
+    organisations: ["Crown Commercial Service", "Gamma Network Solutions", "Virgin Media Business", "British Telecommunications", "Vodafone", "SCG Corporate", "Pelion IoT", "specialist telecoms audit suppliers"]
+    geography: "United Kingdom and specified Crown Dependencies and Overseas Territories"
+    scenario_refs: [NGBOSS-SCN-014, NGBOSS-SCN-002]
+    source_refs: [CASE-SRC-013]
+    maturity: deployed
+    claims: ["The 2026 framework separates mobile catalogue and optional services, mobile solutions, and telecoms audit/advisory into three lots.", "Multiple operators, resellers and specialist suppliers were appointed with different quality/price weightings.", "Call-offs may be made with or without further competition."]
+    limitations: ["Framework values are not actual spend or guaranteed supplier revenue.", "Call-off volumes, supplier margins and performance are not disclosed."]
+    missing_perspectives: ["call-off awards", "buyer evaluations", "supplier delivery and margin data"]
+    research_questions: ["Who wins actual call-offs and why?", "How are catalogue, integration and assurance responsibilities divided?"]
+    initial_assessment: partially_supports
+    confidence: high
+  - id: CASE-010
+    title: "Essex County Council managed network services award"
+    organisations: ["Essex County Council", "MLL Telecom Ltd.", "Underlying technology and connectivity suppliers not identified"]
+    geography: "Essex, England"
+    scenario_refs: [NGBOSS-SCN-014, NGBOSS-SCN-016, NGBOSS-SCN-002]
+    source_refs: [CASE-SRC-014]
+    maturity: deployed
+    claims: ["The award covers a unified managed network across approximately 175 sites and around 9,000 users, replacing Wi-Fi, LAN and WAN components.", "The scope includes proactive support, reporting, commercial flexibility, cost and carbon insight, cloud use and continuity.", "The reported award is £24.208m excluding VAT for seven years."]
+    limitations: ["Detailed unit prices, subcontracts, service-credit mechanics and achieved savings are not disclosed.", "Award value does not establish supplier margin or performance."]
+    missing_perspectives: ["buyer performance reports", "signed contract schedules", "underlying supplier arrangements"]
+    research_questions: ["How is prime accountability separated from subcontractor execution?", "How are site and scope changes priced and approved?"]
+    initial_assessment: partially_supports
+    confidence: high
 scenario_assessments:
   - scenario_ref: NGBOSS-SCN-002
     judgement: partially_supports
@@ -107,9 +159,9 @@ scenario_assessments:
     rationale: "The initial public cases do not provide sufficient evidence of provider substitution while preserving contractual service accountability."
     key_gap: "A real enterprise provider migration or substitution case, including data portability, contract transfer, service continuity and liability."
   - scenario_ref: NGBOSS-SCN-008
-    judgement: not_tested
-    rationale: "The available network API ecosystem evidence demonstrates capability exposure and channel activity but does not disclose sufficiently detailed usage metering, multi-party reconciliation or disputed settlement journeys."
-    key_gap: "A documented network API or multi-provider service usage dispute with source records, rating, contractual interpretation and resolution."
+    judgement: partially_supports
+    rationale: "The T-Mobile and Lycamobile pleadings document a wholesale usage-data and invoice dispute involving identity allocation, CDR reporting, invoice challenge, payment commitments and deposits. Competing allegations are not adjudicated, and the full evidence chain and settlement terms remain unavailable."
+    key_gap: "Underlying CDRs, identity-allocation and mediation records, reproducible rating calculations and official settlement documentation."
   - scenario_ref: NGBOSS-SCN-009
     judgement: partially_supports
     rationale: "Agentic and multi-agent network operations are documented, but detailed evidence of failed autonomous actions, containment, rollback, compensation and customer recourse is missing."
