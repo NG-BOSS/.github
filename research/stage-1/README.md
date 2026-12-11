@@ -29,19 +29,19 @@ A public statement establishes what its author or reported population said. It d
 
 | Asset | Purpose |
 |---|---|
-| Source register and source expansion | Canonical source provenance, publication/access dates, perspective and limitations |
-| Evidence register and evidence expansion | Atomic observations, attributed claims, interpretations and implications |
-| Industry needs register | Publicly expressed expectations, ambitions, requirements and challenges |
-| Public evidence method | Public source types, attribution, legal/filing interpretation, corroboration and temporal rules |
-| Research corpus model | Canonical record chain, identifiers, ownership and temporal integrity |
-| Change-driver assessment | Cross-domain external forces and uncertainties |
-| Stakeholder ambitions | Initial ambition and tension hypotheses |
-| Research questions and research agenda | Questions and prioritised work packages |
-| Cross-cutting tensions | Unresolved tensions to test |
-| Operating scenario catalogue | Proposed cross-ecosystem operating scenarios |
-| Industry case register | Public case inventory and scenario-level assessments |
-| Primary case reconstruction | Optional documentary case workbench |
-| Fieldwork recruitment workbench | Optional supplementary primary-research preparation; not a prerequisite |
+| [Source register](source-register.yaml) and [source expansion](source-expansion.yaml) | Canonical source provenance, publication/access dates, perspective and limitations |
+| [Evidence register](evidence-register.yaml) and [evidence expansion](evidence-expansion.yaml) | Atomic observations, attributed claims, interpretations and implications |
+| [Industry needs register](industry-needs-register.yaml) | Publicly expressed expectations, ambitions, requirements and challenges |
+| [Public evidence method](public-evidence-method.md) | Public source types, attribution, legal/filing interpretation, corroboration and temporal rules |
+| [Research corpus model](../corpus-model.md) | Canonical record chain, identifiers, ownership and temporal integrity |
+| [Change-driver assessment](change-driver-assessment.yaml) | Cross-domain external forces and uncertainties |
+| [Stakeholder ambitions](stakeholder-ambitions.yaml) | Initial ambition and tension hypotheses |
+| [Research questions](research-questions.yaml) and [research agenda](research-agenda.yaml) | Questions and prioritised work packages |
+| [Cross-cutting tensions](cross-cutting-tensions.yaml) | Unresolved tensions to test |
+| [Operating scenario catalogue](operating-scenarios.yaml) | Proposed cross-ecosystem operating scenarios |
+| [Industry case register](industry-case-register.yaml) | Public case inventory and scenario-level assessments |
+| [Primary case reconstruction](primary-case-reconstruction/README.md) | Optional documentary case workbench |
+| [Fieldwork recruitment workbench](fieldwork-recruitment/README.md) | Optional supplementary primary-research preparation; not a prerequisite |
 
 ## Two complementary research streams
 
@@ -64,7 +64,7 @@ The programme maintains separate assessments for:
 - Future significance: increasing, stable, transforming, declining or uncertain.
 - Confidence: low, medium, high or to be assessed.
 
-The first dated baseline is in the programme requirement baseline, with changes preserved in requirement history. A public statement or strategic ambition is not sufficient evidence that a requirement is unmet. Satisfaction requires evidence about a defined system, organisation, scope and time period.
+The first dated baseline is in the [programme requirement baseline](../../requirements/requirement-baseline.yaml), with changes preserved in [requirement history](../../requirements/requirement-history.yaml). A public statement or strategic ambition is not sufficient evidence that a requirement is unmet. Satisfaction requires evidence about a defined system, organisation, scope and time period.
 
 ## Preliminary research priorities
 
