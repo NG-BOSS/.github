@@ -820,7 +820,7 @@ evidence:
     limitations: ["Plaintiff allegations, not judicial findings.", "Underlying CDRs, identity mapping and processor logs are not public."]
     observed_at: "2026-12-11"
     claim_scope: "T-Mobile complaint, King County Superior Court No. 22-2-20756-6 SEA."
-    claim_maturity: emerging
+    claim_maturity: unknown
     research_domains: [wholesale_billing, usage_evidence, identity_and_provisioning, revenue_assurance]
   - id: EVD-057
     title: "The wholesale customer challenged data accuracy, invoice reproducibility and deposit application"
@@ -835,7 +835,7 @@ evidence:
     limitations: ["Defendant allegations, not judicial findings.", "Underlying records and settlement terms are not public."]
     observed_at: "2026-12-11"
     claim_scope: "Lycamobile answer and counterclaim filed 20 January 2023."
-    claim_maturity: emerging
+    claim_maturity: unknown
     research_domains: [wholesale_billing, commercial_disputes, auditability, financial_controls]
   - id: EVD-058
     title: "The T-Mobile and Lycamobile litigation ended after a reported settlement with terms undisclosed"
@@ -850,7 +850,7 @@ evidence:
     limitations: ["Secondary docket index; official signed order not obtained.", "No settlement amount, admissions or adjustment is established."]
     observed_at: "2026-12-11"
     claim_scope: "King County Superior Court No. 22-2-20756-6 SEA."
-    claim_maturity: emerging
+    claim_maturity: unknown
     research_domains: [commercial_disputes, settlement, evidence_preservation]
   - id: EVD-059
     title: "Cloud software licensing litigation highlights strategic input-price dependencies"
@@ -865,7 +865,7 @@ evidence:
     limitations: ["Procedural stage only; no finding of infringement, causation or damages.", "Reported claim valuation is not an award."]
     observed_at: "2026-12-11"
     claim_scope: "UK collective claim concerning Windows Server licensing, reported 21 April 2026."
-    claim_maturity: emerging
+    claim_maturity: unknown
     research_domains: [cloud_economics, platform_competition, supplier_dependency]
   - id: EVD-060
     title: "UK public mobile framework separates catalogue supply, mobile solutions and telecoms audit"
