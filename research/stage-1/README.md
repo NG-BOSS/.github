@@ -27,6 +27,9 @@ A public statement establishes what its author or reported population said. It d
 
 ## Research assets
 
+The [research dossier collection](research-dossiers/README.md) contains cross-source syntheses connecting technology developments and public industry evidence to operating implications and candidate requirements.
+
+
 | Asset | Purpose |
 |---|---|
 | [Source register](source-register.yaml) and [source expansion](source-expansion.yaml) | Canonical source provenance, publication/access dates, perspective and limitations |
