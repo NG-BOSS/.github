@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/NG-BOSS/.github/schemas/requirement-baseline.schema.json",
+  "title":"NG-BOSS Dated Requirement Baseline","type":"object","additionalProperties":false,
+  "required":["schema_version","programme_id","baseline_id","as_of_date","baseline_scope","requirements"],
+  "properties":{
+    "schema_version":{"type":"string"},"programme_id":{"const":"NGBOSS"},
+    "baseline_id":{"type":"string","pattern":"^NGBOSS-BASELINE-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{3}$"},
+    "as_of_date":{"type":"string","format":"date"},"baseline_scope":{"type":"string"},
+    "requirements":{"type":"array","items":{"type":"object"}}
+  }
+}

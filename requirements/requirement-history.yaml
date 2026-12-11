@@ -1,0 +1,42 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+history:
+  - event_id: NGBOSS-RHE-001
+    requirement_ref: NGBOSS-REQ-020
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment:
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      as_of_date: "2026-12-11"
+    reason: "Initial programme-level temporal assessment from the indexed NIST software-agent identity and authority evidence. No operator implementation assessment has been performed."
+    evidence_refs: [EVD-014]
+  - event_id: NGBOSS-RHE-002
+    requirement_ref: NGBOSS-REQ-021
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment:
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      as_of_date: "2026-12-11"
+    reason: "Initial programme-level temporal assessment from the cloud-native telecom operations literature. No operator inventory estate has been assessed."
+    evidence_refs: [EVD-015]
+  - event_id: NGBOSS-RHE-003
+    requirement_ref: NGBOSS-REQ-022
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment:
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: low
+      as_of_date: "2026-12-11"
+    reason: "Initial programme-level hypothesis combining network API market evidence with a prospective agentic API direction. Autonomous commercial execution remains unproven."
+    evidence_refs: [EVD-004, EVD-017]

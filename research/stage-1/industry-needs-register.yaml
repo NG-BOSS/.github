@@ -1,0 +1,54 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+baseline_as_of: "2026-12-11"
+needs:
+  - id: NGBOSS-NEED-001
+    title: Enterprise outcome accountability and ecosystem coordination
+    need_type: expressed_expectation
+    expressed_by:
+      actor_type: surveyed_enterprise_customer_population
+      name: Enterprise organisations represented in the Capgemini B2B Pulse 2026
+      population_or_context: "Survey of 1,100 organisations across 13 countries and sectors, supplemented by executive interviews. The reported percentages describe the survey population, not all enterprise customers."
+      jurisdiction: [multi_country]
+    statement: "The report states that 74% of surveyed organisations expect telecommunications providers to be accountable for business results and 65% expect them to orchestrate ecosystems."
+    interpretation: "This is evidence of an expressed expectation in the surveyed population. It does not establish that all enterprises want a telecom provider to act as prime integrator, that they will pay for that role, or that providers currently satisfy it."
+    source_refs: [SRC-011]
+    evidence_refs: [EVD-011]
+    first_observed_at: "2026-02"
+    last_observed_at: null
+    related_need_refs: []
+    related_requirement_refs: []
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "The source is recent and the expectation is strategically relevant, but the survey is not a direct assessment of any named provider's current performance."
+      scope_limitations:
+        - "Survey expectations are not procurement commitments or measured service outcomes."
+        - "The need may vary by enterprise segment, sector, geography and service type."
+  - id: NGBOSS-NEED-002
+    title: Operator interest in sovereign cloud, AI and converged enterprise services
+    need_type: strategic_ambition
+    expressed_by:
+      actor_type: surveyed_telecommunications_operator_sample
+      name: Telecom operators represented in the Analysys Mason 2026 operator survey
+      population_or_context: "Survey of 13 telecom operators. The public summary reports operator-side opportunity perceptions and does not establish enterprise buyer demand."
+      jurisdiction: [multi_market]
+    statement: "The public survey summary identifies sovereign cloud, AI and converged connectivity-cloud-security propositions among leading enterprise cloud opportunities considered by the surveyed operators."
+    interpretation: "This records a supply-side strategic ambition. It creates research questions about service composition, partner responsibility, data locality, assurance and commercial viability, rather than proving a validated market requirement."
+    source_refs: [SRC-016]
+    evidence_refs: [EVD-016]
+    first_observed_at: "2026-11-25"
+    last_observed_at: null
+    related_need_refs: [NGBOSS-NEED-001]
+    related_requirement_refs: []
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: low
+      rationale: "The finding is recent but based on a small operator sample and a public summary. It is a strategic signal, not proof of customer demand or realised capability."
+      scope_limitations:
+        - "Only 13 operators were surveyed."
+        - "The full report is commercially restricted and the public summary is limited."

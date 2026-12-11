@@ -4,8 +4,8 @@ roadmap:
   approach: iterative_stages
   stages:
     - id: STAGE-1
-      name: Outside-in landscape and ambition research
-      outputs: [evidence_register, change_driver_register, stakeholder_ambitions, research_questions, future_scenarios]
+      name: Outside-in landscape, industry needs and future requirements research
+      outputs: [source_register, evidence_register, industry_needs_register, change_driver_register, research_questions, future_scenarios, temporal_requirement_baselines]
     - id: STAGE-2
       name: Future user experience and operating scenarios
       outputs: [actor_model, personas, jobs_to_be_done, experience_principles, end_to_end_scenarios]

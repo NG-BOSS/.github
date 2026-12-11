@@ -1,0 +1,117 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+baseline_id: NGBOSS-BASELINE-2026-12-11-001
+as_of_date: "2026-12-11"
+baseline_scope: "Programme-level research hypotheses derived from the public evidence currently indexed. This is not an assessment of a named operator or deployed product estate."
+requirements:
+  - id: NGBOSS-REQ-020
+    title: Attributable agent identity and delegated authority
+    domain: cross_domain
+    type: trust
+    status: under_research
+    statement: "The operating environment shall be able to identify each software agent acting within a business or operational process, represent the principal and delegation chain under which it acts, and enforce task-scoped authority with attributable records of consequential actions."
+    rationale: "Agent identity, authorization, auditing and non-repudiation are identified as distinct concerns in NIST's proposed work on software-agent identity and authority. Telecom-specific operational safety, commercial authority and liability implications remain to be derived."
+    origin: derived
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-014]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-005]
+    actors: [human_principal, software_agent, service_provider, network_operator]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: []
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2026-02-05"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Cross-sector agent identity and authority concern, with telecom-specific requirements not yet validated."
+      rationale: "The source is a NIST concept paper, not a completed standard. It establishes an active problem space but does not establish current implementation coverage across telecom systems."
+      evidence_refs: [EVD-014]
+      limitations:
+        - "The evidence describes proposed research and does not establish a universally adopted control baseline."
+        - "No operator estate has been assessed for requirement satisfaction."
+  - id: NGBOSS-REQ-021
+    title: Reconciled state across cloud-native network resources
+    domain: NG-OSS
+    type: information
+    status: under_research
+    statement: "The operating environment shall maintain an attributable and reconcilable representation of relevant physical, virtual and cloud-native network resources, their lifecycle state, dependencies and operational relationships across participating platforms."
+    rationale: "Research on cloud-native telecom operations identifies multi-vendor integration and lifecycle coordination challenges. The requirement hypothesis concerns the information and reconciliation problem, not a predetermined inventory product design."
+    origin: derived
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-015]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-003, NGBOSS-SCN-004]
+    actors: [network_operator, infrastructure_provider, service_provider]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: []
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-04-18"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Research-derived requirement hypothesis for cloud-native, multi-vendor telecom environments."
+      rationale: "The cited academic review documents lifecycle and integration challenges, but does not assess individual operators' inventory systems or prove a universal gap."
+      evidence_refs: [EVD-015]
+      limitations:
+        - "The source is a literature review rather than an operator estate assessment."
+        - "Physical, logical and service inventory boundaries require further research."
+  - id: NGBOSS-REQ-022
+    title: Attributable commercialisation of machine-consumed network capabilities
+    domain: cross_domain
+    type: interface
+    status: under_research
+    statement: "The operating environment shall support traceable correlation between a machine or agent identity, its authority to invoke a network capability, the applicable service and commercial entitlement, the invocation and usage evidence, and the resulting charging or settlement event."
+    rationale: "Network API commercialisation and prospective machine consumers raise a cross-domain requirement hypothesis spanning identity, capability exposure, policy, usage attribution and commercial records. Scaled agent-driven network transactions are not established by the cited evidence."
+    origin: derived
+    derived_from:
+      change_drivers: []
+      evidence: [EVD-004, EVD-017]
+      research_questions: []
+      scenarios: [NGBOSS-SCN-005, NGBOSS-SCN-008]
+    actors: [api_consumer, software_agent, network_operator, service_provider, commercial_partner]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: []
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: low
+    temporal:
+      first_observed_at: "2026-07-13"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: low
+      scope: "Forward-looking hypothesis for network API and agent-mediated capability consumption."
+      rationale: "The evidence supports a developing network API ecosystem and a vendor-articulated agentic direction, but does not demonstrate scaled autonomous commercial transactions."
+      evidence_refs: [EVD-004, EVD-017]
+      limitations:
+        - "The agentic API consumption direction is prospective and vendor-authored."
+        - "No evidence currently establishes common charging, settlement or dispute patterns for autonomous agents invoking network capabilities."
