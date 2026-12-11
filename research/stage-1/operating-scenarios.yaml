@@ -164,3 +164,84 @@ scenarios:
     evidence_refs: [EVD-014]
     assumptions: [agentic_operational_authority_is_limited_and_auditable_in_the_target_case, recovery_mechanisms_exist_or_can_be_invoked]
     validation_needs: [automation_failure_or_near_miss_case, agent_identity_and_action_logs, incident_and_audit_interviews]
+
+  - id: NGBOSS-SCN-010
+    title: "Reconcile usage across a service that changes access and infrastructure provider"
+    status: proposed
+    time_horizon: near_to_medium_term
+    context: "An enterprise service uses terrestrial mobile, Wi-Fi and satellite connectivity. Session and access changes produce related charging records from multiple providers."
+    trigger: "A service period closes and the prime provider must calculate customer charges and settle usage with infrastructure partners."
+    actors: [enterprise_customer, prime_service_provider, home_network_operator, visited_network_operator, satellite_provider, wifi_provider, charging_function, billing_provider, settlement_provider]
+    objectives: [establish_usage_completeness, correlate_partial_records, apply_charging_rules, reconcile_partner_charges, explain_customer_charge]
+    preconditions: [provider_contracts_define_measurement_rules, parties_exchange_agreed_records, service_and_party_identifiers_available]
+    main_flow: [collect_source_records, identify_producer_and_context, correlate_records_to_service_and_session, order_partial_records, detect_gaps_and_duplicates, validate_access_transitions, apply_versioned_rules, reconcile_partner_statements, issue_financial_documents, preserve_evidence]
+    exception_paths: [partial_record_missing, records_out_of_order, duplicate_record, clock_skew, late_roaming_record, measurement_definitions_conflict]
+    decision_points: [invoice_provisionally, hold_partner_settlement, assign_source_correction, issue_customer_credit]
+    information_needs: [source_record_id, provider_id, service_and_session_ids, sequence_numbers, event_and_receipt_times, access_context, measurement_units, contract_version, tariff_version, currency_rules, correction_history]
+    control_and_authority_questions: [who_certifies_measurement, who_accepts_partner_record, who_issues_adjustments, who_accesses_subscriber_data]
+    outcome_measures: [record_completeness, unmatched_record_rate, reconciliation_latency, invoice_adjustment_rate, disputed_value]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-013, NGBOSS-RQ-014, NGBOSS-RQ-015, NGBOSS-RQ-016]
+    evidence_refs: [EVD-046, EVD-047, EVD-048]
+    assumptions: [multi_access_service_supported, parties_retain_source_records, correlation_can_be_agreed]
+    validation_needs: [public_3gpp_charging_specs, public_roaming_settlement_processes, published_multi_access_terms, public_dispute_material]
+  - id: NGBOSS-SCN-011
+    title: "Rate and settle an agent-mediated network and edge service"
+    status: proposed
+    time_horizon: medium_term
+    context: "An enterprise agent invokes a network API, requests temporary QoS and triggers edge compute. API aggregator, network operator and edge provider produce invocation, resource and charging records."
+    trigger: "The enterprise receives a usage-based invoice and providers submit charges or revenue-share statements."
+    actors: [enterprise_customer, enterprise_agent, delegated_principal, api_aggregator, network_operator, network_exposure_function, edge_provider, billing_provider, finance_controller]
+    objectives: [attribute_billable_actions, distinguish_retries_from_usage, verify_authority, calculate_partner_shares, explain_charge]
+    preconditions: [agent_authority_registered, contract_defines_billable_units, providers_expose_usage_evidence]
+    main_flow: [agent_requests_service, record_invocation_context, providers_execute, collect_api_and_resource_events, correlate_invocations_and_consumption, identify_retries_and_failures, apply_contract_and_rating_versions, allocate_partner_charges, issue_statements, preserve_evidence]
+    exception_paths: [agent_retry_after_timeout, gateway_replay, resource_reserved_not_consumed, partial_service_failure, provider_units_conflict, delegation_revoked]
+    decision_points: [retry_billable, reservation_chargeable, source_of_truth, agent_spend_authority]
+    information_needs: [agent_and_principal_identity, delegation_scope, invocation_id, idempotency_key, request_and_response_times, provider_event_ids, resource_usage, reservation_and_release, rating_version, partner_allocation_rule]
+    control_and_authority_questions: [who_authorises_agent_spend, who_certifies_consumption, who_resolves_conflicts, who_reverses_charges]
+    outcome_measures: [usage_attribution_accuracy, duplicate_charge_rate, failed_action_charge_rate, cost_to_serve, settlement_latency, dispute_rate]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-013, NGBOSS-RQ-014, NGBOSS-RQ-015]
+    evidence_refs: [EVD-048, EVD-049]
+    assumptions: [agent_invocation_permitted, providers_report_consumption, correlation_possible]
+    validation_needs: [public_network_api_charging_specs, published_api_pricing, public_agent_authority_guidance, documented_retry_behaviour]
+  - id: NGBOSS-SCN-012
+    title: "Reconcile wholesale roaming charges before retail billing"
+    status: proposed
+    time_horizon: current_to_near_term
+    context: "A home network receives TAP or BCE records and charging documents from visited networks and validates partner invoices before subscriber billing."
+    trigger: "A wholesale reporting period closes or a visited network submits a charging document."
+    actors: [home_network_operator, visited_network_operator, roaming_broker, charging_gateway_function, billing_domain, settlement_team, finance_controller, subscriber_billing]
+    objectives: [verify_partner_invoice, reconcile_usage_and_charges, handle_rejections, preserve_dispute_evidence, bill_subscriber_correctly]
+    preconditions: [roaming_agreement_defined, settlement_process_agreed, currency_rules_known]
+    main_flow: [receive_partner_reports, validate_format_and_period, reconcile_home_records, apply_currency_rules, classify_matches_and_exceptions, accept_or_reject_records, resolve_disputes, authorise_settlement, pass_validated_charges_to_billing, archive_evidence]
+    exception_paths: [record_rejected, report_incomplete, usage_disagrees, wrong_currency, document_mismatch, late_correction]
+    decision_points: [accept_invoice, withhold_disputed_amount, rebill_subscriber, approve_adjustment]
+    information_needs: [TAP_or_BCE_report, usage_record, charging_document, roaming_agreement, currency_rule, subscriber_reference, home_record, rejection_reason, dispute_status, settlement_status]
+    control_and_authority_questions: [who_owns_partner_acceptance, who_adjusts_wholesale_amount, who_authorises_retail_billing, who_closes_dispute]
+    outcome_measures: [invoice_match_rate, settlement_cycle_time, rejected_record_rate, dispute_age, retail_adjustment_rate]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-015, NGBOSS-RQ-016]
+    evidence_refs: [EVD-046, EVD-048]
+    assumptions: [public_process_representative_of_case, contract_defines_dispute_rules]
+    validation_needs: [3gpp_release19_spec, gsma_public_tap_bce_descriptions, public_roaming_terms, public_settlement_case_material]
+  - id: NGBOSS-SCN-013
+    title: "Reconstruct a disputed charge using preserved source and calculation evidence"
+    status: proposed
+    time_horizon: current_to_near_term
+    context: "An enterprise disputes an invoice combining network usage, API invocations, edge compute and partner charges after source systems or signing keys have changed."
+    trigger: "Customer or partner requests proof of what was measured, how it was attributed and which rules applied."
+    actors: [enterprise_customer, prime_service_provider, network_operator, edge_provider, api_aggregator, billing_provider, finance_controller, auditor, records_manager, security_owner]
+    objectives: [reconstruct_usage, verify_integrity, reproduce_calculation, explain_transformations, resolve_dispute]
+    preconditions: [original_records_retained, contract_versions_retrievable, validation_material_preserved]
+    main_flow: [register_dispute, retrieve_source_records, reconstruct_correlation_chain, validate_integrity_and_time, retrieve_contract_versions, reproduce_calculation, compare_financial_documents, determine_adjustment, preserve_resolution]
+    exception_paths: [source_record_missing, validation_material_expired, algorithm_untrusted, correction_unlinked, contract_ambiguous, provider_system_retired]
+    decision_points: [evidence_sufficient, external_validation_needed, adjustment_due, legal_hold_required]
+    information_needs: [original_record, provenance_chain, timestamp_context, signature_and_certificate_data, revocation_information, preservation_evidence, transformation_history, tariff_version, calculation_steps, dispute_history]
+    control_and_authority_questions: [who_certifies_archive, who_accesses_partner_records, who_approves_adjustment, who_owns_crypto_renewal]
+    outcome_measures: [time_to_reconstruct, evidence_completeness, calculation_reproducibility, dispute_resolution_time, adjustment_accuracy]
+    participating_domains: [NG-BSS, NG-OSS]
+    research_questions: [NGBOSS-RQ-013, NGBOSS-RQ-016, NGBOSS-RQ-017]
+    evidence_refs: [EVD-046, EVD-050]
+    assumptions: [retention_basis_defined, data_minimisation_applied]
+    validation_needs: [public_preservation_specs, public_audit_or_dispute_material]

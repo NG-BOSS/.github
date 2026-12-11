@@ -85,3 +85,39 @@ questions:
     domains: [NG-BSS, NG-OSS, cross_domain]
     priority: high
     evidence_gaps: [data_rights, consent, sensing_governance, data_value_exchange, liability]
+
+  - id: NGBOSS-RQ-013
+    theme: "Usage-event authority and provenance"
+    question: "How should a multi-provider service identify authoritative source, producer, intermediary, event and receipt times, and correction history for each usage record?"
+    stakeholder_groups: [network_operators, infrastructure_owners, service_providers, api_aggregators, finance_controllers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [source_authority, event_identity, intermediary_provenance, timestamp_semantics, correction_lineage]
+  - id: NGBOSS-RQ-014
+    theme: "Cross-domain event correlation and record completeness"
+    question: "How can partial, repeated, delayed or differently measured records be correlated across network sessions, API invocations, cloud and edge consumption, and commercial service instances?"
+    stakeholder_groups: [network_operators, cloud_edge_providers, api_aggregators, billing_providers, enterprises]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [cross_provider_identifiers, partial_record_semantics, idempotency, ordering, measurement_normalisation, completeness]
+  - id: NGBOSS-RQ-015
+    theme: "Charging and commercial attribution for composed services"
+    question: "How should heterogeneous usage, reservation, invocation, quality and outcome measures translate into customer charges, provider costs, partner allocations and settlement obligations?"
+    stakeholder_groups: [operators, infrastructure_owners, api_aggregators, service_providers, enterprises, finance_controllers]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [billable_unit_definition, rating_policy, cost_attribution, revenue_share, currency_conversion, outcome_pricing]
+  - id: NGBOSS-RQ-016
+    theme: "Reconciliation, dispute and financial close"
+    question: "What evidence, tolerances, workflow states and decision authorities are needed to reconcile provider records and financial documents, resolve disputes and produce reproducible adjustments?"
+    stakeholder_groups: [network_operators, billing_providers, settlement_providers, finance_controllers, auditors, enterprises]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [matching_rules, rejection_codes, dispute_workflow, late_adjustments, financial_close, authority_and_recoursе]
+  - id: NGBOSS-RQ-017
+    theme: "Long-term evidential integrity and cryptographic continuity"
+    question: "How can usage and settlement evidence remain verifiable as systems, keys, certificates, algorithms and providers change?"
+    stakeholder_groups: [operators, security_owners, finance_controllers, auditors, records_managers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [retention_basis, evidence_preservation, trusted_time, key_history, cryptographic_migration, provider_exit]
