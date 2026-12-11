@@ -315,3 +315,97 @@ sources:
     supports: [EVD-037]
     limitations:
       - "Survey respondents were selected from people who had complained in the prior six months; subgroup figures must not be interpreted as prevalence among all subscribers."
+
+  - id: SRC-037
+    title: "Competition dynamics in evolving communication markets and the connectivity ecosystem"
+    publisher: "Organisation for Economic Co-operation and Development (OECD)"
+    url: "https://www.oecd.org/en/publications/competition-dynamics-in-evolving-communication-markets-and-the-connectivity-ecosystem_bf651e38-en.html"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "intergovernmental_competition_policy_research"
+    perspective: "Competition, cooperation, vertical integration and contestability across communications, cloud, AI, data centres, satellite and digital services"
+    supports: [EVD-038]
+    limitations:
+      - "Policy analysis is not a market-by-market competition decision or assessment of a named operator."
+      - "The existence of cross-layer competition and cooperation does not establish that a particular provider has a competitive advantage."
+  - id: SRC-038
+    title: "2026 Telecommunications Industry Outlook"
+    publisher: "Deloitte"
+    url: "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-telecom-outlooks/telecommunications-industry-outlook.html"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "professional_services_industry_outlook"
+    perspective: "Telecommunications market economics, B2B growth, network investment and adjacent service opportunities"
+    supports: [EVD-039]
+    limitations:
+      - "Analyst outlook and market estimates depend on assumptions and definitions; they are not operator-specific audited results."
+      - "Opportunity estimates do not establish customer demand, provider profitability or realised returns."
+  - id: SRC-039
+    title: "Open Gateway: State of the Market Report, H1 2026"
+    publisher: "GSMA Intelligence"
+    url: "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsmai-publish-the-latest-open-gateway-state-of-the-market-read-it-to-find-out-valuable-insights/"
+    publication_date: "2026-07-13"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_market_research"
+    perspective: "Operator participation, common network APIs, channel partners and network capability ecosystem development"
+    supports: [EVD-040]
+    limitations:
+      - "Industry association reporting; participation and API alignment do not establish recurring revenue or end-customer willingness to pay."
+      - "Market maturity and commercial outcomes may vary materially by region and use case."
+  - id: SRC-040
+    title: "The critical bets on the future of telco value creation"
+    publisher: "McKinsey & Company"
+    url: "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-critical-bets-on-the-future-of-telco-value-creation"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "management_consulting_analysis"
+    perspective: "Potential telecommunications provider roles in AI infrastructure and future value creation"
+    supports: [EVD-041]
+    limitations:
+      - "Consulting analysis and survey evidence should be examined for sample, assumptions and market scope."
+      - "Strategic hypotheses do not establish realised operator economics or customer willingness to pay."
+  - id: SRC-041
+    title: "Charting AI Monetisation: The Telco Landscape Report 2026"
+    publisher: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/01/AI4I_AI_Monetisation_Models.pdf"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "industry_association_research"
+    perspective: "Operator AI infrastructure, sovereign AI, GPU, edge inference, AI-RAN and AI-enabled service opportunities"
+    supports: [EVD-042]
+    limitations:
+      - "Industry association research is a strategic signal, not independent proof of demand, commercial viability or profitability."
+      - "Specific report edition and underlying case evidence should be verified before using market estimates."
+  - id: SRC-042
+    title: "Telco AI Cloud strategic vision"
+    publisher: "SoftBank Corp."
+    url: "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260302_03/"
+    publication_date: "2026"
+    accessed_date: "2026-12-11"
+    source_type: "corporate_strategy_announcement"
+    perspective: "Corporate strategy combining GPU cloud, AI-RAN, edge computing and orchestration of AI and radio resources"
+    supports: [EVD-043]
+    limitations:
+      - "Corporate announcement describes strategy and intended capabilities, not independent validation of production scale, customer demand, utilisation or returns."
+  - id: SRC-043
+    title: "Strategic deployment agenda for connected and automated mobility"
+    publisher: "European Smart Networks and Services Joint Undertaking"
+    url: "https://www.smart-networks.europa.eu/"
+    publication_date: "2026-01-08"
+    accessed_date: "2026-12-11"
+    source_type: "public_private_research_programme_agenda"
+    perspective: "Multi-party 5G and future connectivity ecosystem for connected and automated mobility"
+    supports: [EVD-044]
+    limitations:
+      - "Strategic deployment agenda and project activity do not prove broad commercial deployment, safety certification or positive unit economics."
+  - id: SRC-044
+    title: "Turin5Games: 5G edge cloud gaming and immersive experience project"
+    publisher: "European Smart Networks and Services Joint Undertaking project consortium"
+    url: "https://smart-networks.europa.eu/wp-content/uploads/2025/06/sns_tps_brochure_may25_final.pdf"
+    publication_date: "2025-06"
+    accessed_date: "2026-12-11"
+    source_type: "public_research_project_and_trial"
+    perspective: "Use of 5G, edge cloud and immersive technologies in cloud gaming and interactive experiences"
+    supports: [EVD-045]
+    limitations:
+      - "A research project or trial is not evidence of sustained commercial adoption, profitability or broad market demand."

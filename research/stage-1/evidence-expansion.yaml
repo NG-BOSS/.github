@@ -486,3 +486,148 @@ evidence:
     claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
     claim_maturity: unknown
     research_domains: [billing, customer_experience, dispute_management, revenue_assurance]
+
+  - id: EVD-038
+    title: "Communications competition increasingly spans adjacent digital infrastructure and service layers"
+    source_refs: [SRC-037]
+    evidence_class: "intergovernmental_policy_research"
+    epistemic_status: sourced
+    observation: "The OECD's 2026 analysis examines evolving communication markets in connection with cloud, AI, data centres, satellite and digital services, including firms that may compete and cooperate across different layers."
+    interpretation: "The future provider's competitive position cannot be evaluated solely within a traditional telecommunications market boundary. Strategic roles, dependencies, access to inputs, interoperability and contestability need to be examined across the ecosystem."
+    potential_implications:
+      - "Represent multi-role participation and dependencies across provider, platform, infrastructure and service layers."
+      - "Assess competition and cooperation by capability and transaction rather than assuming a single market-wide posture."
+    confidence: high
+    importance: very_high
+    limitations:
+      - "The OECD analysis does not establish a competitive advantage for any named provider or market."
+    observed_at: "2026-12-11"
+    claim_scope: "OECD policy analysis of evolving communication and connectivity markets."
+    claim_maturity: not_applicable
+    research_domains: [competition, ecosystem_strategy, platform_economics, interoperability]
+  - id: EVD-039
+    title: "Adjacent B2B growth opportunities coexist with pressure on traditional operator economics"
+    source_refs: [SRC-038]
+    evidence_class: "analyst_industry_outlook"
+    epistemic_status: sourced
+    observation: "Deloitte's 2026 telecommunications outlook discusses traditional operator economic pressure and adjacent B2B opportunities, including integrated connectivity, edge, security and mission-critical services."
+    interpretation: "Growth adjacency does not automatically translate into profitable growth. The provider must demonstrate customer value, differentiated capability, partner economics and cost-to-serve."
+    potential_implications:
+      - "Evaluate contribution margin, capital employed, utilisation, partner share and cost-to-serve separately from gross market or transaction value."
+      - "Compare build, buy, partner and orchestrate options for each opportunity."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Analyst outlook is not audited evidence of individual operator performance or validated demand."
+    observed_at: "2026-12-11"
+    claim_scope: "Deloitte global telecommunications industry outlook."
+    claim_maturity: not_applicable
+    research_domains: [operator_economics, B2B_services, business_model, investment]
+  - id: EVD-040
+    title: "Common network API ecosystem participation is expanding, while monetisation remains a separate question"
+    source_refs: [SRC-039]
+    evidence_class: "industry_association_market_research"
+    epistemic_status: sourced
+    observation: "GSMA Open Gateway market reporting describes broad operator-group and channel-partner participation in common network API initiatives."
+    interpretation: "Standardised capability exposure may reduce integration friction, but participation and technical availability do not prove repeatable end-customer demand, recurring revenue or positive unit economics."
+    potential_implications:
+      - "Connect API discovery and invocation to consent, entitlement, commercial terms, usage evidence, assurance, settlement and dispute handling."
+      - "Measure repeat usage, realised revenue, partner economics and customer outcomes rather than API availability alone."
+    confidence: medium
+    importance: high
+    limitations:
+      - "The source is an industry association market report; participation measures are not equivalent to commercial success."
+    observed_at: "2026-12-11"
+    claim_scope: "GSMA Open Gateway market reporting for H1 2026."
+    claim_maturity: unknown
+    research_domains: [network_apis, ecosystem_commerce, revenue_management, partner_management]
+  - id: EVD-041
+    title: "Potential telco differentiation in AI infrastructure may depend on locality and network integration rather than global compute scale"
+    source_refs: [SRC-040]
+    evidence_class: "management_consulting_analysis"
+    epistemic_status: sourced
+    observation: "McKinsey's analysis identifies local presence, secure connectivity, edge locations, data-centre footprint and regulatory or sovereignty requirements as possible areas of telecommunications provider differentiation in AI infrastructure."
+    interpretation: "The strategic question is whether proximity, locality, network integration and service accountability create customer value that cannot be obtained more economically from hyperscalers or specialist providers."
+    potential_implications:
+      - "Model workload placement against latency, sovereignty, security, energy, capacity, resilience and total cost."
+      - "Compare operator-owned, leased and partner-supplied compute, including utilisation and refresh-cycle risk."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Consulting analysis is a hypothesis source; it does not demonstrate realised operator returns or universal customer preference."
+    observed_at: "2026-12-11"
+    claim_scope: "McKinsey strategic analysis of telecommunications value creation."
+    claim_maturity: not_applicable
+    research_domains: [AI_infrastructure, edge_computing, cloud_economics, sovereignty]
+  - id: EVD-042
+    title: "Industry research is positioning GPU, edge inference and AI-RAN as possible operator business opportunities"
+    source_refs: [SRC-041]
+    evidence_class: "industry_association_research"
+    epistemic_status: sourced
+    observation: "GSMA's 2026 AI monetisation research discusses operator opportunities associated with GPU infrastructure, sovereign AI, edge inference, AI-RAN and AI-enabled services."
+    interpretation: "These topics define a portfolio of hypotheses to investigate. They do not establish that operators have the skills, customer demand, workload density or cost position to compete successfully in each segment."
+    potential_implications:
+      - "Distinguish infrastructure resale, managed platform, workload orchestration and outcome-based service models."
+      - "Require customer-side demand evidence and transparent unit economics before treating an opportunity as viable."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Industry association research may reflect member priorities and is not independent proof of market profitability."
+    observed_at: "2026-12-11"
+    claim_scope: "GSMA AI monetisation research published in 2026."
+    claim_maturity: not_applicable
+    research_domains: [AI_infrastructure, GPU_NPU, AI_RAN, business_model]
+  - id: EVD-043
+    title: "A telecommunications provider is publicly exploring an integrated AI cloud and AI-RAN strategy"
+    source_refs: [SRC-042]
+    evidence_class: "corporate_strategy_announcement"
+    epistemic_status: sourced
+    observation: "SoftBank's 2026 Telco AI Cloud strategy announcement describes an intended combination of GPU cloud, AI-RAN, edge computing and orchestration of AI and radio resources."
+    interpretation: "This is evidence of a provider's strategic direction and intended capability combination, not evidence of commercial success or repeatable customer outcomes."
+    potential_implications:
+      - "Track the distinction between announced strategy, funded build, operational deployment, contracted workload, utilisation and realised margin."
+      - "Investigate whether integrated network and compute orchestration yields measurable advantages over independent cloud and network suppliers."
+    confidence: medium
+    importance: high
+    limitations:
+      - "Corporate announcement; independent customer and financial corroboration is required."
+    observed_at: "2026-12-11"
+    claim_scope: "SoftBank corporate strategy announcement."
+    claim_maturity: planned
+    research_domains: [AI_infrastructure, AI_RAN, edge_computing, operator_strategy]
+  - id: EVD-044
+    title: "Connected and automated mobility depends on a multi-party infrastructure and service ecosystem"
+    source_refs: [SRC-043]
+    evidence_class: "public_research_programme_agenda"
+    epistemic_status: sourced
+    observation: "The European connected and automated mobility deployment agenda describes coordination across mobile operators, road operators, automotive manufacturers, suppliers and infrastructure stakeholders."
+    interpretation: "Mobility outcomes require coordinated service, infrastructure, data and responsibility boundaries. Connectivity is an enabling input rather than the complete mobility proposition."
+    potential_implications:
+      - "Model service-level responsibility, safety assurance, data rights and commercial allocation across ecosystem participants."
+      - "Investigate the provider's role as infrastructure supplier, connectivity coordinator or outcome orchestrator in different mobility contexts."
+    confidence: high
+    importance: high
+    limitations:
+      - "A strategic agenda does not prove commercial scale, safety certification or positive economics."
+    observed_at: "2026-12-11"
+    claim_scope: "European Smart Networks and Services Joint Undertaking strategic deployment agenda."
+    claim_maturity: planned
+    research_domains: [connected_mobility, ecosystem_orchestration, safety, service_assurance]
+  - id: EVD-045
+    title: "5G edge cloud is being explored as an enabler for cloud gaming and immersive experiences"
+    source_refs: [SRC-044]
+    evidence_class: "public_research_project_and_trial"
+    epistemic_status: sourced
+    observation: "The SNS JU Trials and Pilots brochure reports that Turin5Games conducted more than 800 trial sessions, collected more than 900 questionnaires and tested cloud gaming over commercial 5G networks. The brochure reports 79% of surveyed users interested in subscribing to a Turin5Games-style service, alongside measured experience ratings."
+    interpretation: "The trial provides evidence of user testing and stated interest within the project sample. It does not establish sustained subscriptions, repeat usage, commercial conversion, scalable economics or an enduring advantage for telecommunications providers."
+    potential_implications:
+      - "Test whether latency and experience assurance can support differentiated propositions and willingness to pay."
+      - "Compare operator distribution and edge roles with content, device and platform owners."
+    confidence: medium
+    importance: medium
+    limitations:
+      - "Research project and trial evidence is not proof of commercial deployment or profitability."
+    observed_at: "2026-12-11"
+    claim_scope: "Public project and trial material associated with Turin5Games."
+    claim_maturity: piloted
+    research_domains: [cloud_gaming, immersive_services, edge_computing, customer_experience]
