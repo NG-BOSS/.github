@@ -240,3 +240,143 @@ needs:
       confidence: high
       rationale: "The guidance encourages responsible sharing; it is not a blanket mandate to exchange all customer or fraud data."
       scope_limitations: ["Evidence is jurisdiction- and source-specific; it does not establish implementation maturity across the industry."]
+
+  - id: NGBOSS-NEED-011
+    title: "Differentiated and contestable participation in the converged connectivity ecosystem"
+    need_type: market_segment_signal
+    expressed_by:
+      actor_type: "intergovernmental_competition_policy_research"
+      name: "OECD analysis of evolving communication markets"
+      population_or_context: "2026 analysis of competition and cooperation across communications, cloud, AI, data centres, satellite and digital services."
+      jurisdiction: [multi_country]
+    statement: "The OECD analysis identifies cross-layer competition and cooperation, vertical integration, access to strategic inputs, interoperability and contestability as material issues in evolving communication markets."
+    interpretation: "A provider's future position must be assessed by the layer and capability in which it participates, including the dependencies and competition constraints created by platform and infrastructure convergence."
+    source_refs: [SRC-037, SRC-038]
+    evidence_refs: [EVD-038, EVD-039]
+    first_observed_at: "2026"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-030, NGBOSS-REQ-031]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "The sources establish policy and analyst attention to ecosystem competition and operator economics, not a uniform customer requirement or a proven advantage for a particular provider."
+      scope_limitations: ["OECD analysis is market- and jurisdiction-sensitive.", "Deloitte outlook is analyst interpretation, not audited operator performance."]
+  - id: NGBOSS-NEED-012
+    title: "Economically viable distributed AI and edge infrastructure"
+    need_type: strategic_ambition
+    expressed_by:
+      actor_type: "telecommunications_industry_association_and_provider_strategy"
+      name: "GSMA AI monetisation research and SoftBank Telco AI Cloud strategy"
+      population_or_context: "Public research and corporate strategy describing GPU, edge inference, AI-RAN and integrated network-compute opportunities."
+      jurisdiction: [multi_country]
+    statement: "Public industry research and provider strategy identify GPU infrastructure, sovereign AI, edge inference and AI-RAN as possible telecommunications provider opportunities."
+    interpretation: "The strategic ambition is to convert local infrastructure and network integration into differentiated customer value. Viability depends on workload density, capital and energy costs, partner economics, customer demand and utilisation."
+    source_refs: [SRC-040, SRC-041, SRC-042]
+    evidence_refs: [EVD-041, EVD-042, EVD-043]
+    first_observed_at: "2026"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-031, NGBOSS-REQ-032]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "These sources express strategic opportunity and intended capability, not verified customer demand, production utilisation or positive returns."
+      scope_limitations: ["GSMA is an industry association.", "SoftBank is a corporate announcement.", "McKinsey is consulting analysis."]
+  - id: NGBOSS-NEED-013
+    title: "Coordinated service outcomes across digital and physical-world ecosystems"
+    need_type: market_segment_signal
+    expressed_by:
+      actor_type: "public_private_research_programmes"
+      name: "European Smart Networks and Services Joint Undertaking and Turin5Games project"
+      population_or_context: "Public programme and project material concerning connected mobility, 5G edge cloud, gaming and immersive experiences."
+      jurisdiction: [EU]
+    statement: "Public programme activity describes multi-party connected mobility ecosystems and 5G edge-cloud exploration for interactive gaming and immersive services."
+    interpretation: "The opportunity is to coordinate connectivity, compute, application, infrastructure and assurance capabilities around an outcome. Commercial demand, liability allocation and provider economics remain to be established."
+    source_refs: [SRC-043, SRC-044]
+    evidence_refs: [EVD-044, EVD-045]
+    first_observed_at: "2026"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-030, NGBOSS-REQ-031]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: emerging
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "Programme and trial activity establishes exploration and ecosystem complexity, not scaled demand or profitable service delivery."
+      scope_limitations: ["Project and programme scope is use-case-specific.", "No enterprise customer has been contacted or interviewed."]
+
+  - id: NGBOSS-NEED-014
+    title: "Reconciled wholesale usage and charging evidence across roaming partners"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_standards_and_industry_process
+      name: "3GPP Release 19 and GSMA roaming settlement processes"
+      population_or_context: "Public inter-PLMN accounting, TAP, BCE reporting, charging documents and home-network reconciliation descriptions."
+      jurisdiction: [multi_market]
+    statement: "Public specifications describe exchange of usage and charging evidence between visited and home networks, reconciliation of partner reports and charging documents, and handling rejected or disputed records."
+    interpretation: "Wholesale settlement requires agreed semantics, matching, acceptance, exception and dispute handling. This is a roaming process requirement, not a universal digital-service settlement model."
+    source_refs: [SRC-045, SRC-047]
+    evidence_refs: [EVD-046, EVD-048]
+    first_observed_at: "2026-12-11"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-033, NGBOSS-REQ-034, NGBOSS-REQ-035]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "Current 3GPP and GSMA descriptions explicitly include inter-operator usage, invoicing and reconciliation. No provider performance assessed."
+      scope_limitations: ["Evidence is specific to roaming.", "Detailed BCE specifications were not accessed."]
+  - id: NGBOSS-NEED-015
+    title: "Sequence-aware handling of dynamic and partial usage records"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: telecommunications_standards_community
+      name: "3GPP 5G charging specifications"
+      population_or_context: "TS 32.255 specifies partial CHF CDR closure, sequence numbering and charging-condition changes."
+      jurisdiction: [multi_market]
+    statement: "5G charging specifications describe multiple related records for a session, with sequence numbers and triggers associated with charging conditions, access, location and QoS."
+    interpretation: "Charging processes need to recognise segmented usage evidence and assess completeness, ordering, deduplication and finalisation."
+    source_refs: [SRC-046]
+    evidence_refs: [EVD-047]
+    first_observed_at: "2026-12-11"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-033, NGBOSS-REQ-034]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: high
+      rationale: "Sequence and partial-record mechanisms are specified. No named implementation assessed."
+      scope_limitations: ["Evidence is scoped to 5G data connectivity charging."]
+  - id: NGBOSS-NEED-016
+    title: "Preservation of verifiable financial and operational evidence over time"
+    need_type: documented_challenge
+    expressed_by:
+      actor_type: trust_services_and_security_guidance
+      name: "ETSI long-term preservation specification"
+      population_or_context: "Public technical guidance on evidence duration and cryptographic validity."
+      jurisdiction: [multi_market]
+    statement: "Public guidance identifies the need to manage evidence validity, validation material and future verification as keys, certificates and cryptographic algorithms change."
+    interpretation: "Usage and settlement records may be needed after source systems, keys, certificates or algorithms have changed. Retention alone does not guarantee later verifiability."
+    source_refs: [SRC-049]
+    evidence_refs: [EVD-050]
+    first_observed_at: "2026-12-11"
+    last_observed_at: "2026-12-11"
+    related_need_refs: []
+    related_requirement_refs: [NGBOSS-REQ-036]
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      confidence: medium
+      rationale: "The source is authoritative for trust-service preservation but does not create a telecom-specific universal retention mandate."
+      scope_limitations: ["Retention and admissibility depend on jurisdiction and contract.", "No operator archive assessed."]
