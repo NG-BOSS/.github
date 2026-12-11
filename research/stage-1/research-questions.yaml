@@ -1,3 +1,147 @@
+schema_version: "0.1.0"
+programme_id: NGBOSS
+questions:
+  - id: NGBOSS-RQ-001
+    theme: "Service continuity across heterogeneous access"
+    question: "What does continuity mean when a service moves between fixed, mobile, Wi-Fi, private, satellite and other access domains with different performance and policy characteristics?"
+    stakeholder_groups: [consumers, enterprises, operators, satellite_providers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [commercial_entitlement, service_degradation, cross_provider_fault_ownership, charging_and_compensation]
+  - id: NGBOSS-RQ-002
+    theme: "Outcome-oriented services"
+    question: "Which customer outcomes can be specified, measured, priced and assured when delivery depends on multiple network, compute, application and data providers?"
+    stakeholder_groups: [enterprises, operators, cloud_edge_providers, digital_service_providers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [outcome_measurement, dependency_attribution, contractual_remedies, shared_assurance]
+  - id: NGBOSS-RQ-003
+    theme: "Network and infrastructure capability commerce"
+    question: "What commercial and operational lifecycle is required to discover, qualify, contract, provision, consume, assure and settle network and infrastructure capabilities across providers and aggregators?"
+    stakeholder_groups: [operators, infrastructure_owners, aggregators, developers, enterprises]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [unit_economics, capability_catalogues, entitlement, metering, settlement, service_evidence]
+  - id: NGBOSS-RQ-004
+    theme: "Agentic business and operations"
+    question: "What authority, identity, context, accountability, evidence and recourse are required when AI agents perform work across commercial and operational systems?"
+    stakeholder_groups: [operators, employees, customers, regulators, AI_platform_providers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [delegation_models, approval_thresholds, agent_identity, rollback, liability, human_factors]
+  - id: NGBOSS-RQ-005
+    theme: "Federated accountability"
+    question: "How should responsibility, incident coordination, service evidence and remedies be allocated when no single organisation controls the complete service?"
+    stakeholder_groups: [operators, infrastructure_owners, satellite_providers, cloud_edge_providers, enterprises]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [responsibility_models, partner_contracts, shared_incident_management, evidence_exchange]
+  - id: NGBOSS-RQ-006
+    theme: "Dynamic resource and workload placement"
+    question: "How are network, compute, edge and data resources selected, reserved, moved and optimised against changing service, locality, cost, energy, security and resilience constraints?"
+    stakeholder_groups: [operators, cloud_edge_providers, enterprises, infrastructure_owners]
+    domains: [NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [cross_domain_optimisation, resource_marketplaces, portability, energy_cost_tradeoffs]
+  - id: NGBOSS-RQ-007
+    theme: "Commercial models and value attribution"
+    question: "How should value, usage, cost, risk and revenue be attributed and settled across operators, aggregators, infrastructure owners and application providers?"
+    stakeholder_groups: [operators, aggregators, infrastructure_owners, developers, enterprises]
+    domains: [NG-BSS, cross_domain]
+    priority: high
+    evidence_gaps: [commercial_models, usage_attribution, revenue_sharing, dispute_resolution]
+  - id: NGBOSS-RQ-008
+    theme: "Trustworthy operational automation"
+    question: "How do organisations determine which decisions can be automated, under what conditions, with what evidence, safeguards, monitoring and recovery mechanisms?"
+    stakeholder_groups: [operators, operations_teams, regulators, technology_providers]
+    domains: [NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [autonomy_levels, risk_classification, safety_constraints, monitoring, reversibility]
+  - id: NGBOSS-RQ-009
+    theme: "Portability and provider substitution"
+    question: "What must be portable or substitutable when a service depends on cloud, edge, network, data and AI providers, and what constraints prevent practical switching?"
+    stakeholder_groups: [enterprises, operators, cloud_edge_providers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [technical_interoperability, data_portability, contractual_exit, migration_assurance]
+  - id: NGBOSS-RQ-010
+    theme: "Sustainability and resilience trade-offs"
+    question: "How should energy, carbon, resilience, performance, cost and service priorities be represented and optimised across commercial commitments and operational decisions?"
+    stakeholder_groups: [operators, enterprises, infrastructure_owners, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [measurement, allocation, incentives, customer_preferences, tradeoff_governance]
+  - id: NGBOSS-RQ-011
+    theme: "Experience for humans and software actors"
+    question: "What interaction models allow people and authorised software agents to work from shared context while preserving distinct responsibilities, permissions, explanations and recourse?"
+    stakeholder_groups: [customers, employees, developers, AI_platform_providers, operators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [shared_context, agent_human_handoffs, explanation, access_control, workflow_continuity]
+  - id: NGBOSS-RQ-012
+    theme: "Sensing, data and privacy"
+    question: "How might sensing and contextual data become service inputs or outputs, and what consent, purpose limitation, access, retention and commercial rights are needed?"
+    stakeholder_groups: [enterprises, consumers, operators, regulators, application_providers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [data_rights, consent, sensing_governance, data_value_exchange, liability]
+
+  - id: NGBOSS-RQ-013
+    theme: "Usage-event authority and provenance"
+    question: "How should a multi-provider service identify authoritative source, producer, intermediary, event and receipt times, and correction history for each usage record?"
+    stakeholder_groups: [network_operators, infrastructure_owners, service_providers, api_aggregators, finance_controllers]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [source_authority, event_identity, intermediary_provenance, timestamp_semantics, correction_lineage]
+  - id: NGBOSS-RQ-014
+    theme: "Cross-domain event correlation and record completeness"
+    question: "How can partial, repeated, delayed or differently measured records be correlated across network sessions, API invocations, cloud and edge consumption, and commercial service instances?"
+    stakeholder_groups: [network_operators, cloud_edge_providers, api_aggregators, billing_providers, enterprises]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [cross_provider_identifiers, partial_record_semantics, idempotency, ordering, measurement_normalisation, completeness]
+  - id: NGBOSS-RQ-015
+    theme: "Charging and commercial attribution for composed services"
+    question: "How should heterogeneous usage, reservation, invocation, quality and outcome measures translate into customer charges, provider costs, partner allocations and settlement obligations?"
+    stakeholder_groups: [operators, infrastructure_owners, api_aggregators, service_providers, enterprises, finance_controllers]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [billable_unit_definition, rating_policy, cost_attribution, revenue_share, currency_conversion, outcome_pricing]
+  - id: NGBOSS-RQ-016
+    theme: "Reconciliation, dispute and financial close"
+    question: "What evidence, tolerances, workflow states and decision authorities are needed to reconcile provider records and financial documents, resolve disputes and produce reproducible adjustments?"
+    stakeholder_groups: [network_operators, billing_providers, settlement_providers, finance_controllers, auditors, enterprises]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [matching_rules, rejection_codes, dispute_workflow, late_adjustments, financial_close, authority_and_recoursе]
+  - id: NGBOSS-RQ-017
+    theme: "Long-term evidential integrity and cryptographic continuity"
+    question: "How can usage and settlement evidence remain verifiable as systems, keys, certificates, algorithms and providers change?"
+    stakeholder_groups: [operators, security_owners, finance_controllers, auditors, records_managers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [retention_basis, evidence_preservation, trusted_time, key_history, cryptographic_migration, provider_exit]
+  - id: NGBOSS-RQ-018
+    theme: "Economic viability and value capture"
+    question: "How should a provider evaluate the full economics of a composed service, including customer value, provider revenue, partner payments, contribution margin, cost-to-serve, capital employed, working capital, risk and lifecycle obligations?"
+    stakeholder_groups: [telecommunications_providers, enterprise_customers, infrastructure_owners, service_integrators, finance_controllers, investors]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: critical
+    evidence_gaps: [service_unit_economics, partner_margin_stack, cost_to_serve, capital_efficiency, customer_lifetime_value, risk_adjusted_returns]
+  - id: NGBOSS-RQ-019
+    theme: "Commercial value attribution and sharing"
+    question: "How should commercial value be attributed and shared when a provider capability is embedded in another organisation's workflow, platform or customer proposition?"
+    stakeholder_groups: [operators, hyperscalers, aggregators, system_integrators, enterprise_buyers, developers]
+    domains: [NG-BSS, cross_domain]
+    priority: critical
+    evidence_gaps: [budget_owner, value_measurement, channel_power, pricing_model, revenue_share, customer_relationship_ownership]
+  - id: NGBOSS-RQ-020
+    theme: "AI-compressed innovation and service realisation economics"
+    question: "Which stages of opportunity discovery, solution design, qualification, simulation, contracting, integration, deployment and continuous improvement can AI materially accelerate, and how should resulting productivity, quality, risk and financial outcomes be measured?"
+    stakeholder_groups: [operators, enterprise_customers, product_teams, engineering, operations, finance_controllers, regulators]
+    domains: [NG-BSS, NG-OSS, cross_domain]
+    priority: high
+    evidence_gaps: [baseline_cycle_time, human_review_cost, integration_effort, exception_rate, deployment_lead_time, cashable_benefit, assurance_cost]
   - id: NGBOSS-RQ-021
     theme: "Wholesale usage evidence and invoice auditability"
     question: "What evidence chain, audit rights and correction mechanisms establish completeness and reproducibility from subscriber or resource identity through usage, mediation, rating, invoice, payment, deposit and dispute closure?"
