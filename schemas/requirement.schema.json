@@ -1,144 +1,57 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/NG-BOSS/.github/schemas/requirement.schema.json",
-  "title": "NG-BOSS Requirement",
-  "type": "object",
-  "additionalProperties": false,
-  "required": [
-    "id",
-    "title",
-    "domain",
-    "type",
-    "status",
-    "statement",
-    "rationale"
-  ],
-  "properties": {
-    "id": {
-      "type": "string",
-      "pattern": "^NGBOSS-REQ-[0-9]{3,}$"
-    },
-    "title": {
-      "type": "string",
-      "minLength": 1
-    },
-    "domain": {
-      "enum": [
-        "NG-BSS",
-        "NG-OSS",
-        "cross_domain",
-        "integrated"
-      ]
-    },
-    "type": {
-      "enum": [
-        "functional",
-        "information",
-        "interface",
-        "security",
-        "privacy",
-        "trust",
-        "performance",
-        "resilience",
-        "usability",
-        "operational_quality",
-        "compliance"
-      ]
-    },
-    "status": {
-      "enum": [
-        "proposed",
-        "under_research",
-        "reviewed",
-        "accepted",
-        "rejected",
-        "superseded"
-      ]
-    },
-    "statement": {
-      "type": "string",
-      "minLength": 1
-    },
-    "rationale": {
-      "type": "string",
-      "minLength": 1
-    },
-    "derived_from": {
-      "type": "object",
-      "properties": {
-        "change_drivers": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "evidence": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "research_questions": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "scenarios": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        }
-      },
-      "additionalProperties": false
-    },
-    "actors": {
-      "type": "array",
-      "items": {
-        "type": "string"
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/NG-BOSS/.github/schemas/requirement.schema.json",
+  "title":"NG-BOSS Requirement","type":"object","additionalProperties":false,
+  "required":["id","title","domain","type","status","statement","rationale"],
+  "properties":{
+    "id":{"type":"string","pattern":"^NGBOSS-REQ-[0-9]{3,}$"},
+    "title":{"type":"string","minLength":1},
+    "domain":{"enum":["NG-BSS","NG-OSS","cross_domain","integrated"]},
+    "type":{"enum":["functional","information","interface","security","privacy","trust","performance","resilience","usability","operational_quality","compliance"]},
+    "status":{"enum":["proposed","under_research","reviewed","accepted","rejected","superseded"]},
+    "statement":{"type":"string","minLength":1},"rationale":{"type":"string","minLength":1},
+    "origin":{"enum":["expressed","derived","regulatory","incident_derived","procurement_derived","technical_derived","composite","unknown"]},
+    "derived_from":{
+      "type":"object","additionalProperties":false,
+      "properties":{
+        "change_drivers":{"type":"array","items":{"type":"string"}},
+        "evidence":{"type":"array","items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}},
+        "research_questions":{"type":"array","items":{"type":"string"}},
+        "scenarios":{"type":"array","items":{"type":"string"}}
       }
     },
-    "capability_refs": {
-      "type": "array",
-      "items": {
-        "type": "string"
+    "actors":{"type":"array","items":{"type":"string"}},
+    "capability_refs":{"type":"array","items":{"type":"string"}},
+    "responsibility_refs":{"type":"array","items":{"type":"string"}},
+    "dependencies":{"type":"array","items":{"type":"string"}},
+    "acceptance_criteria":{"type":"array","items":{"type":"string"}},
+    "priority":{"enum":["critical","high","medium","low","unassessed"]},
+    "confidence":{"enum":["low","medium","high","to_be_assessed"]},
+    "temporal":{
+      "type":"object","additionalProperties":false,
+      "required":["first_observed_at","applicable_from","applicable_until","last_revalidated_at"],
+      "properties":{
+        "first_observed_at":{"type":["string","null"],"format":"date"},
+        "applicable_from":{"type":["string","null"],"format":"date"},
+        "applicable_until":{"type":["string","null"],"format":"date"},
+        "last_revalidated_at":{"type":["string","null"],"format":"date"}
       }
     },
-    "responsibility_refs": {
-      "type": "array",
-      "items": {
-        "type": "string"
+    "assessment":{
+      "type":"object","additionalProperties":false,
+      "required":["as_of_date","currency_status","satisfaction_status","future_significance","confidence","scope","rationale","evidence_refs"],
+      "properties":{
+        "as_of_date":{"type":"string","format":"date"},
+        "currency_status":{"enum":["emerging","current","historical","unknown","not_applicable"]},
+        "satisfaction_status":{"enum":["not_assessed","unmet","partially_met","met","contested","not_applicable"]},
+        "future_significance":{"enum":["increasing","stable","transforming","declining","uncertain"]},
+        "confidence":{"enum":["low","medium","high","to_be_assessed"]},
+        "scope":{"type":"string"},
+        "rationale":{"type":"string"},
+        "evidence_refs":{"type":"array","items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}},
+        "limitations":{"type":"array","items":{"type":"string"}}
       }
     },
-    "dependencies": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "acceptance_criteria": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "priority": {
-      "enum": [
-        "critical",
-        "high",
-        "medium",
-        "low",
-        "unassessed"
-      ]
-    },
-    "confidence": {
-      "enum": [
-        "low",
-        "medium",
-        "high",
-        "to_be_assessed"
-      ]
-    }
+    "assessment_history_ref":{"type":"string"}
   }
 }
