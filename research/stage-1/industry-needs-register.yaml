@@ -14,7 +14,7 @@ needs:
     interpretation: "This is evidence of an expressed expectation in the surveyed population. It does not establish that all enterprises want a telecom provider to act as prime integrator, that they will pay for that role, or that providers currently satisfy it."
     source_refs: [SRC-011]
     evidence_refs: [EVD-011]
-    first_observed_at: "2026-02-01"
+    first_observed_at: "2026-02"
     last_observed_at: null
     related_need_refs: []
     related_requirement_refs: []
