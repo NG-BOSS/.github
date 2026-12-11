@@ -1,0 +1,21 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/NG-BOSS/.github/schemas/requirement-history.schema.json",
+  "title":"NG-BOSS Requirement History","type":"object","additionalProperties":false,
+  "required":["schema_version","programme_id","history"],
+  "properties":{
+    "schema_version":{"type":"string"},"programme_id":{"const":"NGBOSS"},
+    "history":{"type":"array","items":{
+      "type":"object","additionalProperties":false,
+      "required":["event_id","requirement_ref","event_type","recorded_at","reason","evidence_refs"],
+      "properties":{
+        "event_id":{"type":"string","pattern":"^NGBOSS-RHE-[0-9]{3,}$"},
+        "requirement_ref":{"type":"string","pattern":"^NGBOSS-REQ-[0-9]{3,}$"},
+        "event_type":{"enum":["baseline_created","assessment_revised","scope_changed","evidence_added","superseded","reinstated"]},
+        "recorded_at":{"type":"string","format":"date"},
+        "previous_assessment":{"type":["object","null"]},"new_assessment":{"type":"object"},
+        "reason":{"type":"string"},"evidence_refs":{"type":"array","items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}}
+      }
+    }}
+  }
+}
