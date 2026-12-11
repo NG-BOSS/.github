@@ -1,809 +1,90 @@
-schema_version: "0.1.0"
-programme_id: NGBOSS
-research_cutoff: "2026-12-11"
-extends: research/stage-1/evidence-register.yaml
-evidence:
-  - id: EVD-011
-    title: "Enterprise customers expect telcos to take greater responsibility for business outcomes and ecosystem coordination"
-    source_refs: [SRC-011]
-    evidence_class: empirical_data
+  - id: EVD-056
+    title: "Wholesale usage completeness depended on subscriber identity allocation and third-party billing mediation"
+    source_refs: [SRC-054]
+    evidence_class: court_filed_party_pleading
     epistemic_status: sourced
-    observation: "Capgemini's 2026 B2B Pulse, based on 1,100 organisations across 13 countries and sectors plus more than 15 executive interviews, reports that 74% expect telcos to be accountable for business results, while 39% say their provider contributes to top-line growth. It also reports that 65% expect telcos to orchestrate ecosystems and 70% expect collaboration with hyperscalers and partners."
-    interpretation: "There is a measurable expectation-performance gap in the surveyed B2B market. The potential role of a telecom provider may extend from connectivity supplier toward solution coordinator, but the survey does not establish that customers want every operator to assume this role."
-    potential_implications:
-      - "Research end-to-end customer journeys across solution discovery, design, procurement, delivery, assurance, change and remedy."
-      - "Examine whether orchestration responsibility is desired, contractually accepted, economically viable and technically achievable."
-      - "Treat customer outcome accountability and multi-provider delivery as a joint commercial-operational problem."
+    observation: "T-Mobile's complaint states that it supplied CDRs at 15-minute intervals and monthly, plus usage and invoice reports. It alleges that IMSIs assigned to Lycamobile were not allocated to the third-party billing service processing its usage, causing some subscriber data usage to be omitted from billing records. T-Mobile states that it corrected the allocation by 31 August 2022."
+    interpretation: "A defect in identity-to-processing configuration can affect usage completeness before rating and invoice generation."
+    potential_implications: ["Link subscriber identity ranges, provisioning, network usage, mediation inclusion and invoice totals.", "Detect anomalous zero-usage populations and identity-range coverage gaps.", "Assign responsibility for measurement, mediation, billing and evidence delivery."]
     confidence: medium
     importance: very_high
-    limitations:
-      - "Survey expectations are not proof of willingness to pay or actual purchasing behaviour."
-      - "The role of a telco as orchestrator may vary by enterprise size, sector and market."
-  - id: EVD-012
-    title: "Non-connectivity growth opportunities remain difficult to scale economically"
-    source_refs: [SRC-012]
-    evidence_class: industry_report
+    limitations: ["Plaintiff allegations, not judicial findings.", "Underlying CDRs, identity mapping and processor logs are not public."]
+    observed_at: "2026-12-11"
+    claim_scope: "T-Mobile complaint, King County Superior Court No. 22-2-20756-6 SEA."
+    claim_maturity: emerging
+    research_domains: [wholesale_billing, usage_evidence, identity_and_provisioning, revenue_assurance]
+  - id: EVD-057
+    title: "The wholesale customer challenged data accuracy, invoice reproducibility and deposit application"
+    source_refs: [SRC-055]
+    evidence_class: court_filed_party_pleading
     epistemic_status: sourced
-    observation: "Deloitte's 2026 global telecom outlook describes the sector as mature and low-growth, with connectivity remaining the primary source of consumer business. It characterises network APIs, AI and data services as small opportunities in 2026 that could become material over time, and identifies complexity, low margins and limited system-integration value capture as challenges in broader B2B technology services."
-    interpretation: "The strategic ambition to move beyond connectivity is not itself evidence of a sustainable business model. New propositions need to demonstrate customer demand, differentiated assets, delivery economics and the ability to capture value across partners."
-    potential_implications:
-      - "Model unit economics, partner margins, cost-to-serve and lifecycle obligations alongside product and service concepts."
-      - "Avoid assuming operators should become general-purpose system integrators or own every layer of a solution."
-      - "Investigate where operator-specific assets, trust, reach, service assurance or regulatory position create defensible value."
+    observation: "Lycamobile's answer and counterclaim alleges that usage information had been inaccurate for approximately 16 months, that it notified T-Mobile of CDR inaccuracies in July 2022, and that it lacked sufficient detail to audit increased charges. It challenged the application of disputed amounts against its security deposit."
+    interpretation: "The dispute concerns not only data correctness but also meaningful auditability, allocation of measurement and billing responsibility, contractual payment mechanics and dispute resolution."
+    potential_implications: ["Provide a reproducible bridge from source records to rated units, invoice lines, minimum commitments and adjustments.", "Separate disputed and undisputed amounts in payment and deposit workflows.", "Make correction and audit rights explicit."]
     confidence: medium
     importance: very_high
-    limitations:
-      - "Global outlook findings may not apply uniformly to all operator segments or regions."
-      - "Forecasts and analyst assessments should be tested against operator financial and customer evidence."
-  - id: EVD-013
-    title: "Telecom energy use and value-chain emissions create persistent operating constraints"
-    source_refs: [SRC-013]
-    evidence_class: empirical_data
+    limitations: ["Defendant allegations, not judicial findings.", "Underlying records and settlement terms are not public."]
+    observed_at: "2026-12-11"
+    claim_scope: "Lycamobile answer and counterclaim filed 20 January 2023."
+    claim_maturity: emerging
+    research_domains: [wholesale_billing, commercial_disputes, auditability, financial_controls]
+  - id: EVD-058
+    title: "The T-Mobile and Lycamobile litigation ended after a reported settlement with terms undisclosed"
+    source_refs: [SRC-056]
+    evidence_class: secondary_court_docket_index
     epistemic_status: sourced
-    observation: "GSMA's 2026 Mobile Net Zero report estimates that mobile operators consumed around 300 TWh of electricity in 2024, approximately 1% of global electricity use. It reports that around three-quarters of sector emissions are Scope 3 and that energy intensity of data transmission fell by an average of 15% annually from 2019 to 2025 among 18 reporting operators. It also highlights uncertainty in the future energy impact of AI and data-centre expansion."
-    interpretation: "Energy and emissions cannot be managed only as periodic sustainability reporting. They are operational and economic variables that interact with network capacity, traffic, infrastructure investment, procurement and partner choices."
-    potential_implications:
-      - "Investigate energy, carbon and resilience as constraints in resource allocation and service design."
-      - "Trace energy and emissions data across network, cloud, edge, suppliers and customer services."
-      - "Avoid simplistic assumptions that AI always reduces energy use; optimisation benefits may be offset by increased demand or overprovisioning."
+    observation: "Trellis records a notice of settlement on 11 September 2024 and an order of dismissal with prejudice on 19 September 2024."
+    interpretation: "The public record reviewed establishes reported procedural closure, not which party's account was accepted or whether any payment, credit or adjustment occurred."
+    potential_implications: ["Distinguish dispute closure, legal disposition, financial settlement and operational remediation.", "Retain settlement terms as unknown unless official records establish them."]
     confidence: medium
     importance: high
-    limitations:
-      - "Sector estimates include reporting, extrapolation and estimation; the reporting operator sample is limited."
-      - "Energy intensity improvements do not necessarily imply absolute energy consumption reductions."
-  - id: EVD-014
-    title: "Software-agent identity and authorization are emerging as distinct cybersecurity concerns"
-    source_refs: [SRC-014]
-    evidence_class: expert_interpretation
+    limitations: ["Secondary docket index; official signed order not obtained.", "No settlement amount, admissions or adjustment is established."]
+    observed_at: "2026-12-11"
+    claim_scope: "King County Superior Court No. 22-2-20756-6 SEA."
+    claim_maturity: emerging
+    research_domains: [commercial_disputes, settlement, evidence_preservation]
+  - id: EVD-059
+    title: "Cloud software licensing litigation highlights strategic input-price dependencies"
+    source_refs: [SRC-057]
+    evidence_class: independent_legal_and_market_reporting
     epistemic_status: sourced
-    observation: "NIST's February 2026 concept paper proposes work on applying identity standards and best practices to software and AI agents. It highlights identification, authorization, auditing, non-repudiation and prompt-injection mitigation as areas requiring attention when agents access diverse data, tools and applications."
-    interpretation: "An agent cannot safely inherit a human or service account's broad permissions as a default. Agent identity, delegation chain, task scope, runtime authorization and evidence of action need to be independently represented and enforced."
-    potential_implications:
-      - "Research distinct identities for agent, model, principal, tool and executing service."
-      - "Examine delegated authority, purpose limitation, expiry, budgets, approval thresholds and revocation."
-      - "Treat agent actions as attributable operational and commercial events, with evidence suitable for audit and dispute resolution."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The NIST item is a concept paper and proposed research direction, not a completed standard."
-      - "Telecom-specific safety, resilience and commercial liability requirements need separate analysis."
-  - id: EVD-015
-    title: "Cloud-native telecom operations introduce lifecycle and multi-vendor integration complexity"
-    source_refs: [SRC-015]
-    evidence_class: academic_research
-    epistemic_status: sourced
-    observation: "A 2026 ACM Computing Surveys review identifies cloud-native benefits for scalability, deployment and lifecycle automation, while discussing challenges including platform-specific behaviour, real-time processing, multi-vendor collaboration, continuous integration and coordination of day-1 and day-2 operations."
-    interpretation: "Disaggregation and cloud-native deployment shift complexity rather than simply remove it. Operational responsibility spans infrastructure, platform, network function, software supply chain and service lifecycle."
-    potential_implications:
-      - "Research lifecycle coordination across design, qualification, deployment, upgrade, scaling, migration, assurance and retirement."
-      - "Examine compatibility, conformance, observability and responsibility across vendors and platforms."
-      - "Distinguish application portability from service portability and operational substitutability."
-    confidence: high
-    importance: high
-    limitations:
-      - "The review synthesises technical literature and does not quantify current market adoption."
-  - id: EVD-016
-    title: "Operators see sovereign cloud, AI and converged connectivity-cloud-security as enterprise opportunities"
-    source_refs: [SRC-016]
-    evidence_class: stakeholder_statement
-    epistemic_status: sourced
-    observation: "Analysys Mason's November 2026 survey of 13 telecom operators identifies sovereign cloud, AI and converged connectivity-cloud-security bundles as leading enterprise cloud opportunities, and examines demand for hybrid, multi-cloud and edge cloud."
-    interpretation: "Operator strategies are moving toward combinations of connectivity, compute, security and data services. Whether this translates into customer value depends on integration, trust, locality, portability, service quality and the operator's ability to coordinate specialist partners."
-    potential_implications:
-      - "Validate operator supply-side ambitions against enterprise buyer priorities and procurement evidence."
-      - "Examine sovereignty, locality, portability and shared responsibility as explicit service attributes."
-      - "Avoid conflating operator interest in an opportunity with proven market demand or competitive advantage."
-    confidence: low
-    importance: high
-    limitations:
-      - "Small sample of 13 operators and an operator-side perspective."
-      - "Full report is commercially restricted; publicly available summary is limited."
-  - id: EVD-017
-    title: "Network API commercialisation is shifting toward platform-mediated access and machine consumers"
-    source_refs: [SRC-017]
-    evidence_class: expert_interpretation
-    epistemic_status: inferred
-    observation: "Ericsson's 2026 technology outlook describes network programmability, intent-based management, agentic API exposure and machine-readable interfaces as emerging directions. It anticipates that autonomous agents may increasingly discover and invoke network capabilities."
-    interpretation: "The consumer of network capabilities may shift from a human developer integrating a fixed API to software agents selecting, negotiating and invoking capabilities dynamically. This raises questions about machine identity, authority, pricing, policy, service assurance and liability."
-    potential_implications:
-      - "Test agent-to-network interactions as a future scenario, not an established deployment pattern."
-      - "Investigate machine-readable capability descriptions, policy constraints, discovery and runtime authorization."
-      - "Connect API invocation records to commercial entitlements, usage evidence and operational outcomes."
-    confidence: low
-    importance: high
-    limitations:
-      - "Vendor outlook and future-facing claims; not independent evidence of scaled agentic API consumption."
-      - "The market and governance models for agent-driven transactions remain unsettled."
-  - id: EVD-018
-    title: "Enterprise technology buying increasingly places weight on integration, intelligence and trust"
-    source_refs: [SRC-018]
-    evidence_class: empirical_data
-    epistemic_status: sourced
-    observation: "McKinsey's February 2026 B2B survey of more than 3,000 decision-makers across 11 industries and 18 countries describes agentic AI as raising expectations around execution, integration and trust, with value moving beyond core connectivity toward security, intelligence and customer outcomes."
-    interpretation: "Enterprise expectations are shaped by broader technology and service experiences, not only telecom supplier comparisons. Telecom software should be researched in the context of enterprise workflows and partner ecosystems."
-    potential_implications:
-      - "Investigate how telecom services participate in enterprise IT, security, data and operational workflows."
-      - "Treat integration quality, trust and execution as experience dimensions, not merely technical non-functional requirements."
+    observation: "Reuters reports that the UK Competition Appeal Tribunal certified a collective claim alleging higher Windows Server wholesale licensing prices on rival cloud platforms than on Azure. Microsoft disputes the allegations; certification did not determine liability or loss."
+    interpretation: "A provider's economics and customer portability can depend on software inputs supplied by an organisation that also competes downstream. This is a comparative platform-economics case, not a telecom billing precedent."
+    potential_implications: ["Model software licensing and other critical third-party inputs in total service cost.", "Test portability, supplier concentration and exit protections.", "Identify where a proposed moat depends on an input controlled by a competitor."]
     confidence: medium
     importance: high
-    limitations:
-      - "Broad B2B technology and telecom survey; telecom-specific findings need disaggregation."
-      - "Consultancy survey results require review of question wording and sample construction."
-  - id: EVD-019
-    title: "6G standardisation remains a staged process with a defined distinction between requirements and technology selection"
-    source_refs: [SRC-019]
-    evidence_class: standards_or_regulation
+    limitations: ["Procedural stage only; no finding of infringement, causation or damages.", "Reported claim valuation is not an award."]
+    observed_at: "2026-12-11"
+    claim_scope: "UK collective claim concerning Windows Server licensing, reported 21 April 2026."
+    claim_maturity: emerging
+    research_domains: [cloud_economics, platform_competition, supplier_dependency]
+  - id: EVD-060
+    title: "UK public mobile framework separates catalogue supply, mobile solutions and telecoms audit"
+    source_refs: [SRC-058]
+    evidence_class: public_procurement_award_record
     epistemic_status: sourced
-    observation: "ITU reports that the IMT-2030 technical requirements work advanced through 2026, with the next phase for candidate radio interface technology submissions scheduled from February 2027 to January 2029."
-    interpretation: "The 6G horizon should be treated as a sequence of research, requirements, candidate technology evaluation and eventual standardisation, not as a single imminent product release."
-    potential_implications:
-      - "Separate near-term 5G-Advanced and non-terrestrial evolution from longer-horizon IMT-2030 scenarios."
-      - "Use 6G usage scenarios to test future capability needs while marking deployment timing and commercial viability as uncertain."
+    observation: "The 2026 Mobile Voice and Data Services 2 framework separates mobile catalogue and optional services (£1.1bn ex VAT), mobile solutions (£300m) and telecommunications audit/advisory (£100m). Multiple operators, resellers and specialist suppliers were appointed, with different quality/price weightings by lot and call-offs permitted with or without further competition."
+    interpretation: "Procurement design separates catalogue supply, integrated solutions and independent assurance. Published framework values are ceilings, not actual spend or guaranteed supplier revenue."
+    potential_implications: ["Model framework admission and call-off economics separately.", "Represent supplier role, lot scope, competition route and buyer-side governance.", "Examine independent assurance as a distinct ecosystem service."]
     confidence: high
     importance: high
-    limitations:
-      - "Standards milestones are subject to approval and schedule change."
-      - "Radio interface standardisation does not determine service, business or software operating models."
-
-  - id: EVD-020
-    title: "PQC migration in non-terrestrial networks requires lifecycle and ecosystem coordination"
-    source_refs: [SRC-020]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "GSMA PQ.07 describes post-quantum migration across satellite-to-ground, satellite-to-user and inter-satellite communications. It identifies long satellite lifecycles, constrained processing, latency, complex supply chains and multi-stakeholder coordination, and discusses cryptographic inventory, sensitive-data identification, hybrid approaches and PKI."
-    interpretation: "Cryptographic transition is a distributed inventory, dependency and lifecycle problem, not simply an algorithm replacement."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
+    limitations: ["Secondary summary of official notices.", "Call-off spend, supplier revenue, margins and delivery outcomes are not disclosed."]
     observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [cryptography, inventory, network_infrastructure, trust]
-
-  - id: EVD-021
-    title: "Telecom PQC migration planning includes cryptographic inventory and cross-domain dependencies"
-    source_refs: [SRC-021]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "ATIS announced a 5G PQC Migration Playbook spanning network functions, transport security, roaming, interconnect, management systems, OSS/BSS, cloud-native infrastructure, devices, software signing, PKI, hardware security modules and third-party services. Its public description identifies cryptographic inventory, a Cryptographic Bill of Materials, risk assessment, hybrid cryptography and supplier coordination."
-    interpretation: "The cryptographic estate crosses conventional BSS/OSS, network and IT boundaries. Systems need to relate cryptographic dependencies to services, identities, communications, suppliers and records."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [cryptography, cybersecurity, inventory, information_management]
-
-  - id: EVD-022
-    title: "AI-native network operations expose lifecycle and interaction gaps"
-    source_refs: [SRC-022]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "The 9 December 2026 IETF Internet-Draft identifies gaps concerning network management agent lifecycle management, human-agent interfaces and agent-to-agent task coordination in AI-native network operations."
-    interpretation: "Agents should be treated as identifiable operational actors with lifecycle, context, authority, coordination and attributable actions, not merely as automation scripts."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [ai_agents, network_operations, governance, assurance]
-
-  - id: EVD-023
-    title: "Telecom agent autonomy raises identity, authority, containment and audit questions"
-    source_refs: [SRC-023]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "Protiviti's telecom analysis discusses unique agent identity, accountable owners, graduated autonomy, containment and audit of permissions, approvals and outcomes. It distinguishes observing network conditions from changing live configurations and highlights sensitive customer actions such as SIM transfers."
-    interpretation: "Observation, recommendation, preparation, approval and execution require distinct authority boundaries. Agent permissions should be contextual, bounded, revocable and attributable."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [ai_agents, identity, cybersecurity, customer_management, network_operations]
-
-  - id: EVD-024
-    title: "Telecom physical network records are frequently reported as incomplete or inaccurate"
-    source_refs: [SRC-024]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "The Vanson Bourne survey of 500 senior telecom decision-makers commissioned by IQGeo reports that only 13% say more than three-quarters of their network records are accurate, all respondents reported some business impact from inaccurate physical network data, and 7% say updates occur immediately after field work."
-    interpretation: "The survey indicates a reported gap between physical network change and records used for planning, activation, maintenance and commercial decisions. It does not establish logical or virtual inventory accuracy."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [network_inventory, resource_management, data_quality, field_operations]
-
-  - id: EVD-025
-    title: "ITU digital twin requirements include asset, software and resource inventory models"
-    source_refs: [SRC-025]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "ITU-T Y.3094 specifies digital twin model requirements for physical and virtual environments, hardware assets and operational status, physical location and logical affiliation, software assets, and inventory of devices, links, spectrum resources and virtual resource pools with used, idle and reserved allocation states."
-    interpretation: "Inventory is a semantic and operational model of resource identity, state, relationships and allocation, not merely a static asset list."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [network_inventory, digital_twins, resource_management, network_operations]
-
-  - id: EVD-026
-    title: "Industry analysis identifies data quality, legacy systems and governance as barriers to AI at network scale"
-    source_refs: [SRC-026]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "TM Forum's September 2026 analysis identifies AI-related incidents, legacy systems, governance and compliance, and data quality or availability as barriers to scaling AI in network domains. It describes digital twins, unified data models and inventories spanning network and service domains as parts of operator strategies."
-    interpretation: "AI adoption depends on trusted operational context and data foundations. Fragmented or stale resource identity, state, relationships and provenance constrain safe reasoning and action."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [ai_agents, network_inventory, data_governance, network_operations]
-
-  - id: EVD-027
-    title: "Network API usage and enterprise interest do not automatically translate into operator revenue"
-    source_refs: [SRC-027]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "GSMA Open Gateway's April 2026 analysis states that API revenues remain modest in sectors where enterprise awareness, usage and spending intent are stronger. It describes tactical API use, diffuse value attribution and purchasing decisions that may sit with enterprises or system integrators."
-    interpretation: "Technical exposure does not complete the commercial lifecycle. Monetisation requires value attribution, buyer identification, product packaging, pricing, procurement integration, usage measurement and settlement."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [network_apis, product_management, revenue_management, charging, settlement]
-
-  - id: EVD-028
-    title: "Network API certification is not sufficient evidence of commercial readiness"
-    source_refs: [SRC-028]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "A GSMA member contribution states that certification does not establish buyer demand, developer onboarding, sales qualification, production deployments or recurring usage."
-    interpretation: "A commercially operable API ecosystem needs discovery, identity, onboarding, product catalogue, commercial qualification, contracts, entitlement, support and recurring usage management."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: medium
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [network_apis, commercial_management, partner_management, product_management]
-
-  - id: EVD-029
-    title: "Legacy monetisation platform rigidity is presented as a barrier to charging and billing adaptation"
-    source_refs: [SRC-029]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "Ericsson's vendor-published summary of Appledore Research describes legacy monetisation systems as carrying operational cost burdens and architectural rigidity that can limit emerging use cases and slow innovation and participation in new value chains."
-    interpretation: "Traditional account and billing cycles may not easily support dynamic API-mediated, multi-party and usage-sensitive commercial models. The extent of this mismatch needs independent corroboration."
-    potential_implications:
-      - "Relate the evidence to attributable identity, lifecycle, operational state and cross-domain dependencies."
-      - "Derive testable system capabilities while retaining the source's scope and limitations."
-    confidence: low
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator unless expressly stated."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for population and limitations."
-    claim_maturity: unknown
-    research_domains: [revenue_management, charging, billing, settlement]
-
-  - id: EVD-030
-    title: "Wireless providers face a dated requirement for SIM-swap and port-out safeguards"
-    source_refs: [SRC-030]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "The FCC's 18 November 2026 Federal Register notice sets 18 December 2026 as the compliance date for 47 CFR 52.37 for US commercial mobile radio service providers. The rule requires pre-completion customer notification of port-out requests, advance notice of available account protections, a no-cost account lock or freeze option, a clear fraud-reporting process and prompt documentation of fraudulent ports."
-    interpretation: "Number portability and SIM changes are high-impact changes to the customer's communications identity and can redirect calls and messages. Controls need to be embedded in identity, account, workflow and evidence systems, not handled only as a customer-service script."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [customer_identity, fraud_prevention, communications_security, account_management]
-
-  - id: EVD-031
-    title: "UK electronic communications providers have breach notification and evidence-log duties"
-    source_refs: [SRC-031]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "The ICO's PECR guidance, updated 20 August 2025, states that providers must notify the ICO within 72 hours of becoming aware of the essential facts of a relevant personal data breach, consider customer notification where privacy may be adversely affected, and keep a breach log recording facts, effects and remediation. The ICO asks providers to submit the log monthly."
-    interpretation: "Breach response requires a time-aware case record connecting detection, affected data, impact assessment, regulator and customer notifications, remediation and retained evidence. The record must support later review and regulatory reporting."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [privacy, cybersecurity, records_management, incident_management]
-
-  - id: EVD-032
-    title: "Telecom fraud prevention is increasingly framed as a governed data-sharing problem"
-    source_refs: [SRC-032]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "Guidance produced by Comms Council UK, the Home Office and Ofcom, with ICO input, describes cross-provider and cross-sector sharing as important to detecting and disrupting telecom-enabled fraud. It recommends establishing a lawful basis, sharing the minimum necessary data, using established schemes, recording what was shared, with whom, why and the expected outcome, and correcting records when suspicions prove unfounded."
-    interpretation: "Fraud intelligence needs controlled interoperability across providers and external organisations. Data-sharing workflows need purpose, lawful basis, provenance, minimisation, recipient controls, retention, correction and feedback, rather than unrestricted data pooling."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [fraud_prevention, data_sharing, privacy, ecosystem_management]
-
-  - id: EVD-033
-    title: "US CPNI breach rules require notification sequencing and retained breach records"
-    source_refs: [SRC-033]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "The 2025 US Code of Federal Regulations text for 47 CFR 64.2011 requires carriers to notify the US Secret Service and FBI no later than seven business days after reasonable determination of a CPNI breach, then notify customers after completing the law-enforcement notification process, subject to specified restrictions. Carriers must retain breach, notification and circumstance records for at least two years. The 2024 amendments to this section were delayed indefinitely."
-    interpretation: "Telecom customer information security creates explicit event sequencing, decision and recordkeeping needs. Systems must distinguish the current applicable rule from delayed amendments and support jurisdiction-specific notification clocks and evidence retention."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [customer_information, privacy, cybersecurity, records_management, compliance]
-
-  - id: EVD-034
-    title: "Wireless service revenue depends on complex, interdependent subscriber and billing systems"
-    source_refs: [SRC-034]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "SK Telecom's 2025 annual business report identifies existence and accuracy of wireless service revenue as a key audit matter. Its independent auditor describes a broad range of rate plans and frequent activations, cancellations and plan changes, with revenue initiated, processed, measured and recognised through multiple interdependent IT systems for subscriber lifecycle, usage aggregation, rating, billing and related interfaces. The auditor describes tests of IT controls and samples of cancellation billing against contract terms, rating data and cash collections. The audit opinion was unqualified."
-    interpretation: "This is direct public evidence that revenue integrity is an end-to-end data and control problem across subscriber state, commercial terms, usage records, rating, billing and cash. It does not mean the auditor found a misstatement or control deficiency."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [revenue_management, billing, usage_records, subscriber_management, auditability]
-
-  - id: EVD-035
-    title: "A cybersecurity incident can propagate into customer compensation and service-revenue adjustments"
-    source_refs: [SRC-034]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "SK Telecom's 2025 filing states that wireless service revenue was reduced by KRW 454,143 million in 2025 reflecting customer appreciation packages and early cancellation-fee waivers provided in response to a cybersecurity incident."
-    interpretation: "Security incidents can create commercial consequences that must be reflected consistently in customer entitlements, credits, cancellation terms, revenue recognition and financial reporting. The filing does not establish the precise causal chain for each customer adjustment or the nature of all affected data."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [cybersecurity, customer_management, revenue_management, billing, financial_records]
-
-  - id: EVD-036
-    title: "US regulators are reviewing whether traditional billing and carrier-change rules remain fit for current markets"
-    source_refs: [SRC-035]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "In FCC 25-41, adopted 24 July and released 25 July 2025, the Commission opened a rulemaking on whether slamming and Truth-in-Billing rules remain necessary and proposed modernisation and simplification while retaining core consumer protections against unauthorised carrier changes and charges. The Commission described the rules as potentially outdated and highly prescriptive. The document is a proposal, not a final rule."
-    interpretation: "The design challenge is not simply to reproduce historical bill layouts or carrier-switch controls. Future systems need verifiable customer authorisation, understandable charges and auditable commercial events while remaining adaptable to changing service and channel models."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: high
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [billing, customer_authorisation, revenue_management, regulatory_change]
-
-  - id: EVD-037
-    title: "Billing accuracy and charge comprehension remain visible complaint categories in UK telecom research"
-    source_refs: [SRC-036]
-    evidence_class: public_documentary_research
-    epistemic_status: sourced
-    observation: "Ofcom's 2024 Complaints Handling Tracker used 6,321 interviews conducted from 11 November 2024 to 6 January 2025. Its provider tables report that among surveyed fixed-broadband customers who complained about billing and customer service, inaccurate bills, bills higher than expected, payment issues and charges customers said they should not have incurred were recurring complaint reasons. Provider-specific percentages vary; the sample is not all subscribers."
-    interpretation: "The evidence supports the continued relevance of explainable bills, traceable usage and rating, customer-authorisation evidence, timely correction and dispute handling. It does not measure the prevalence of billing errors among all telecom customers."
-    potential_implications:
-      - "Preserve the event, actor, authorisation, data and evidence lineage needed to reconstruct the customer or commercial outcome."
-      - "Support jurisdiction-, purpose- and time-bounded controls, with explicit exception and remediation handling."
-    confidence: medium
-    importance: high
-    limitations:
-      - "The source does not establish implementation status for a named operator beyond the statements expressly attributed to it."
-    observed_at: "2026-12-11"
-    claim_scope: "As described by the cited public source; see source register for jurisdiction, procedural status, sample and limitations."
-    claim_maturity: unknown
-    research_domains: [billing, customer_experience, dispute_management, revenue_assurance]
-
-  - id: EVD-038
-    title: "Communications competition increasingly spans adjacent digital infrastructure and service layers"
-    source_refs: [SRC-037]
-    evidence_class: "intergovernmental_policy_research"
-    epistemic_status: sourced
-    observation: "The OECD's 2026 analysis examines evolving communication markets in connection with cloud, AI, data centres, satellite and digital services, including firms that may compete and cooperate across different layers."
-    interpretation: "The future provider's competitive position cannot be evaluated solely within a traditional telecommunications market boundary. Strategic roles, dependencies, access to inputs, interoperability and contestability need to be examined across the ecosystem."
-    potential_implications:
-      - "Represent multi-role participation and dependencies across provider, platform, infrastructure and service layers."
-      - "Assess competition and cooperation by capability and transaction rather than assuming a single market-wide posture."
-    confidence: high
-    importance: very_high
-    limitations:
-      - "The OECD analysis does not establish a competitive advantage for any named provider or market."
-    observed_at: "2026-12-11"
-    claim_scope: "OECD policy analysis of evolving communication and connectivity markets."
-    claim_maturity: not_applicable
-    research_domains: [competition, ecosystem_strategy, platform_economics, interoperability]
-  - id: EVD-039
-    title: "Adjacent B2B growth opportunities coexist with pressure on traditional operator economics"
-    source_refs: [SRC-038]
-    evidence_class: "analyst_industry_outlook"
-    epistemic_status: sourced
-    observation: "Deloitte's 2026 telecommunications outlook discusses traditional operator economic pressure and adjacent B2B opportunities, including integrated connectivity, edge, security and mission-critical services."
-    interpretation: "Growth adjacency does not automatically translate into profitable growth. The provider must demonstrate customer value, differentiated capability, partner economics and cost-to-serve."
-    potential_implications:
-      - "Evaluate contribution margin, capital employed, utilisation, partner share and cost-to-serve separately from gross market or transaction value."
-      - "Compare build, buy, partner and orchestrate options for each opportunity."
-    confidence: medium
-    importance: high
-    limitations:
-      - "Analyst outlook is not audited evidence of individual operator performance or validated demand."
-    observed_at: "2026-12-11"
-    claim_scope: "Deloitte global telecommunications industry outlook."
-    claim_maturity: not_applicable
-    research_domains: [operator_economics, B2B_services, business_model, investment]
-  - id: EVD-040
-    title: "Common network API ecosystem participation is expanding, while monetisation remains a separate question"
-    source_refs: [SRC-039]
-    evidence_class: "industry_association_market_research"
-    epistemic_status: sourced
-    observation: "GSMA Open Gateway market reporting describes broad operator-group and channel-partner participation in common network API initiatives."
-    interpretation: "Standardised capability exposure may reduce integration friction, but participation and technical availability do not prove repeatable end-customer demand, recurring revenue or positive unit economics."
-    potential_implications:
-      - "Connect API discovery and invocation to consent, entitlement, commercial terms, usage evidence, assurance, settlement and dispute handling."
-      - "Measure repeat usage, realised revenue, partner economics and customer outcomes rather than API availability alone."
-    confidence: medium
-    importance: high
-    limitations:
-      - "The source is an industry association market report; participation measures are not equivalent to commercial success."
-    observed_at: "2026-12-11"
-    claim_scope: "GSMA Open Gateway market reporting for H1 2026."
-    claim_maturity: unknown
-    research_domains: [network_apis, ecosystem_commerce, revenue_management, partner_management]
-  - id: EVD-041
-    title: "Potential telco differentiation in AI infrastructure may depend on locality and network integration rather than global compute scale"
-    source_refs: [SRC-040]
-    evidence_class: "management_consulting_analysis"
-    epistemic_status: sourced
-    observation: "McKinsey's analysis identifies local presence, secure connectivity, edge locations, data-centre footprint and regulatory or sovereignty requirements as possible areas of telecommunications provider differentiation in AI infrastructure."
-    interpretation: "The strategic question is whether proximity, locality, network integration and service accountability create customer value that cannot be obtained more economically from hyperscalers or specialist providers."
-    potential_implications:
-      - "Model workload placement against latency, sovereignty, security, energy, capacity, resilience and total cost."
-      - "Compare operator-owned, leased and partner-supplied compute, including utilisation and refresh-cycle risk."
-    confidence: medium
-    importance: high
-    limitations:
-      - "Consulting analysis is a hypothesis source; it does not demonstrate realised operator returns or universal customer preference."
-    observed_at: "2026-12-11"
-    claim_scope: "McKinsey strategic analysis of telecommunications value creation."
-    claim_maturity: not_applicable
-    research_domains: [AI_infrastructure, edge_computing, cloud_economics, sovereignty]
-  - id: EVD-042
-    title: "Industry research is positioning GPU, edge inference and AI-RAN as possible operator business opportunities"
-    source_refs: [SRC-041]
-    evidence_class: "industry_association_research"
-    epistemic_status: sourced
-    observation: "GSMA's 2026 AI monetisation research discusses operator opportunities associated with GPU infrastructure, sovereign AI, edge inference, AI-RAN and AI-enabled services."
-    interpretation: "These topics define a portfolio of hypotheses to investigate. They do not establish that operators have the skills, customer demand, workload density or cost position to compete successfully in each segment."
-    potential_implications:
-      - "Distinguish infrastructure resale, managed platform, workload orchestration and outcome-based service models."
-      - "Require customer-side demand evidence and transparent unit economics before treating an opportunity as viable."
-    confidence: medium
-    importance: high
-    limitations:
-      - "Industry association research may reflect member priorities and is not independent proof of market profitability."
-    observed_at: "2026-12-11"
-    claim_scope: "GSMA AI monetisation research published in 2026."
-    claim_maturity: not_applicable
-    research_domains: [AI_infrastructure, GPU_NPU, AI_RAN, business_model]
-  - id: EVD-043
-    title: "A telecommunications provider is publicly exploring an integrated AI cloud and AI-RAN strategy"
-    source_refs: [SRC-042]
-    evidence_class: "corporate_strategy_announcement"
-    epistemic_status: sourced
-    observation: "SoftBank's 2026 Telco AI Cloud strategy announcement describes an intended combination of GPU cloud, AI-RAN, edge computing and orchestration of AI and radio resources."
-    interpretation: "This is evidence of a provider's strategic direction and intended capability combination, not evidence of commercial success or repeatable customer outcomes."
-    potential_implications:
-      - "Track the distinction between announced strategy, funded build, operational deployment, contracted workload, utilisation and realised margin."
-      - "Investigate whether integrated network and compute orchestration yields measurable advantages over independent cloud and network suppliers."
-    confidence: medium
-    importance: high
-    limitations:
-      - "Corporate announcement; independent customer and financial corroboration is required."
-    observed_at: "2026-12-11"
-    claim_scope: "SoftBank corporate strategy announcement."
-    claim_maturity: planned
-    research_domains: [AI_infrastructure, AI_RAN, edge_computing, operator_strategy]
-  - id: EVD-044
-    title: "Connected and automated mobility depends on a multi-party infrastructure and service ecosystem"
-    source_refs: [SRC-043]
-    evidence_class: "public_research_programme_agenda"
-    epistemic_status: sourced
-    observation: "The European connected and automated mobility deployment agenda describes coordination across mobile operators, road operators, automotive manufacturers, suppliers and infrastructure stakeholders."
-    interpretation: "Mobility outcomes require coordinated service, infrastructure, data and responsibility boundaries. Connectivity is an enabling input rather than the complete mobility proposition."
-    potential_implications:
-      - "Model service-level responsibility, safety assurance, data rights and commercial allocation across ecosystem participants."
-      - "Investigate the provider's role as infrastructure supplier, connectivity coordinator or outcome orchestrator in different mobility contexts."
-    confidence: high
-    importance: high
-    limitations:
-      - "A strategic agenda does not prove commercial scale, safety certification or positive economics."
-    observed_at: "2026-12-11"
-    claim_scope: "European Smart Networks and Services Joint Undertaking strategic deployment agenda."
-    claim_maturity: planned
-    research_domains: [connected_mobility, ecosystem_orchestration, safety, service_assurance]
-  - id: EVD-045
-    title: "5G edge cloud is being explored as an enabler for cloud gaming and immersive experiences"
-    source_refs: [SRC-044]
-    evidence_class: "public_research_project_and_trial"
-    epistemic_status: sourced
-    observation: "The SNS JU Trials and Pilots brochure reports that Turin5Games conducted more than 800 trial sessions, collected more than 900 questionnaires and tested cloud gaming over commercial 5G networks. The brochure reports 79% of surveyed users interested in subscribing to a Turin5Games-style service, alongside measured experience ratings."
-    interpretation: "The trial provides evidence of user testing and stated interest within the project sample. It does not establish sustained subscriptions, repeat usage, commercial conversion, scalable economics or an enduring advantage for telecommunications providers."
-    potential_implications:
-      - "Test whether latency and experience assurance can support differentiated propositions and willingness to pay."
-      - "Compare operator distribution and edge roles with content, device and platform owners."
-    confidence: medium
-    importance: medium
-    limitations:
-      - "Research project and trial evidence is not proof of commercial deployment or profitability."
-    observed_at: "2026-12-11"
-    claim_scope: "Public project and trial material associated with Turin5Games."
-    claim_maturity: piloted
-    research_domains: [cloud_gaming, immersive_services, edge_computing, customer_experience]
-
-  - id: EVD-046
-    title: "3GPP Release 19 explicitly incorporates BCE alongside TAP for inter-PLMN settlement"
-    source_refs: [SRC-045]
-    evidence_class: international_technical_specification
-    epistemic_status: sourced
-    observation: "3GPP TS 32.240 V19.5.0 describes inter-PLMN roaming accounts as settled through TAP and GSMA BCE. The visited PLMN collects CDRs and routes them into BCE reporting and invoicing; the home PLMN reconciles BCE reports and charging documents against its own records before subscriber billing. The specification history records a September 2026 change request adding BCE for inter-PLMN settlement."
-    interpretation: "Usage records, wholesale reports, charging documents, partner reconciliation and retail billing are linked in current 3GPP charging architecture. This is bounded roaming process evidence, not a universal ecosystem ledger."
-    potential_implications: ["Study boundaries between measured usage, wholesale reports, charging documents and retail billing.", "Distinguish source measurement from commercial acceptance."]
-    confidence: high
-    importance: high
-    limitations: ["Specification does not prove operator deployment.", "Scope is inter-PLMN settlement."]
-    observed_at: "2026-12-11"
-    claim_scope: "3GPP TS 32.240 V19.5.0, clause 5.5.3 and history."
-    claim_maturity: not_applicable
-    research_domains: [charging, roaming, inter_operator_settlement, revenue_assurance]
-  - id: EVD-047
-    title: "5G charging records support partial-session closure and sequence control"
-    source_refs: [SRC-046]
-    evidence_class: international_technical_specification
-    epistemic_status: sourced
-    observation: "3GPP TS 32.255 describes CHF CDR generation and partial-record closure. Subsequent records use incremented sequence numbers. Triggers include changes in QoS, location, serving node, PLMN, radio access type, handover, UPF and access configuration; records include opening time, duration and closure information."
-    interpretation: "One session may generate multiple related records. Downstream processes need sequence-aware correlation, completeness checks and partial-record handling."
-    potential_implications: ["Distinguish session, charging request, partial record and final record.", "Test ordering, late arrival, missing sequence and duplicate delivery."]
-    confidence: high
-    importance: high
-    limitations: ["Scoped to 5G data connectivity charging.", "No universal cross-provider correlation key is specified."]
-    observed_at: "2026-12-11"
-    claim_scope: "3GPP TS 32.255 V18.9.0, clauses 5.2.3 and 6.2."
-    claim_maturity: not_applicable
-    research_domains: [5g_charging, cdr, partial_records, event_correlation]
-  - id: EVD-048
-    title: "GSMA BCE describes wholesale settlement, reconciliation and dispute handling"
-    source_refs: [SRC-047]
-    evidence_class: industry_association_process_specification
-    epistemic_status: sourced
-    observation: "The GSMA public BCE overview identifies Usage Data Reports, Billing Statement Reports and Detailed Data Records, with reconciliation of usage and/or charges, reject and dispute reporting, and flexible settlement periods."
-    interpretation: "Detailed usage, summary billing and charging documents are distinct linked artefacts. Acceptance, rejection and dispute are explicit lifecycle stages."
-    potential_implications: ["Keep usage reports, financial statements and settlement instructions distinct.", "Represent correction and resubmission without overwriting originals."]
-    confidence: high
-    importance: high
-    limitations: ["Detailed BCE specifications are member-restricted.", "No adoption or performance is inferred."]
-    observed_at: "2026-12-11"
-    claim_scope: "GSMA public BCE overview."
-    claim_maturity: not_applicable
-    research_domains: [wholesale_settlement, reconciliation, dispute_management]
-  - id: EVD-049
-    title: "RADIUS accounting specifies session identifiers and acknowledgement of recorded packets"
-    source_refs: [SRC-048]
-    evidence_class: internet_protocol_specification
-    epistemic_status: sourced
-    observation: "RFC 2866 requires Acct-Session-Id on accounting requests, uses the same identifier for start and stop records, and specifies acknowledgement when a packet is successfully recorded. It also describes retransmission."
-    interpretation: "Delivery acknowledgement and session correlation do not prove measurement correctness or financial acceptance."
-    potential_implications: ["Distinguish transport delivery, durable receipt, semantic validation and financial acceptance.", "Define duplicate handling across retransmission and proxy boundaries."]
-    confidence: high
-    importance: medium
-    limitations: ["Older informational protocol.", "Does not define modern partner reconciliation."]
-    observed_at: "2026-12-11"
-    claim_scope: "IETF RFC 2866."
-    claim_maturity: not_applicable
-    research_domains: [aaa_accounting, session_correlation, record_delivery]
-  - id: EVD-050
-    title: "Long-term evidence validity depends on keys, certificates, revocation data and algorithms"
-    source_refs: [SRC-049]
-    evidence_class: trust_services_technical_specification
-    epistemic_status: sourced
-    observation: "ETSI TS 119 511 identifies private-key validity, certificate validity, revocation-information availability, hash-function resistance and public-key resistance as determinants of expected evidence duration."
-    interpretation: "Evidence may need to remain verifiable after source systems and cryptographic mechanisms change."
-    potential_implications: ["Preserve signature validation material and trusted time assertions.", "Plan cryptographic renewal without altering original evidence."]
-    confidence: high
-    importance: high
-    limitations: ["Not a telecom retention mandate.", "No universal retention period."]
-    observed_at: "2026-12-11"
-    claim_scope: "ETSI TS 119 511 V1.2.1."
-    claim_maturity: not_applicable
-    research_domains: [digital_evidence, cryptographic_agility, preservation]
-  - id: EVD-051
-    title: "Vodafone reports digital services as a growing but not separately margin-disclosed part of Business"
-    source_refs: [SRC-050]
-    evidence_class: issuer_reported_financial_and_operating_data
-    epistemic_status: sourced
-    observation: "Vodafone's FY26 results presentation reports digital services at 26% of Vodafone Business service revenue and 14.2% organic growth for FY26. It reports Q4 growth of 52.7% in SaaS and 35.1% in software-defined networking services. The category includes IoT, cloud and security, and from Q1 FY26 also SDN and digital communications solutions."
-    interpretation: "The results demonstrate that a large operator can grow a portfolio beyond core connectivity and make it material within Business service revenue. They do not show whether the category earns attractive contribution margins or returns on capital."
-    potential_implications:
-      - "Track revenue mix alongside gross margin, contribution margin, cost-to-serve, acquisition cost, working capital and capital employed."
-      - "Preserve category definitions and reclassification history when comparing periods."
-      - "Separate organic growth from acquisition effects and portfolio expansion."
-    confidence: high
-    importance: high
-    limitations:
-      - "Issuer presentation; no standalone digital-services margin is disclosed in the cited page."
-      - "Category composition changed during FY26."
-    observed_at: "2026-12-11"
-    claim_scope: "Vodafone Group FY26 Results Presentation, Vodafone Business digital services."
+    claim_scope: "Crown Commercial Service Mobile Voice and Data Services 2, September 2026."
     claim_maturity: measured
-    research_domains: [operator_economics, enterprise_services, revenue_diversification]
-  - id: EVD-052
-    title: "Network API usage and enterprise interest do not automatically translate into operator revenue"
-    source_refs: [SRC-051]
-    evidence_class: industry_association_market_analysis
+    research_domains: [enterprise_procurement, commercial_models, supplier_ecosystems]
+  - id: EVD-061
+    title: "Managed network procurement makes integration and lifecycle change explicit"
+    source_refs: [SRC-059]
+    evidence_class: public_procurement_contract_record
     epistemic_status: sourced
-    observation: "GSMA's April 2026 analysis states that operator revenues from network APIs remain modest despite enterprise awareness, developer activity and stated spending intentions. It identifies tactical or embedded consumption, diffuse value attribution and enterprise purchasing power concentrated in large buyers or system integrators as factors that constrain operator monetisation."
-    interpretation: "The API opportunity is not solved by standardisation, availability or adoption alone. Providers need a route to the budget owner, measurable value attribution, pricing suited to the use case and a defensible share of the value created."
-    potential_implications:
-      - "Distinguish API availability, production usage, buyer adoption, billed revenue and retained contribution."
-      - "Test embedded, consumption, subscription, revenue-share and outcome-linked pricing against actual buyer workflows."
-      - "Model channel-partner bargaining power and customer ownership."
-    confidence: medium
-    importance: very_high
-    limitations:
-      - "The public article does not provide operator-level revenue or margin datasets."
-      - "Industry analysis is not a substitute for named customer procurement evidence."
-    observed_at: "2026-12-11"
-    claim_scope: "GSMA Open Gateway network API monetisation analysis, 22 April 2026."
-    claim_maturity: measured
-    research_domains: [network_api_commerce, operator_economics, enterprise_procurement]
-  - id: EVD-053
-    title: "Open Gateway has achieved broad operator and channel-partner alignment"
-    source_refs: [SRC-052]
-    evidence_class: industry_association_programme_data
-    epistemic_status: sourced
-    observation: "GSMA reported in March 2026 that 86 operator groups, representing more than 300 networks and around 80% of global mobile connections, were aligned with Open Gateway, alongside more than 60 channel partners including hyperscalers, aggregators and CPaaS providers."
-    interpretation: "The initiative has established substantial supply-side coordination and channel participation. This is an enabling condition for reach and interoperability, not evidence that network APIs have become a profitable platform business."
-    potential_implications:
-      - "Treat ecosystem reach and channel access as platform inputs whose value depends on actual consumption and commercial conversion."
-      - "Examine who owns the enterprise relationship, pricing decision, service assurance and customer data at each channel boundary."
-      - "Measure cross-market consistency and the cost of maintaining commercial and operational participation."
+    observation: "Essex County Council's managed network procurement describes a unified service across approximately 175 sites and around 9,000 users, replacing Wi-Fi, LAN and WAN components. The scope includes proactive support, reporting, commercial flexibility, cost and carbon insight, cloud use and continuity. The award to MLL Telecom is reported at £24.208m ex VAT for seven years."
+    interpretation: "The buyer is procuring a managed operational service rather than only circuits or equipment. The notice anticipates organisational changes that may affect contract entity, volume and scope."
+    potential_implications: ["Treat site, user, legal-entity and supplier changes as contract lifecycle events.", "Link performance and cost reporting to buyer outcomes.", "Separate prime-provider accountability from underlying supplier dependencies."]
     confidence: high
     importance: high
-    limitations:
-      - "Participation counts do not establish production usage, revenue, margin or customer retention."
-      - "Figures are reported by the initiative sponsor."
+    limitations: ["Detailed unit prices, subcontracts, service-credit mechanics and achieved savings are not disclosed.", "Award value does not establish margin or performance."]
     observed_at: "2026-12-11"
-    claim_scope: "GSMA Open Gateway programme update, 4 March 2026."
+    claim_scope: "Essex County Council Managed Network Services contract, signed 29 May 2026."
     claim_maturity: measured
-    research_domains: [network_api_ecosystem, interoperability, go_to_market]
-  - id: EVD-054
-    title: "Vodafone reports measurable AI-enabled operational productivity indicators"
-    source_refs: [SRC-050]
-    evidence_class: issuer_reported_operating_metrics
-    epistemic_status: sourced
-    observation: "Vodafone's FY26 results presentation reports more than 70% end-to-end resolution for its SuperTOBi virtual assistant, an 85% reduction in campaign analysis time, more than 30% reduction in sourcing time, and a 12% productivity increase across the software development lifecycle. The presentation also reports 98% accuracy in year-ahead energy consumption forecasting."
-    interpretation: "AI is being applied to customer operations, commercial optimisation, procurement, software delivery and energy management. Time and quality indicators may create economic value, but they do not by themselves establish cashable savings, lower total cost, improved customer lifetime value or safe autonomous execution."
-    potential_implications:
-      - "Measure baseline, adoption, quality, rework, exception handling, human oversight and realised financial effect."
-      - "Link AI-enabled work to end-to-end process outcomes rather than isolated model productivity."
-      - "Distinguish capacity released from cost removed or revenue generated."
-    confidence: medium
-    importance: high
-    limitations:
-      - "Company-reported metrics; definitions and measurement methods vary by use case."
-      - "No causal attribution or independent validation is established by the presentation."
-    observed_at: "2026-12-11"
-    claim_scope: "Vodafone Group FY26 Results Presentation, AI and shared operations."
-    claim_maturity: measured
-    research_domains: [ai_enabled_operations, productivity, service_realisation]
-  - id: EVD-055
-    title: "Vodafone reports continued growth in Business digital services in H1 FY27"
-    source_refs: [SRC-053]
-    evidence_class: issuer_reported_financial_and_operating_data
-    epistemic_status: sourced
-    observation: "Vodafone's H1 FY27 results presentation reports digital services at 27.8% of Business service revenue and 19.7% organic growth in H1. It reports 80.4% SaaS growth and 13.2% cloud and security revenue growth in H1."
-    interpretation: "The later reporting period supports the direction of portfolio growth, while regional and product mix remain important. The figures still do not establish the profitability or capital efficiency of digital services."
-    potential_implications:
-      - "Revalidate revenue mix and growth over successive reporting periods."
-      - "Seek segment-level contribution, delivery cost, renewal, churn and capital data before concluding that growth is economically attractive."
-      - "Compare growth in adjacent services with core connectivity economics and the cost of partner delivery."
-    confidence: high
-    importance: high
-    limitations:
-      - "Issuer-reported figures; category definitions and reporting scope must be checked across periods."
-      - "Revenue growth does not establish contribution margin or return on invested capital."
-    observed_at: "2026-12-11"
-    claim_scope: "Vodafone Group H1 FY27 Results Presentation."
-    claim_maturity: measured
-    research_domains: [operator_economics, enterprise_services, revenue_diversification]
+    research_domains: [managed_services, enterprise_procurement, service_lifecycle, contract_change]
