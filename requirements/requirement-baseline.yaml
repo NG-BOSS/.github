@@ -1,6 +1,6 @@
 schema_version: "0.1.0"
 programme_id: NGBOSS
-baseline_id: NGBOSS-BASELINE-2026-12-11-003
+baseline_id: NGBOSS-BASELINE-2026-12-11-004
 as_of_date: "2026-12-11"
 baseline_scope: "Programme-level research hypotheses derived from the public evidence currently indexed. This is not an assessment of a named operator or deployed product estate."
 requirements:
@@ -468,3 +468,144 @@ requirements:
       rationale: "The evidence supports the strategic convergence of AI infrastructure and ecosystem services. The proposed lifecycle is a research hypothesis requiring operational and economic validation."
       evidence_refs: [EVD-038, EVD-041, EVD-042, EVD-043]
       limitations: ["No claim is made that AI can eliminate physical, regulatory or accountable human steps.", "No existing provider innovation lifecycle has been assessed."]
+
+  - id: NGBOSS-REQ-033
+    title: Federated usage-event provenance and correlation
+    domain: cross_domain
+    type: information
+    status: under_research
+    statement: "The operating environment shall preserve provenance and correlation context for usage and charging events exchanged across providers, including producer and intermediary identity, event and session identifiers, sequence information, event and receipt times, measurement semantics, service and party references, record version, and correction or supersession relationships."
+    rationale: "3GPP charging records may be partial and sequence-based, while roaming processes exchange reports and charging documents. Transport acknowledgement does not establish measurement correctness or commercial acceptance."
+    origin: technical_derived
+    derived_from:
+      change_drivers: [heterogeneous_infrastructure, ecosystem_operating_models, programmable_services]
+      evidence: [EVD-046, EVD-047, EVD-049]
+      research_questions: [NGBOSS-RQ-013, NGBOSS-RQ-014]
+      scenarios: [NGBOSS-SCN-010, NGBOSS-SCN-011]
+    actors: [network_operator, infrastructure_owner, service_provider, api_aggregator, charging_function, billing_provider, software_agent, settlement_provider]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-028, NGBOSS-REQ-029]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Cross-provider hypothesis; no universal event schema, identifier or ledger is prescribed."
+      rationale: "3GPP and IETF specifications demonstrate session, sequence and accounting mechanisms; GSMA processes demonstrate inter-operator exchange."
+      evidence_refs: [EVD-046, EVD-047, EVD-048, EVD-049]
+      limitations: ["Standards do not establish cross-domain implementation quality.", "Identifier and timestamp semantics require mapping."]
+  - id: NGBOSS-REQ-034
+    title: Usage, charging and settlement reconciliation lifecycle
+    domain: NG-BSS
+    type: functional
+    status: under_research
+    statement: "The business operating environment shall reconcile usage records, charging reports, commercial statements and settlement documents across parties, including matching, completeness, sequence and duplicate handling, late and corrected records, currency and charging-context validation, acceptance, rejection, dispute, adjustment and auditable resolution."
+    rationale: "3GPP Release 19 describes TAP and BCE for inter-PLMN settlement and home-network reconciliation. GSMA BCE describes usage reports, billing statements, detailed records and dispute reporting."
+    origin: composite
+    derived_from:
+      change_drivers: [ecosystem_operating_models, programmable_services, distributed_usage_and_charging]
+      evidence: [EVD-046, EVD-048]
+      research_questions: [NGBOSS-RQ-015, NGBOSS-RQ-016]
+      scenarios: [NGBOSS-SCN-012, NGBOSS-SCN-013]
+    actors: [home_network_operator, visited_network_operator, service_provider, billing_provider, settlement_provider, finance_controller, partner_manager]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-028, NGBOSS-REQ-033]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: high
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: high
+      scope: "Grounded in roaming settlement; generalisation to cloud, edge and API partners remains open."
+      rationale: "Public sources describe inter-operator reconciliation and dispute mechanisms. No operator performance assessed."
+      evidence_refs: [EVD-046, EVD-048]
+      limitations: ["Detailed BCE formats are member-restricted.", "No public operator settlement performance dataset established."]
+  - id: NGBOSS-REQ-035
+    title: Versioned charging policy and reproducible financial calculation
+    domain: NG-BSS
+    type: information
+    status: under_research
+    statement: "The business operating environment shall retain applicable versions and effective periods of contracts, offers, tariffs, rating rules, usage definitions, discounts, currency conversion rules, partner allocations and adjustments needed to reproduce and explain a charge or settlement calculation."
+    rationale: "Usage records and charging documents are distinct. Dispute reconstruction requires the commercial rules applied at the time."
+    origin: technical_derived
+    derived_from:
+      change_drivers: [ecosystem_operating_models, programmable_services, distributed_usage_and_charging]
+      evidence: [EVD-046, EVD-048]
+      research_questions: [NGBOSS-RQ-015, NGBOSS-RQ-016]
+      scenarios: [NGBOSS-SCN-012, NGBOSS-SCN-013]
+    actors: [product_manager, commercial_partner, billing_provider, finance_controller, settlement_provider, customer]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-028, NGBOSS-REQ-030, NGBOSS-REQ-034]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Financial-control hypothesis; tax, accounting and FX obligations require jurisdiction-specific research."
+      rationale: "Evidence separates usage, currency, charging document and retail billing stages."
+      evidence_refs: [EVD-046, EVD-048]
+      limitations: ["No provider rating implementation assessed.", "No accounting standard prescribed."]
+  - id: NGBOSS-REQ-036
+    title: Long-term integrity and verifiability of usage evidence
+    domain: cross_domain
+    type: trust
+    status: under_research
+    statement: "The operating environment shall preserve usage, charging, settlement and related audit evidence for defined retention periods, supporting integrity verification and authorised retrieval through provenance, trusted time assertions, validation material, access history and cryptographic migration or revalidation events."
+    rationale: "ETSI long-term preservation guidance identifies key, certificate, revocation and algorithm validity as determinants of evidence duration."
+    origin: composite
+    derived_from:
+      change_drivers: [cybersecurity_and_trust, post_quantum_transition, ecosystem_operating_models]
+      evidence: [EVD-050]
+      research_questions: [NGBOSS-RQ-017]
+      scenarios: [NGBOSS-SCN-013]
+    actors: [network_operator, service_provider, infrastructure_owner, finance_controller, auditor, security_owner, records_manager]
+    capability_refs: []
+    responsibility_refs: []
+    dependencies: [NGBOSS-REQ-023, NGBOSS-REQ-028, NGBOSS-REQ-033, NGBOSS-REQ-034]
+    acceptance_criteria: []
+    priority: unassessed
+    confidence: medium
+    temporal:
+      first_observed_at: "2026-12-11"
+      applicable_from: null
+      applicable_until: null
+      last_revalidated_at: "2026-12-11"
+    assessment:
+      as_of_date: "2026-12-11"
+      currency_status: current
+      satisfaction_status: not_assessed
+      future_significance: increasing
+      confidence: medium
+      scope: "Cross-domain control hypothesis; retention and admissibility remain subject to law and contract."
+      rationale: "Trust-service guidance demonstrates that digital evidence validity has a lifecycle. No operator archive assessed."
+      evidence_refs: [EVD-050]
+      limitations: ["No universal retention period proposed.", "Controls require legal and evidential validation."]

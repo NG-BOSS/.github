@@ -139,3 +139,36 @@ history:
     new_assessment: {currency_status: emerging, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
     reason: "Initial hypothesis on AI-assisted service realisation, retaining accountable assurance and human authority."
     evidence_refs: [EVD-038, EVD-041, EVD-042, EVD-043]
+
+  - event_id: NGBOSS-RHE-016
+    requirement_ref: NGBOSS-REQ-033
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis based on 3GPP charging architecture, 5G record sequencing and RADIUS accounting. No cross-provider implementation assessed."
+    evidence_refs: [EVD-046, EVD-047, EVD-049]
+  - event_id: NGBOSS-RHE-017
+    requirement_ref: NGBOSS-REQ-034
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: high, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis based on 3GPP Release 19 inter-PLMN settlement and GSMA BCE process descriptions."
+    evidence_refs: [EVD-046, EVD-048]
+  - event_id: NGBOSS-RHE-018
+    requirement_ref: NGBOSS-REQ-035
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis derived from separation of usage records, charging documents and commercial calculation."
+    evidence_refs: [EVD-046, EVD-048]
+  - event_id: NGBOSS-RHE-019
+    requirement_ref: NGBOSS-REQ-036
+    event_type: baseline_created
+    recorded_at: "2026-12-11"
+    previous_assessment: null
+    new_assessment: {currency_status: current, satisfaction_status: not_assessed, future_significance: increasing, confidence: medium, as_of_date: "2026-12-11"}
+    reason: "Initial hypothesis based on ETSI long-term preservation guidance. No operator archive assessed."
+    evidence_refs: [EVD-050]
