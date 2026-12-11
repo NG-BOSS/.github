@@ -313,7 +313,7 @@ needs:
 
   - id: NGBOSS-NEED-014
     title: "Reconciled wholesale usage and charging evidence across roaming partners"
-    need_type: documented_operating_requirement
+    need_type: documented_challenge
     expressed_by:
       actor_type: telecommunications_standards_and_industry_process
       name: "3GPP Release 19 and GSMA roaming settlement processes"
@@ -336,7 +336,7 @@ needs:
       scope_limitations: ["Evidence is specific to roaming.", "Detailed BCE specifications were not accessed."]
   - id: NGBOSS-NEED-015
     title: "Sequence-aware handling of dynamic and partial usage records"
-    need_type: documented_operating_requirement
+    need_type: documented_challenge
     expressed_by:
       actor_type: telecommunications_standards_community
       name: "3GPP 5G charging specifications"
@@ -359,7 +359,7 @@ needs:
       scope_limitations: ["Evidence is scoped to 5G data connectivity charging."]
   - id: NGBOSS-NEED-016
     title: "Preservation of verifiable financial and operational evidence over time"
-    need_type: documented_control_requirement
+    need_type: documented_challenge
     expressed_by:
       actor_type: trust_services_and_security_guidance
       name: "ETSI long-term preservation specification"
