@@ -641,11 +641,11 @@ evidence:
     interpretation: "Usage records, wholesale reports, charging documents, partner reconciliation and retail billing are linked in current 3GPP charging architecture. This is bounded roaming process evidence, not a universal ecosystem ledger."
     potential_implications: ["Study boundaries between measured usage, wholesale reports, charging documents and retail billing.", "Distinguish source measurement from commercial acceptance."]
     confidence: high
-    importance: critical
+    importance: high
     limitations: ["Specification does not prove operator deployment.", "Scope is inter-PLMN settlement."]
     observed_at: "2026-12-11"
     claim_scope: "3GPP TS 32.240 V19.5.0, clause 5.5.3 and history."
-    claim_maturity: specified
+    claim_maturity: not_applicable
     research_domains: [charging, roaming, inter_operator_settlement, revenue_assurance]
   - id: EVD-047
     title: "5G charging records support partial-session closure and sequence control"
@@ -656,11 +656,11 @@ evidence:
     interpretation: "One session may generate multiple related records. Downstream processes need sequence-aware correlation, completeness checks and partial-record handling."
     potential_implications: ["Distinguish session, charging request, partial record and final record.", "Test ordering, late arrival, missing sequence and duplicate delivery."]
     confidence: high
-    importance: critical
+    importance: high
     limitations: ["Scoped to 5G data connectivity charging.", "No universal cross-provider correlation key is specified."]
     observed_at: "2026-12-11"
     claim_scope: "3GPP TS 32.255 V18.9.0, clauses 5.2.3 and 6.2."
-    claim_maturity: specified
+    claim_maturity: not_applicable
     research_domains: [5g_charging, cdr, partial_records, event_correlation]
   - id: EVD-048
     title: "GSMA BCE describes wholesale settlement, reconciliation and dispute handling"
@@ -675,7 +675,7 @@ evidence:
     limitations: ["Detailed BCE specifications are member-restricted.", "No adoption or performance is inferred."]
     observed_at: "2026-12-11"
     claim_scope: "GSMA public BCE overview."
-    claim_maturity: specified
+    claim_maturity: not_applicable
     research_domains: [wholesale_settlement, reconciliation, dispute_management]
   - id: EVD-049
     title: "RADIUS accounting specifies session identifiers and acknowledgement of recorded packets"
@@ -690,7 +690,7 @@ evidence:
     limitations: ["Older informational protocol.", "Does not define modern partner reconciliation."]
     observed_at: "2026-12-11"
     claim_scope: "IETF RFC 2866."
-    claim_maturity: specified
+    claim_maturity: not_applicable
     research_domains: [aaa_accounting, session_correlation, record_delivery]
   - id: EVD-050
     title: "Long-term evidence validity depends on keys, certificates, revocation data and algorithms"
@@ -705,5 +705,5 @@ evidence:
     limitations: ["Not a telecom retention mandate.", "No universal retention period."]
     observed_at: "2026-12-11"
     claim_scope: "ETSI TS 119 511 V1.2.1."
-    claim_maturity: specified
+    claim_maturity: not_applicable
     research_domains: [digital_evidence, cryptographic_agility, preservation]
