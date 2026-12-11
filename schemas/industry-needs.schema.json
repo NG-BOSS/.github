@@ -23,7 +23,7 @@
         "statement":{"type":"string","minLength":1},"interpretation":{"type":"string","minLength":1},
         "source_refs":{"type":"array","minItems":1,"items":{"type":"string","pattern":"^SRC-[0-9]{3,}$"}},
         "evidence_refs":{"type":"array","minItems":1,"items":{"type":"string","pattern":"^EVD-[0-9]{3,}$"}},
-        "first_observed_at":{"type":"string","format":"date"},"last_observed_at":{"type":["string","null"],"format":"date"},
+        "first_observed_at":{"type":"string","pattern":"^([0-9]{4}|[0-9]{4}-[0-9]{2}|[0-9]{4}-[0-9]{2}-[0-9]{2})$"},"last_observed_at":{"type":["string","null"],"pattern":"^([0-9]{4}|[0-9]{4}-[0-9]{2}|[0-9]{4}-[0-9]{2}-[0-9]{2})$"},
         "related_need_refs":{"type":"array","items":{"type":"string"}},
         "related_requirement_refs":{"type":"array","items":{"type":"string"}},
         "assessment":{
